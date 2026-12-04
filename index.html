@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RahmaTimer</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; }
+  html, body { height: 100%; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #3d3b5c;
+    overflow: hidden;
+    background: #fff;
+  }
+  .hidden { display: none !important; }
+  .view { height: 100vh; width: 100%; }
+  footer { font-size: .9rem; opacity: .75; text-align: center; }
+
+  /* Mode tidur: layar hitam, hanya tanggal dan jam */
+  .tidur {
+    position: relative;
+    background: #000;
+    color: #8a8a8a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5vh;
+  }
+  .tidur .tanggal { font-size: clamp(1.4rem, 3vw, 2.4rem); letter-spacing: .05em; }
+  .tidur .jam {
+    font-size: clamp(4rem, 18vw, 14rem);
+    font-weight: 300;
+    font-variant-numeric: tabular-nums;
+    color: #bdbdbd;
+  }
+  .tidur .label {
+    position: absolute;
+    top: 5vh;
+    left: 0;
+    right: 0;
+    text-align: center;
+    font-size: clamp(1.3rem, 3vw, 2.4rem);
+    font-weight: 500;
+    letter-spacing: .15em;
+    color: #9a9a9a;
+  }
+  .intip {
+    position: absolute;
+    right: 2vw;
+    bottom: 3vh;
+    padding: .5em 1em;
+    border: 1px solid rgba(189, 189, 189, .45);
+    border-radius: 999px;
+    background: transparent;
+    color: #bdbdbd;
+    font: inherit;
+    font-size: .95rem;
+    opacity: .6;
+    transition: opacity .3s, border-color .3s;
+    cursor: pointer;
+  }
+  .intip:hover, .intip:focus-visible { opacity: 1; border-color: #bdbdbd; }
+  body.mode-tidur { cursor: none; }
+
+  /* Mode jadwal: gradien pastel lembut */
+  .timer {
+    background: linear-gradient(120deg, #ffd1dc, #c9e4ff, #d6f5e3, #fff3c4, #e6d4ff);
+    background-size: 300% 300%;
+    animation: drift 30s ease infinite;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 4vh 4vw 9vh;
+    gap: 3vh;
+  }
+  @keyframes drift {
+    0%   { background-position: 0% 50%; }
+    50%  { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+  .timer header { text-align: center; }
+  .timer .tanggal { font-size: clamp(1rem, 2.2vw, 1.5rem); }
+  .timer .jam {
+    font-size: clamp(2.5rem, 8vw, 5.5rem);
+    font-weight: 300;
+    font-variant-numeric: tabular-nums;
+  }
+  .grid {
+    flex: 1;
+    width: 100%;
+    max-width: 1100px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 1fr;
+    gap: 2vh 2vw;
+    align-content: center;
+  }
+  @media (max-width: 720px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+  .kartu {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1vh;
+    padding: 2vh 1vw;
+    background: rgba(255, 255, 255, .55);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, .8);
+    border-radius: 24px;
+    box-shadow: 0 12px 32px rgba(120, 100, 170, .15);
+    transition: transform .6s, background .6s, box-shadow .6s, color .6s;
+  }
+  .kartu .nama {
+    font-size: clamp(.9rem, 2vw, 1.3rem);
+    letter-spacing: .15em;
+    text-transform: uppercase;
+    opacity: .8;
+  }
+  .kartu .waktu {
+    font-size: clamp(1.8rem, 5vw, 3.2rem);
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+  }
+  .kartu.berikutnya {
+    background: linear-gradient(135deg, #7d6bb5, #a894d8 60%, #c4b5ec);
+    color: #fff;
+    border-color: rgba(255, 255, 255, .6);
+    transform: translateY(-4px) scale(1.03);
+    box-shadow: 0 18px 40px rgba(110, 90, 170, .4);
+  }
+  .kartu .badge {
+    position: absolute;
+    top: 1.2vh;
+    right: 1.2vw;
+    display: none;
+    font-size: .75rem;
+    font-weight: 600;
+    padding: .25em .7em;
+    border-radius: 999px;
+    background: #fff;
+    color: #6a55a6;
+  }
+  .kartu.berikutnya .badge { display: block; }
+  @media (prefers-reduced-motion: reduce) { .timer { animation: none; } }
+
+  /* Laporan keuangan: tampil bergantian dengan jadwal */
+  .keuangan {
+    background: linear-gradient(120deg, #ffe4d6, #fdf1c7, #d8f3e8, #dce9ff);
+    background-size: 300% 300%;
+    animation: drift 30s ease infinite;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 4vh 4vw 7vh;
+    gap: 2.5vh;
+  }
+  .keuangan header { text-align: center; }
+  .keuangan h1 { font-size: clamp(1.4rem, 3vw, 2.2rem); font-weight: 600; }
+  .keuangan .sub { opacity: .75; font-size: clamp(1.1rem, 2vw, 1.5rem); }
+  .keuangan footer { font-size: clamp(1rem, 1.6vw, 1.3rem); }
+  .ringkasan {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2vw;
+    width: 100%;
+    max-width: 1100px;
+  }
+  .stat {
+    text-align: center;
+    padding: 2vh 1vw;
+    background: rgba(255, 255, 255, .6);
+    border: 1px solid rgba(255, 255, 255, .8);
+    border-radius: 20px;
+    box-shadow: 0 10px 26px rgba(120, 100, 170, .12);
+  }
+  .stat .label { font-size: clamp(.95rem, 1.5vw, 1.2rem); letter-spacing: .12em; text-transform: uppercase; opacity: .75; }
+  .stat .nilai { font-size: clamp(1.6rem, 3.2vw, 2.6rem); font-weight: 600; font-variant-numeric: tabular-nums; margin-top: .5vh; }
+  .rincian {
+    flex: 1;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2vw;
+    width: 100%;
+    max-width: 1100px;
+  }
+  .kolom {
+    min-height: 0;
+    overflow: auto;
+    padding: 2vh 1.5vw;
+    background: rgba(255, 255, 255, .55);
+    border: 1px solid rgba(255, 255, 255, .8);
+    border-radius: 20px;
+  }
+  .kolom h2 { font-size: 1.05rem; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 1.5vh; }
+  .baris { margin-bottom: 1vh; }
+  .baris .atas { display: flex; justify-content: space-between; gap: 1rem; font-size: clamp(1rem, 1.5vw, 1.25rem); }
+  .baris .atas span:last-child { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .bar { height: .55rem; margin-top: .4rem; border-radius: 999px; background: rgba(61, 59, 92, .12); overflow: hidden; }
+  .bar span { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #8fb8f0, #b9a4e6); }
+  .kolom.keluar .bar span { background: linear-gradient(90deg, #f4a6b8, #f7c59f); }
+  .pengurus {
+    background: linear-gradient(120deg, #e4dcff, #d9f0ff, #e2f7ec, #fbeaf3);
+    background-size: 300% 300%;
+    animation: drift 30s ease infinite;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 4vh 4vw 9vh;
+    gap: 3vh;
+  }
+  .pengurus h1 { font-size: clamp(1.8rem, 3.6vw, 2.8rem); font-weight: 600; text-align: center; }
+  .tabel-wrap {
+    width: 100%;
+    max-width: 1100px;
+    overflow: auto;
+    background: rgba(255, 255, 255, .6);
+    border: 1px solid rgba(255, 255, 255, .8);
+    border-radius: 20px;
+    box-shadow: 0 10px 26px rgba(120, 100, 170, .12);
+  }
+  .tabel { width: 100%; border-collapse: collapse; font-size: clamp(1.1rem, 2vw, 1.6rem); }
+  .tabel th, .tabel td { padding: 1.6vh 2vw; text-align: left; }
+  .tabel thead th {
+    font-size: clamp(.9rem, 1.4vw, 1.15rem);
+    font-weight: 600;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: #6a55a6;
+    background: rgba(168, 148, 216, .18);
+  }
+  .tabel tbody tr + tr td { border-top: 1px solid rgba(61, 59, 92, .1); }
+  .tabel tbody tr:nth-child(even) { background: rgba(255, 255, 255, .45); }
+  .tabel td:first-child, .tabel th:first-child { width: 5rem; text-align: center; }
+  .kosong { opacity: .7; }
+  @media (max-width: 720px) {
+    .ringkasan { grid-template-columns: 1fr; }
+    .rincian { grid-template-columns: 1fr; }
+  }
+
+  /* Kontrol manual untuk pengujian */
+  .kontrol {
+    position: fixed;
+    bottom: 1.5vh;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: .5rem;
+    opacity: .55;
+    transition: opacity .3s;
+    z-index: 10;
+  }
+  .kontrol:hover, .kontrol:focus-within { opacity: 1; }
+  .kontrol button {
+    font: inherit;
+    font-size: .8rem;
+    padding: .45em .9em;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, .8);
+    background: rgba(255, 255, 255, .6);
+    color: #3d3b5c;
+    cursor: pointer;
+  }
+  .kontrol button.aktif { background: #6a55a6; color: #fff; }
+
+  .galat {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6vw;
+    text-align: center;
+    background: #fff3f3;
+    color: #8a3b3b;
+    font-size: 1.1rem;
+    line-height: 1.6;
+  }
+</style>
+</head>
+<body>
+
+<section id="tidur" class="view tidur hidden">
+  <p class="label">Sleep Mode</p>
+  <p id="tidur-tanggal" class="tanggal"></p>
+  <p id="tidur-jam" class="jam"></p>
+  <button id="btn-intip" class="intip" type="button">Intip Timer</button>
+</section>
+
+<section id="timer" class="view timer hidden">
+  <header>
+    <p id="timer-tanggal" class="tanggal"></p>
+    <p id="timer-jam" class="jam"></p>
+  </header>
+  <main id="grid" class="grid"></main>
+  <footer id="timer-footer"></footer>
+</section>
+
+<section id="keuangan" class="view keuangan hidden">
+  <header>
+    <h1>Laporan Keuangan <span id="keu-bulan"></span></h1>
+  </header>
+  <div class="ringkasan">
+    <div class="stat"><p class="label">Total Pemasukan</p><p id="keu-masuk" class="nilai">–</p></div>
+    <div class="stat"><p class="label">Total Pengeluaran</p><p id="keu-keluar" class="nilai">–</p></div>
+    <div class="stat"><p class="label">Saldo Bulan Ini</p><p id="keu-saldo" class="nilai">–</p></div>
+  </div>
+  <div class="rincian">
+    <section class="kolom masuk"><h2>Rincian Pemasukan</h2><div id="keu-daftar-masuk"></div></section>
+    <section class="kolom keluar"><h2>Rincian Pengeluaran</h2><div id="keu-daftar-keluar"></div></section>
+  </div>
+  <footer id="keu-footer"></footer>
+</section>
+
+<section id="pengurus" class="view pengurus hidden">
+  <header>
+    <h1>Pengurus DKM</h1>
+  </header>
+  <div class="tabel-wrap">
+    <table class="tabel">
+      <thead><tr id="pengurus-kepala"></tr></thead>
+      <tbody id="pengurus-isi"></tbody>
+    </table>
+  </div>
+  <footer id="pengurus-footer"></footer>
+</section>
+
+<nav id="kontrol" class="kontrol hidden">
+  <button id="btn-prev" type="button">◀ Sebelumnya</button>
+  <button id="btn-auto" type="button" class="aktif">Otomatis</button>
+  <button id="btn-next" type="button">Selanjutnya ▶</button>
+</nav>
+
+<section id="galat" class="view galat hidden">
+  <p>Data belum dapat dimuat. Jalankan RahmaTimer melalui server lokal, misalnya
+    <code>python3 -m http.server 8080</code>, lalu buka <code>http://localhost:8080</code>.</p>
+</section>
+
+<script>
+(() => {
+  'use strict';
+
+  const URL_KONFIG = 'data/konfigurasi.json';
+  const URL_KEUANGAN = 'data/laporan-keuangan.csv';
+  const URL_PERSONEL = 'data/personel-dkm.csv';
+  const MENIT_PER_HARI = 1440;
+  const SLIDE = ['timer', 'keuangan', 'pengurus'];
+  const $ = id => document.getElementById(id);
+
+  let cfg = null;
+  let fJam = null;
+  let fTanggal = null;
+  let jadwal = [];
+  let transaksi = null;
+  let modeTidur = null;
+  let tampil = null;
+  let manual = null;
+  let idBerikutnya = null;
+  let intipSampai = 0;
+  const DURASI_INTIP_MS = 60 * 1000;
+  const rupiah = new Intl.NumberFormat('id-ID', { style: 'currency', currency: 'IDR', maximumFractionDigits: 0 });
+
+  // ---------- Jadwal & mode ----------
+
+  const toMenit = waktu => {
+    const [jam, menit] = waktu.split(':').map(Number);
+    return jam * 60 + menit;
+  };
+  const normalisasi = menit => ((menit % MENIT_PER_HARI) + MENIT_PER_HARI) % MENIT_PER_HARI;
+
+  // Mendukung rentang yang melewati tengah malam
+  const dalamRentang = (t, awal, akhir) =>
+    awal <= akhir ? (t >= awal && t < akhir) : (t >= awal || t < akhir);
+
+  const cariWaktu = id => jadwal.find(p => p.id === id).menit;
+
+  const apakahModeTidur = menit => {
+    const jeda = cfg.jedaModeTidurMenit;
+    const subuh = cariWaktu('subuh');
+    const dzuhur = cariWaktu('dzuhur');
+    const isya = cariWaktu('isya');
+    return dalamRentang(menit, normalisasi(subuh + jeda), normalisasi(dzuhur - jeda))
+      || dalamRentang(menit, normalisasi(isya + jeda), normalisasi(subuh - jeda));
+  };
+
+  const sholatBerikutnya = menit => jadwal.find(p => p.menit > menit) || jadwal[0];
+
+  const sedangTampil = (menitJam, detik, { setiapMenit, durasiDetik, mulaiMenit = 0 }) => {
+    const posisiMenit = ((menitJam - mulaiMenit) % setiapMenit + setiapMenit) % setiapMenit;
+    return posisiMenit * 60 + detik < durasiDetik;
+  };
+
+  const renderKartu = () => {
+    $('grid').innerHTML = '';
+    jadwal.forEach(p => {
+      const kartu = document.createElement('article');
+      kartu.className = 'kartu';
+      kartu.dataset.id = p.id;
+      const badge = document.createElement('span');
+      badge.className = 'badge';
+      badge.textContent = 'Berikutnya';
+      const nama = document.createElement('span');
+      nama.className = 'nama';
+      nama.textContent = p.nama;
+      const waktu = document.createElement('span');
+      waktu.className = 'waktu';
+      waktu.textContent = p.waktu;
+      kartu.append(badge, nama, waktu);
+      $('grid').append(kartu);
+    });
+  };
+
+  // ---------- Laporan keuangan ----------
+
+  // Parser CSV sederhana dengan dukungan tanda kutip
+  const parseCsv = teks => {
+    const baris = [];
+    let kolom = [];
+    let sel = '';
+    let dalamKutip = false;
+    for (let i = 0; i < teks.length; i++) {
+      const c = teks[i];
+      if (dalamKutip) {
+        if (c === '"' && teks[i + 1] === '"') { sel += '"'; i++; }
+        else if (c === '"') dalamKutip = false;
+        else sel += c;
+      } else if (c === '"') {
+        dalamKutip = true;
+      } else if (c === ',') {
+        kolom.push(sel.trim()); sel = '';
+      } else if (c === '\n' || c === '\r') {
+        if (c === '\r' && teks[i + 1] === '\n') i++;
+        kolom.push(sel.trim()); baris.push(kolom); kolom = []; sel = '';
+      } else {
+        sel += c;
+      }
+    }
+    if (sel || kolom.length) { kolom.push(sel.trim()); baris.push(kolom); }
+
+    const [header, ...isi] = baris.filter(b => b.some(x => x !== ''));
+    return isi.map(r => Object.fromEntries(header.map((h, i) => [h, r[i] ?? ''])));
+  };
+
+  // Kategori ditentukan dari kata kunci pada keterangan (cocok di awal kata)
+  const cocok = (teks, kata) =>
+    new RegExp('\\b' + kata.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).test(teks);
+
+  const kategoriUntuk = (keterangan, daftar) => {
+    const teks = keterangan.toLowerCase();
+    const hit = daftar.find(k => k.kata.some(w => cocok(teks, w)));
+    return hit ? hit.nama : 'Lainnya';
+  };
+
+  const rekapBulanTerakhir = () => {
+    const data = transaksi
+      .filter(t => /^\d{4}-\d{2}/.test(t.tanggal) && Number.isFinite(Number(t.jumlah)));
+    const bulan = data.map(t => t.tanggal.slice(0, 7)).sort().pop();
+    const bulanIni = data.filter(t => t.tanggal.startsWith(bulan));
+
+    const hitung = jenis => {
+      const kategori = new Map();
+      const daftarKategori = jenis === 'masuk' ? cfg.kategoriPemasukan : cfg.kategoriPengeluaran;
+      bulanIni
+        .filter(t => t.jenis.toLowerCase() === jenis)
+        .forEach(t => {
+          const nama = kategoriUntuk(t.keterangan, daftarKategori);
+          kategori.set(nama, (kategori.get(nama) || 0) + Number(t.jumlah));
+        });
+      const daftar = [...kategori]
+        .map(([nama, nilai]) => ({ nama, nilai }))
+        .sort((a, b) => b.nilai - a.nilai);
+      return { total: daftar.reduce((s, k) => s + k.nilai, 0), daftar };
+    };
+
+    const masuk = hitung('masuk');
+    const keluar = hitung('keluar');
+    return { bulan, masuk, keluar, saldo: masuk.total - keluar.total };
+  };
+
+  const namaBulan = ym => {
+    const [tahun, bulan] = ym.split('-').map(Number);
+    return new Date(tahun, bulan - 1, 1).toLocaleDateString('id-ID', { month: 'long', year: 'numeric' });
+  };
+
+  const isiDaftar = (el, daftar, total) => {
+    el.innerHTML = '';
+    if (!daftar.length) {
+      el.innerHTML = '<p class="kosong">Belum ada data</p>';
+      return;
+    }
+    daftar.forEach(k => {
+      const baris = document.createElement('div');
+      baris.className = 'baris';
+      const atas = document.createElement('div');
+      atas.className = 'atas';
+      const nama = document.createElement('span');
+      nama.textContent = k.nama;
+      const nilai = document.createElement('span');
+      nilai.textContent = `${rupiah.format(k.nilai)} (${Math.round(k.nilai / total * 100)}%)`;
+      atas.append(nama, nilai);
+      const bar = document.createElement('div');
+      bar.className = 'bar';
+      const isi = document.createElement('span');
+      isi.style.width = `${(k.nilai / daftar[0].nilai) * 100}%`;
+      bar.append(isi);
+      baris.append(atas, bar);
+      el.append(baris);
+    });
+  };
+
+  const renderKeuangan = () => {
+    if (!transaksi || !transaksi.length) {
+      $('keu-bulan').textContent = URL_KEUANGAN;
+      $('keu-daftar-masuk').innerHTML = '<p class="kosong">Data laporan keuangan belum tersedia</p>';
+      $('keu-daftar-keluar').innerHTML = '';
+      return;
+    }
+    const r = rekapBulanTerakhir();
+    $('keu-bulan').textContent = namaBulan(r.bulan);
+    $('keu-masuk').textContent = rupiah.format(r.masuk.total);
+    $('keu-keluar').textContent = rupiah.format(r.keluar.total);
+    $('keu-saldo').textContent = rupiah.format(r.saldo);
+    isiDaftar($('keu-daftar-masuk'), r.masuk.daftar, r.masuk.total);
+    isiDaftar($('keu-daftar-keluar'), r.keluar.daftar, r.keluar.total);
+  };
+
+  // ---------- Tampilan & navigasi ----------
+
+  const tampilkanSlide = nama => {
+    tampil = nama;
+    $('timer').classList.toggle('hidden', nama !== 'timer');
+    $('keuangan').classList.toggle('hidden', nama !== 'keuangan');
+    $('pengurus').classList.toggle('hidden', nama !== 'pengurus');
+    $('btn-auto').classList.toggle('aktif', manual === null);
+    $('btn-prev').classList.toggle('aktif', false);
+    $('btn-next').classList.toggle('aktif', false);
+  };
+
+  const pindahSlide = arah => {
+    const idx = SLIDE.indexOf(tampil);
+    manual = SLIDE[(idx + arah + SLIDE.length) % SLIDE.length];
+    tick();
+  };
+
+  const tick = () => {
+    const sekarang = new Date();
+    const bagian = fJam.formatToParts(sekarang);
+    const ambil = tipe => bagian.find(b => b.type === tipe).value;
+    const jamTeks = `${ambil('hour')}:${ambil('minute')}:${ambil('second')}`;
+    const menitJam = Number(ambil('minute'));
+    const detik = Number(ambil('second'));
+    const menit = Number(ambil('hour')) * 60 + menitJam;
+    const tanggal = fTanggal.format(sekarang);
+
+    $('tidur-tanggal').textContent = tanggal;
+    $('tidur-jam').textContent = jamTeks;
+    $('timer-tanggal').textContent = tanggal;
+    $('timer-jam').textContent = jamTeks;
+
+    const tidur = apakahModeTidur(menit) && Date.now() >= intipSampai;
+    if (tidur !== modeTidur) {
+      modeTidur = tidur;
+      manual = null;
+      $('tidur').classList.toggle('hidden', !tidur);
+      $('kontrol').classList.toggle('hidden', tidur);
+      document.body.classList.toggle('mode-tidur', tidur);
+    }
+    if (tidur) {
+      $('timer').classList.add('hidden');
+      $('keuangan').classList.add('hidden');
+      $('pengurus').classList.add('hidden');
+      return;
+    }
+
+    const otomatis = sedangTampil(menitJam, detik, cfg.tampilPengurus) ? 'pengurus'
+      : sedangTampil(menitJam, detik, cfg.tampilKeuangan) ? 'keuangan' : 'timer';
+    tampilkanSlide(manual || otomatis);
+
+    if (tampil === 'timer') {
+      const idNext = sholatBerikutnya(menit).id;
+      if (idNext !== idBerikutnya) {
+        idBerikutnya = idNext;
+        document.querySelectorAll('.kartu').forEach(k =>
+          k.classList.toggle('berikutnya', k.dataset.id === idNext));
+      }
+    }
+  };
+
+  // ---------- Pengurus DKM ----------
+
+  const renderPengurus = (baris, judul) => {
+    const kepala = $('pengurus-kepala');
+    const isi = $('pengurus-isi');
+    kepala.innerHTML = '';
+    isi.innerHTML = '';
+    $('pengurus-footer').textContent = judul;
+    if (!baris || !baris.length) {
+      const td = document.createElement('td');
+      td.colSpan = 3;
+      td.className = 'kosong';
+      td.textContent = 'Data pengurus belum tersedia';
+      const tr = document.createElement('tr');
+      tr.append(td);
+      isi.append(tr);
+      return;
+    }
+    Object.keys(baris[0]).forEach(h => {
+      const th = document.createElement('th');
+      th.textContent = h.charAt(0).toUpperCase() + h.slice(1);
+      kepala.append(th);
+    });
+    baris.forEach(r => {
+      const tr = document.createElement('tr');
+      Object.values(r).forEach(v => {
+        const td = document.createElement('td');
+        td.textContent = v;
+        tr.append(td);
+      });
+      isi.append(tr);
+    });
+  };
+
+  const mulai = (data, baris, personel) => {
+    cfg = data;
+    transaksi = baris;
+    jadwal = data.jadwalSholat
+      .map(p => ({ ...p, menit: toMenit(p.waktu) }))
+      .sort((a, b) => a.menit - b.menit);
+    fJam = new Intl.DateTimeFormat('en-GB', {
+      timeZone: cfg.zonaWaktuIana, hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23'
+    });
+    fTanggal = new Intl.DateTimeFormat('id-ID', {
+      timeZone: cfg.zonaWaktuIana, weekday: 'long', day: 'numeric', month: 'long', year: 'numeric'
+    });
+
+    const a = cfg.masjid.alamat;
+    const alamat = [
+      a.desa && `Desa ${a.desa}`,
+      a.kecamatan && `Kec. ${a.kecamatan}`,
+      a.kabupaten && `Kab. ${a.kabupaten}`,
+      a.provinsi
+    ].filter(Boolean).join(', ');
+    const keterangan = `${cfg.masjid.nama} · ${alamat} · Waktu Indonesia Barat (${cfg.zonaWaktu})`;
+    document.title = cfg.namaAplikasi;
+    $('timer-footer').textContent = keterangan;
+    $('keu-footer').textContent = `${cfg.masjid.nama} · ${alamat}`;
+
+    renderKartu();
+    renderKeuangan();
+    renderPengurus(personel, `${cfg.masjid.nama} · ${alamat}`);
+    $('btn-prev').addEventListener('click', () => pindahSlide(-1));
+    $('btn-next').addEventListener('click', () => pindahSlide(1));
+    $('btn-auto').addEventListener('click', () => { manual = null; tick(); });
+    $('btn-intip').addEventListener('click', () => {
+      intipSampai = Date.now() + DURASI_INTIP_MS;
+      tick();
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'ArrowLeft') pindahSlide(-1);
+      if (e.key === 'ArrowRight') pindahSlide(1);
+    });
+    tick();
+    setInterval(tick, 1000);
+  };
+
+  const ambilTeks = url => fetch(url).then(r => {
+    if (!r.ok) throw new Error(url);
+    return r.text();
+  });
+
+  Promise.all([
+    ambilTeks(URL_KONFIG),
+    ambilTeks(URL_KEUANGAN).then(parseCsv).catch(() => null),
+    ambilTeks(URL_PERSONEL).then(parseCsv).catch(() => null)
+  ])
+    .then(([teksKonfig, baris, personel]) => mulai(JSON.parse(teksKonfig), baris, personel))
+    .catch(() => $('galat').classList.remove('hidden'));
+})();
+</script>
+</body>
+</html>

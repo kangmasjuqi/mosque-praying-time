@@ -1,0 +1,51 @@
+{
+  "namaAplikasi": "RahmaTimer",
+  "masjid": {
+    "nama": "Masjid Ar Rahman",
+    "alamat": {
+      "desa": "Desa Test",
+      "kecamatan": "Kelurahan Test",
+      "kabupaten": "Jakarta Selatan",
+      "provinsi": "DKI Jakarta"
+    }
+  },
+  "zonaWaktu": "WIB",
+  "zonaWaktuIana": "Asia/Jakarta",
+  "jedaModeTidurMenit": 60,
+  "tampilKeuangan": {
+    "setiapMenit": 10,
+    "durasiDetik": 60
+  },
+  "tampilPengurus": {
+    "setiapMenit": 10,
+    "mulaiMenit": 5,
+    "durasiDetik": 30
+  },
+  "jadwalSholat": [
+    { "id": "subuh",   "nama": "Subuh",   "waktu": "04:30" },
+    { "id": "terbit",  "nama": "Terbit",  "waktu": "05:45" },
+    { "id": "dzuhur",  "nama": "Dzuhur",  "waktu": "11:50" },
+    { "id": "ashar",   "nama": "Ashar",   "waktu": "15:10" },
+    { "id": "maghrib", "nama": "Maghrib", "waktu": "17:55" },
+    { "id": "isya",    "nama": "Isya",    "waktu": "19:05" }
+  ],
+  "kategoriPemasukan": [
+    { "nama": "Infaq Jumat",      "kata": ["jumat"] },
+    { "nama": "Kotak Infaq",      "kata": ["kotak"] },
+    { "nama": "Zakat & Fitrah",   "kata": ["zakat", "fitrah"] },
+    { "nama": "Donasi & Sedekah", "kata": ["donasi", "donatur", "sedekah", "sumbangan", "shodaqoh", "infaq", "pembangunan"] },
+    { "nama": "Wakaf",            "kata": ["wakaf"] },
+    { "nama": "Hasil Usaha",      "kata": ["sewa", "kantin", "parkir"] }
+  ],
+  "kategoriPengeluaran": [
+    { "nama": "Listrik",               "kata": ["listrik", "pln"] },
+    { "nama": "Air",                   "kata": ["air", "pdam"] },
+    { "nama": "Honor Imam & Marbot",   "kata": ["honor", "imam", "marbot", "muadzin", "khatib"] },
+    { "nama": "Kebersihan",            "kata": ["kebersihan", "sampah"] },
+    { "nama": "Konsumsi",              "kata": ["konsumsi", "makan", "minum", "snack"] },
+    { "nama": "Perawatan & Perbaikan", "kata": ["perbaikan", "perawatan", "servis", "renovasi"] },
+    { "nama": "Kegiatan & TPQ",        "kata": ["kegiatan", "tpq", "pengajian", "tadarus"] },
+    { "nama": "Sosial & Santunan",     "kata": ["santunan", "yatim", "dhuafa", "bantuan"] },
+    { "nama": "Keamanan & Internet",   "kata": ["keamanan", "internet", "wifi", "telepon"] }
+  ]
+}
