@@ -69,11 +69,59 @@
     background: linear-gradient(120deg, #ffd1dc, #c9e4ff, #d6f5e3, #fff3c4, #e6d4ff);
     background-size: 300% 300%;
     animation: drift 30s ease infinite;
+    display: grid;
+    grid-template-columns: 70fr 30fr;
+    gap: 3vw;
+    align-items: stretch;
+    padding: 4vh 4vw 9vh;
+  }
+  .timer-kiri {
+    min-width: 0;
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 4vh 4vw 9vh;
     gap: 3vh;
+  }
+  .ayat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2.4vh;
+    padding: 4vh 2vw;
+    text-align: center;
+    background: rgba(255, 255, 255, .55);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, .8);
+    border-radius: 24px;
+    box-shadow: 0 12px 32px rgba(120, 100, 170, .15);
+  }
+  .ayat .ayat-label {
+    font-size: clamp(1.08rem, 1.8vw, 1.44rem);
+    letter-spacing: .15em;
+    text-transform: uppercase;
+    color: #6a55a6;
+    font-weight: 600;
+  }
+  .ayat .ayat-arab {
+    font-family: 'Amiri', 'Traditional Arabic', 'Geeza Pro', 'Scheherazade New', serif;
+    font-size: clamp(2.16rem, 3.84vw, 3.36rem);
+    line-height: 1.9;
+    direction: rtl;
+  }
+  .ayat .ayat-terjemahan {
+    font-size: clamp(1.32rem, 2.28vw, 1.8rem);
+    line-height: 1.5;
+    font-style: italic;
+  }
+  .ayat .ayat-sumber {
+    font-size: clamp(1.14rem, 1.68vw, 1.44rem);
+    opacity: .8;
+  }
+  @media (max-width: 900px) {
+    .timer { grid-template-columns: 1fr; }
+    .ayat { order: 2; }
   }
   @keyframes drift {
     0%   { background-position: 0% 50%; }
@@ -81,7 +129,8 @@
     100% { background-position: 0% 50%; }
   }
   .timer header { text-align: center; }
-  .timer .tanggal { font-size: clamp(1rem, 2.2vw, 1.5rem); }
+  .timer .tanggal { font-size: clamp(1.2rem, 2.64vw, 1.8rem); }
+  #timer-footer { font-size: 1.08rem; }
   .timer .jam {
     font-size: clamp(2.5rem, 8vw, 5.5rem);
     font-weight: 300;
@@ -115,7 +164,7 @@
     transition: transform .6s, background .6s, box-shadow .6s, color .6s;
   }
   .kartu .nama {
-    font-size: clamp(.9rem, 2vw, 1.3rem);
+    font-size: clamp(1.08rem, 2.4vw, 1.56rem);
     letter-spacing: .15em;
     text-transform: uppercase;
     opacity: .8;
@@ -137,7 +186,7 @@
     top: 1.2vh;
     right: 1.2vw;
     display: none;
-    font-size: .75rem;
+    font-size: .9rem;
     font-weight: 600;
     padding: .25em .7em;
     border-radius: 999px;
@@ -224,10 +273,10 @@
     border-radius: 20px;
     box-shadow: 0 10px 26px rgba(120, 100, 170, .12);
   }
-  .tabel { width: 100%; border-collapse: collapse; font-size: clamp(1.1rem, 2vw, 1.6rem); }
-  .tabel th, .tabel td { padding: 1.6vh 2vw; text-align: left; }
+  .tabel { width: 100%; border-collapse: collapse; font-size: clamp(1.5rem, 2.8vw, 2.3rem); }
+  .tabel th, .tabel td { padding: 2vh 2.5vw; text-align: left; }
   .tabel thead th {
-    font-size: clamp(.9rem, 1.4vw, 1.15rem);
+    font-size: clamp(1.1rem, 1.9vw, 1.6rem);
     font-weight: 600;
     letter-spacing: .12em;
     text-transform: uppercase;
@@ -236,7 +285,6 @@
   }
   .tabel tbody tr + tr td { border-top: 1px solid rgba(61, 59, 92, .1); }
   .tabel tbody tr:nth-child(even) { background: rgba(255, 255, 255, .45); }
-  .tabel td:first-child, .tabel th:first-child { width: 5rem; text-align: center; }
   .kosong { opacity: .7; }
   @media (max-width: 720px) {
     .ringkasan { grid-template-columns: 1fr; }
@@ -291,12 +339,20 @@
 </section>
 
 <section id="timer" class="view timer hidden">
-  <header>
-    <p id="timer-tanggal" class="tanggal"></p>
-    <p id="timer-jam" class="jam"></p>
-  </header>
-  <main id="grid" class="grid"></main>
-  <footer id="timer-footer"></footer>
+  <div class="timer-kiri">
+    <header>
+      <p id="timer-tanggal" class="tanggal"></p>
+      <p id="timer-jam" class="jam"></p>
+    </header>
+    <main id="grid" class="grid"></main>
+    <footer id="timer-footer"></footer>
+  </div>
+  <aside id="ayat" class="ayat">
+    <p class="ayat-label">Ayat Hari Ini</p>
+    <p id="ayat-arab" class="ayat-arab" lang="ar"></p>
+    <p id="ayat-terjemahan" class="ayat-terjemahan"></p>
+    <p id="ayat-sumber" class="ayat-sumber"></p>
+  </aside>
 </section>
 
 <section id="keuangan" class="view keuangan hidden">
@@ -346,6 +402,7 @@
   const URL_KONFIG = 'data/konfigurasi.json';
   const URL_KEUANGAN = 'data/laporan-keuangan.csv';
   const URL_PERSONEL = 'data/personel-dkm.csv';
+  const URL_QURAN = 'data/quran.json';
   const MENIT_PER_HARI = 1440;
   const SLIDE = ['timer', 'keuangan', 'pengurus'];
   const $ = id => document.getElementById(id);
@@ -353,6 +410,9 @@
   let cfg = null;
   let fJam = null;
   let fTanggal = null;
+  let fHari = null;
+  let quran = null;
+  let hariAyat = null;
   let jadwal = [];
   let transaksi = null;
   let modeTidur = null;
@@ -545,6 +605,21 @@
     tick();
   };
 
+  const renderAyat = hari => {
+    const daftar = quran && quran.ayat;
+    if (!daftar || !daftar.length) {
+      $('ayat-arab').textContent = '';
+      $('ayat-terjemahan').textContent = 'Data ayat belum tersedia';
+      $('ayat-sumber').textContent = '';
+      return;
+    }
+    // Tanggal 1 menampilkan ayat pertama, tanggal 2 ayat kedua, dan seterusnya
+    const a = daftar[(hari - 1) % daftar.length];
+    $('ayat-arab').textContent = a.arab;
+    $('ayat-terjemahan').textContent = `“${a.terjemahan}”`;
+    $('ayat-sumber').textContent = `QS. ${a.surah} (${a.nomorSurah}): ${a.nomorAyat}`;
+  };
+
   const tick = () => {
     const sekarang = new Date();
     const bagian = fJam.formatToParts(sekarang);
@@ -554,6 +629,12 @@
     const detik = Number(ambil('second'));
     const menit = Number(ambil('hour')) * 60 + menitJam;
     const tanggal = fTanggal.format(sekarang);
+
+    const hari = Number(fHari.format(sekarang));
+    if (hari !== hariAyat) {
+      hariAyat = hari;
+      renderAyat(hari);
+    }
 
     $('tidur-tanggal').textContent = tanggal;
     $('tidur-jam').textContent = jamTeks;
@@ -592,6 +673,8 @@
   // ---------- Pengurus DKM ----------
 
   const renderPengurus = (baris, judul) => {
+    // Kolom yang ditampilkan: jabatan lalu nama (nomor tidak ditampilkan)
+    const kolom = [{ kunci: 'jabatan', judul: 'Jabatan' }, { kunci: 'nama', judul: 'Nama' }];
     const kepala = $('pengurus-kepala');
     const isi = $('pengurus-isi');
     kepala.innerHTML = '';
@@ -599,7 +682,7 @@
     $('pengurus-footer').textContent = judul;
     if (!baris || !baris.length) {
       const td = document.createElement('td');
-      td.colSpan = 3;
+      td.colSpan = kolom.length;
       td.className = 'kosong';
       td.textContent = 'Data pengurus belum tersedia';
       const tr = document.createElement('tr');
@@ -607,25 +690,26 @@
       isi.append(tr);
       return;
     }
-    Object.keys(baris[0]).forEach(h => {
+    kolom.forEach(k => {
       const th = document.createElement('th');
-      th.textContent = h.charAt(0).toUpperCase() + h.slice(1);
+      th.textContent = k.judul;
       kepala.append(th);
     });
     baris.forEach(r => {
       const tr = document.createElement('tr');
-      Object.values(r).forEach(v => {
+      kolom.forEach(k => {
         const td = document.createElement('td');
-        td.textContent = v;
+        td.textContent = r[k.kunci] ?? '';
         tr.append(td);
       });
       isi.append(tr);
     });
   };
 
-  const mulai = (data, baris, personel) => {
+  const mulai = (data, baris, personel, kitab) => {
     cfg = data;
     transaksi = baris;
+    quran = kitab;
     jadwal = data.jadwalSholat
       .map(p => ({ ...p, menit: toMenit(p.waktu) }))
       .sort((a, b) => a.menit - b.menit);
@@ -635,6 +719,7 @@
     fTanggal = new Intl.DateTimeFormat('id-ID', {
       timeZone: cfg.zonaWaktuIana, weekday: 'long', day: 'numeric', month: 'long', year: 'numeric'
     });
+    fHari = new Intl.DateTimeFormat('en-US', { timeZone: cfg.zonaWaktuIana, day: 'numeric' });
 
     const a = cfg.masjid.alamat;
     const alamat = [
@@ -674,9 +759,10 @@
   Promise.all([
     ambilTeks(URL_KONFIG),
     ambilTeks(URL_KEUANGAN).then(parseCsv).catch(() => null),
-    ambilTeks(URL_PERSONEL).then(parseCsv).catch(() => null)
+    ambilTeks(URL_PERSONEL).then(parseCsv).catch(() => null),
+    ambilTeks(URL_QURAN).then(JSON.parse).catch(() => null)
   ])
-    .then(([teksKonfig, baris, personel]) => mulai(JSON.parse(teksKonfig), baris, personel))
+    .then(([teksKonfig, baris, personel, kitab]) => mulai(JSON.parse(teksKonfig), baris, personel, kitab))
     .catch(() => $('galat').classList.remove('hidden'));
 })();
 </script>

@@ -1,0 +1,222 @@
+{
+  "keterangan": "31 ayat pendek. Tanggal 1 menampilkan ayat ke-1, tanggal 2 ayat ke-2, dan seterusnya.",
+  "ayat": [
+    {
+      "surah": "Al-Insyirah",
+      "nomorSurah": 94,
+      "nomorAyat": 5,
+      "arab": "فَإِنَّ مَعَ الْعُسْرِ يُسْرًا",
+      "terjemahan": "Maka sesungguhnya bersama kesulitan ada kemudahan."
+    },
+    {
+      "surah": "Al-Insyirah",
+      "nomorSurah": 94,
+      "nomorAyat": 6,
+      "arab": "إِنَّ مَعَ الْعُسْرِ يُسْرًا",
+      "terjemahan": "Sesungguhnya bersama kesulitan ada kemudahan."
+    },
+    {
+      "surah": "Al-Ikhlas",
+      "nomorSurah": 112,
+      "nomorAyat": 1,
+      "arab": "قُلْ هُوَ اللَّهُ أَحَدٌ",
+      "terjemahan": "Katakanlah: Dialah Allah, Yang Maha Esa."
+    },
+    {
+      "surah": "Ad-Duha",
+      "nomorSurah": 93,
+      "nomorAyat": 3,
+      "arab": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ",
+      "terjemahan": "Tuhanmu tidak meninggalkan engkau dan tidak (pula) membenci engkau."
+    },
+    {
+      "surah": "Al-Asr",
+      "nomorSurah": 103,
+      "nomorAyat": 3,
+      "arab": "إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ",
+      "terjemahan": "Kecuali orang-orang yang beriman dan mengerjakan amal saleh serta saling menasihati untuk kebenaran dan saling menasihati untuk kesabaran."
+    },
+    {
+      "surah": "Al-Baqarah",
+      "nomorSurah": 2,
+      "nomorAyat": 152,
+      "arab": "فَاذْكُرُونِي أَذْكُرْكُمْ وَاشْكُرُوا لِي وَلَا تَكْفُرُونِ",
+      "terjemahan": "Maka ingatlah kepada-Ku, niscaya Aku ingat kepadamu. Bersyukurlah kepada-Ku dan janganlah kamu mengingkari (nikmat)-Ku."
+    },
+    {
+      "surah": "Ar-Ra'd",
+      "nomorSurah": 13,
+      "nomorAyat": 28,
+      "arab": "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ",
+      "terjemahan": "Ingatlah, hanya dengan mengingat Allah hati menjadi tenteram."
+    },
+    {
+      "surah": "Al-Baqarah",
+      "nomorSurah": 2,
+      "nomorAyat": 153,
+      "arab": "يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ ۚ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ",
+      "terjemahan": "Wahai orang-orang yang beriman, jadikanlah sabar dan salat sebagai penolongmu. Sesungguhnya Allah beserta orang-orang yang sabar."
+    },
+    {
+      "surah": "Ali 'Imran",
+      "nomorSurah": 3,
+      "nomorAyat": 139,
+      "arab": "وَلَا تَهِنُوا وَلَا تَحْزَنُوا وَأَنتُمُ الْأَعْلَوْنَ إِن كُنتُم مُّؤْمِنِينَ",
+      "terjemahan": "Janganlah kamu merasa lemah dan janganlah (pula) kamu bersedih hati, padahal kamulah orang-orang yang paling tinggi (derajatnya) jika kamu orang-orang beriman."
+    },
+    {
+      "surah": "At-Talaq",
+      "nomorSurah": 65,
+      "nomorAyat": 3,
+      "arab": "وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ ۚ إِنَّ اللَّهَ بَالِغُ أَمْرِهِ",
+      "terjemahan": "Barang siapa bertawakal kepada Allah, niscaya Allah mencukupkan (keperluan)nya. Sesungguhnya Allah melaksanakan urusan (yang dikehendaki)-Nya."
+    },
+    {
+      "surah": "Al-Qamar",
+      "nomorSurah": 54,
+      "nomorAyat": 17,
+      "arab": "وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ",
+      "terjemahan": "Dan sungguh, telah Kami mudahkan Al-Qur'an untuk peringatan. Maka adakah yang mau mengambil pelajaran?"
+    },
+    {
+      "surah": "Al-Hadid",
+      "nomorSurah": 57,
+      "nomorAyat": 4,
+      "arab": "وَهُوَ مَعَكُمْ أَيْنَ مَا كُنتُمْ ۚ وَاللَّهُ بِمَا تَعْمَلُونَ بَصِيرٌ",
+      "terjemahan": "Dia bersama kamu di mana pun kamu berada. Allah Maha Melihat apa yang kamu kerjakan."
+    },
+    {
+      "surah": "Al-Baqarah",
+      "nomorSurah": 2,
+      "nomorAyat": 186,
+      "arab": "فَإِنِّي قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ",
+      "terjemahan": "Maka sesungguhnya Aku dekat. Aku kabulkan doa orang yang berdoa apabila ia memohon kepada-Ku."
+    },
+    {
+      "surah": "Ghafir",
+      "nomorSurah": 40,
+      "nomorAyat": 60,
+      "arab": "وَقَالَ رَبُّكُمُ ادْعُونِي أَسْتَجِبْ لَكُمْ",
+      "terjemahan": "Dan Tuhanmu berfirman: Berdoalah kepada-Ku, niscaya Aku kabulkan permintaanmu."
+    },
+    {
+      "surah": "Yusuf",
+      "nomorSurah": 12,
+      "nomorAyat": 87,
+      "arab": "إِنَّهُ لَا يَيْأَسُ مِن رَّوْحِ اللَّهِ إِلَّا الْقَوْمُ الْكَافِرُونَ",
+      "terjemahan": "Sesungguhnya tidak ada yang berputus asa dari rahmat Allah, kecuali kaum yang kafir."
+    },
+    {
+      "surah": "Al-Baqarah",
+      "nomorSurah": 2,
+      "nomorAyat": 45,
+      "arab": "وَاسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ ۚ وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى الْخَاشِعِينَ",
+      "terjemahan": "Mohonlah pertolongan (kepada Allah) dengan sabar dan salat. Sesungguhnya (salat) itu sangat berat, kecuali bagi orang-orang yang khusyuk."
+    },
+    {
+      "surah": "Al-Fatihah",
+      "nomorSurah": 1,
+      "nomorAyat": 5,
+      "arab": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+      "terjemahan": "Hanya kepada Engkaulah kami menyembah dan hanya kepada Engkaulah kami memohon pertolongan."
+    },
+    {
+      "surah": "Al-Mu'minun",
+      "nomorSurah": 23,
+      "nomorAyat": 118,
+      "arab": "وَقُل رَّبِّ اغْفِرْ وَارْحَمْ وَأَنتَ خَيْرُ الرَّاحِمِينَ",
+      "terjemahan": "Dan katakanlah: Ya Tuhanku, ampunilah dan berilah rahmat, dan Engkau adalah Pemberi rahmat yang paling baik."
+    },
+    {
+      "surah": "Ta-Ha",
+      "nomorSurah": 20,
+      "nomorAyat": 114,
+      "arab": "وَقُل رَّبِّ زِدْنِي عِلْمًا",
+      "terjemahan": "Dan katakanlah: Ya Tuhanku, tambahkanlah ilmu kepadaku."
+    },
+    {
+      "surah": "Al-Hujurat",
+      "nomorSurah": 49,
+      "nomorAyat": 13,
+      "arab": "إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ ۚ إِنَّ اللَّهَ عَلِيمٌ خَبِيرٌ",
+      "terjemahan": "Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah orang yang paling bertakwa. Sesungguhnya Allah Maha Mengetahui lagi Maha Mengenal."
+    },
+    {
+      "surah": "An-Nahl",
+      "nomorSurah": 16,
+      "nomorAyat": 128,
+      "arab": "إِنَّ اللَّهَ مَعَ الَّذِينَ اتَّقَوا وَّالَّذِينَ هُم مُّحْسِنُونَ",
+      "terjemahan": "Sesungguhnya Allah beserta orang-orang yang bertakwa dan orang-orang yang berbuat kebaikan."
+    },
+    {
+      "surah": "Al-Mulk",
+      "nomorSurah": 67,
+      "nomorAyat": 2,
+      "arab": "الَّذِي خَلَقَ الْمَوْتَ وَالْحَيَاةَ لِيَبْلُوَكُمْ أَيُّكُمْ أَحْسَنُ عَمَلًا ۚ وَهُوَ الْعَزِيزُ الْغَفُورُ",
+      "terjemahan": "Yang menciptakan mati dan hidup agar Dia menguji kamu, siapa di antara kamu yang lebih baik amalnya. Dan Dialah Yang Maha Perkasa lagi Maha Pengampun."
+    },
+    {
+      "surah": "Al-'Ankabut",
+      "nomorSurah": 29,
+      "nomorAyat": 69,
+      "arab": "وَالَّذِينَ جَاهَدُوا فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا ۚ وَإِنَّ اللَّهَ لَمَعَ الْمُحْسِنِينَ",
+      "terjemahan": "Dan orang-orang yang bersungguh-sungguh (mencari keridaan) Kami, benar-benar akan Kami tunjukkan kepada mereka jalan-jalan Kami. Sesungguhnya Allah benar-benar beserta orang-orang yang berbuat baik."
+    },
+    {
+      "surah": "Al-Insyirah",
+      "nomorSurah": 94,
+      "nomorAyat": 1,
+      "arab": "أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ",
+      "terjemahan": "Bukankah Kami telah melapangkan dadamu?"
+    },
+    {
+      "surah": "Al-Insyirah",
+      "nomorSurah": 94,
+      "nomorAyat": 4,
+      "arab": "وَرَفَعْنَا لَكَ ذِكْرَكَ",
+      "terjemahan": "Dan Kami tinggikan sebutan (nama)mu bagimu."
+    },
+    {
+      "surah": "Al-Insyirah",
+      "nomorSurah": 94,
+      "nomorAyat": 8,
+      "arab": "وَإِلَىٰ رَبِّكَ فَارْغَبْ",
+      "terjemahan": "Dan hanya kepada Tuhanmulah engkau berharap."
+    },
+    {
+      "surah": "Al-Asr",
+      "nomorSurah": 103,
+      "nomorAyat": 2,
+      "arab": "إِنَّ الْإِنسَانَ لَفِي خُسْرٍ",
+      "terjemahan": "Sesungguhnya manusia benar-benar berada dalam kerugian."
+    },
+    {
+      "surah": "Al-Anfal",
+      "nomorSurah": 8,
+      "nomorAyat": 46,
+      "arab": "وَأَطِيعُوا اللَّهَ وَرَسُولَهُ وَلَا تَنَازَعُوا فَتَفْشَلُوا وَتَذْهَبَ رِيحُكُمْ ۖ وَاصْبِرُوا ۚ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ",
+      "terjemahan": "Taatilah Allah dan Rasul-Nya, dan janganlah kamu berselisih sehingga kamu menjadi gentar dan kekuatanmu hilang. Dan bersabarlah. Sesungguhnya Allah beserta orang-orang yang sabar."
+    },
+    {
+      "surah": "Al-Fajr",
+      "nomorSurah": 89,
+      "nomorAyat": 27,
+      "arab": "يَا أَيَّتُهَا النَّفْسُ الْمُطْمَئِنَّةُ",
+      "terjemahan": "Wahai jiwa yang tenang."
+    },
+    {
+      "surah": "Ali 'Imran",
+      "nomorSurah": 3,
+      "nomorAyat": 173,
+      "arab": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
+      "terjemahan": "Cukuplah Allah menjadi penolong kami dan Dia adalah sebaik-baik pelindung."
+    },
+    {
+      "surah": "Al-Baqarah",
+      "nomorSurah": 2,
+      "nomorAyat": 201,
+      "arab": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+      "terjemahan": "Ya Tuhan kami, berilah kami kebaikan di dunia dan kebaikan di akhirat, dan lindungilah kami dari azab neraka."
+    }
+  ]
+}
