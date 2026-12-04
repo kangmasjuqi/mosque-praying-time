@@ -1,222 +1,2561 @@
 {
-  "keterangan": "31 ayat pendek. Tanggal 1 menampilkan ayat ke-1, tanggal 2 ayat ke-2, dan seterusnya.",
+  "keterangan": "365 ayat pendek acak. Hari ke-N dalam tahun menampilkan ayat ke-N dari daftar ini.",
+  "sumber": "https://equran.id/apidev/v2 (teks Arab & terjemahan Kementerian Agama RI)",
   "ayat": [
     {
-      "surah": "Al-Insyirah",
-      "nomorSurah": 94,
-      "nomorAyat": 5,
-      "arab": "فَإِنَّ مَعَ الْعُسْرِ يُسْرًا",
-      "terjemahan": "Maka sesungguhnya bersama kesulitan ada kemudahan."
+      "surah": "At-Tariq",
+      "nomorSurah": 86,
+      "nomorAyat": 17,
+      "arab": "فَمَهِّلِ الْكٰفِرِيْنَ اَمْهِلْهُمْ رُوَيْدًا ࣖ",
+      "terjemahan": "Maka, tangguhkanlah orang-orang kafir itu. Biarkanlah mereka sejenak (bersenang-senang)."
     },
     {
-      "surah": "Al-Insyirah",
-      "nomorSurah": 94,
+      "surah": "As-Saffat",
+      "nomorSurah": 37,
+      "nomorAyat": 104,
+      "arab": "وَنَادَيْنٰهُ اَنْ يّٰٓاِبْرٰهِيْمُ ۙ",
+      "terjemahan": "Kami memanggil dia, “Wahai Ibrahim,"
+    },
+    {
+      "surah": "Al-Mu'minun",
+      "nomorSurah": 23,
+      "nomorAyat": 57,
+      "arab": "اِنَّ الَّذِيْنَ هُمْ مِّنْ خَشْيَةِ رَبِّهِمْ مُّشْفِقُوْنَ ۙ",
+      "terjemahan": "Sesungguhnya orang-orang yang sangat berhati-hati karena takut (azab) Tuhannya,"
+    },
+    {
+      "surah": "Al-Fath",
+      "nomorSurah": 48,
+      "nomorAyat": 1,
+      "arab": "اِنَّا فَتَحْنَا لَكَ فَتْحًا مُّبِيْنًاۙ",
+      "terjemahan": "Sesungguhnya Kami telah menganugerahkan kepadamu kemenangan yang nyata"
+    },
+    {
+      "surah": "Ar-Rum",
+      "nomorSurah": 30,
+      "nomorAyat": 7,
+      "arab": "يَعْلَمُوْنَ ظَاهِرًا مِّنَ الْحَيٰوةِ الدُّنْيَاۖ وَهُمْ عَنِ الْاٰخِرَةِ هُمْ غٰفِلُوْنَ",
+      "terjemahan": "Mereka mengetahui yang lahir (tampak) dari kehidupan dunia, sedangkan terhadap (kehidupan) akhirat mereka lalai."
+    },
+    {
+      "surah": "As-Saffat",
+      "nomorSurah": 37,
+      "nomorAyat": 87,
+      "arab": "فَمَا ظَنُّكُمْ بِرَبِّ الْعٰلَمِيْنَ",
+      "terjemahan": "Maka, bagaimana anggapanmu terhadap Tuhan semesta alam?”"
+    },
+    {
+      "surah": "Maryam",
+      "nomorSurah": 19,
+      "nomorAyat": 84,
+      "arab": "فَلَا تَعْجَلْ عَلَيْهِمْۗ اِنَّمَا نَعُدُّ لَهُمْ عَدًّا ۗ",
+      "terjemahan": "Maka, janganlah engkau (Nabi Muhammad) tergesa-gesa (memintakan azab) bagi mereka. Sesungguhnya Kami hanyalah menghitung dengan teliti (datangnya siksaan) untuk mereka."
+    },
+    {
+      "surah": "Al-Baqarah",
+      "nomorSurah": 2,
+      "nomorAyat": 46,
+      "arab": "الَّذِيْنَ يَظُنُّوْنَ اَنَّهُمْ مُّلٰقُوْا رَبِّهِمْ وَاَنَّهُمْ اِلَيْهِ رٰجِعُوْنَ ࣖ",
+      "terjemahan": "(yaitu) orang-orang yang meyakini bahwa mereka akan menemui Tuhannya dan hanya kepada-Nya mereka kembali."
+    },
+    {
+      "surah": "Al-Buruj",
+      "nomorSurah": 85,
+      "nomorAyat": 17,
+      "arab": "هَلْ اَتٰىكَ حَدِيْثُ الْجُنُوْدِۙ",
+      "terjemahan": "Sudahkah sampai kepadamu berita tentang bala tentara,"
+    },
+    {
+      "surah": "Al-Anbiya'",
+      "nomorSurah": 21,
+      "nomorAyat": 100,
+      "arab": "لَهُمْ فِيْهَا زَفِيْرٌ وَّهُمْ فِيْهَا لَا يَسْمَعُوْنَ",
+      "terjemahan": "Mereka merintih dan menjerit di dalamnya (neraka) dan mereka di dalamnya tidak dapat mendengar (apa pun)."
+    },
+    {
+      "surah": "Ali 'Imran",
+      "nomorSurah": 3,
+      "nomorAyat": 63,
+      "arab": "فَاِنْ تَوَلَّوْا فَاِنَّ اللّٰهَ عَلِيْمٌ ۢبِالْمُفْسِدِيْنَ ࣖ",
+      "terjemahan": "Jika mereka berpaling, (ketahuilah) bahwa sesungguhnya Allah Maha Mengetahui orang-orang yang berbuat kerusakan."
+    },
+    {
+      "surah": "Hud",
+      "nomorSurah": 11,
+      "nomorAyat": 30,
+      "arab": "وَيٰقَوْمِ مَنْ يَّنْصُرُنِيْ مِنَ اللّٰهِ اِنْ طَرَدْتُّهُمْ ۗ اَفَلَا تَذَكَّرُوْنَ",
+      "terjemahan": "Wahai kaumku, siapakah yang akan menolongku dari (azab) Allah jika aku mengusir mereka (orang-orang yang beriman itu)? Apakah kamu tidak mengambil pelajaran?"
+    },
+    {
+      "surah": "Az-Zariyat",
+      "nomorSurah": 51,
+      "nomorAyat": 9,
+      "arab": "يُّؤْفَكُ عَنْهُ مَنْ اُفِكَۗ",
+      "terjemahan": "Telah dijauhkan darinya (Al-Qur’an dan Rasul) orang yang dipalingkan."
+    },
+    {
+      "surah": "Al-Furqan",
+      "nomorSurah": 25,
+      "nomorAyat": 33,
+      "arab": "وَلَا يَأْتُوْنَكَ بِمَثَلٍ اِلَّا جِئْنٰكَ بِالْحَقِّ وَاَحْسَنَ تَفْسِيْرًا ۗ",
+      "terjemahan": "Tidaklah mereka datang kepadamu (membawa) sesuatu yang aneh, kecuali Kami datangkan kepadamu kebenaran dan penjelasan yang terbaik."
+    },
+    {
+      "surah": "Al-Kahf",
+      "nomorSurah": 18,
+      "nomorAyat": 85,
+      "arab": "فَاَتْبَعَ سَبَبًا",
+      "terjemahan": "Maka, dia menyusuri suatu jalan."
+    },
+    {
+      "surah": "Al-Insyiqaq",
+      "nomorSurah": 84,
+      "nomorAyat": 21,
+      "arab": "وَاِذَا قُرِئَ عَلَيْهِمُ الْقُرْاٰنُ لَا يَسْجُدُوْنَ ۗ ۩",
+      "terjemahan": "Apabila Al-Qur’an dibacakan kepada mereka, mereka tidak (mau) bersujud,"
+    },
+    {
+      "surah": "An-Nahl",
+      "nomorSurah": 16,
+      "nomorAyat": 46,
+      "arab": "اَوْ يَأْخُذَهُمْ فِيْ تَقَلُّبِهِمْ فَمَا هُمْ بِمُعْجِزِيْنَۙ",
+      "terjemahan": "Atau, Allah mengazab mereka pada waktu mereka dalam perjalanan sehingga mereka tidak berdaya menolak (azab itu)."
+    },
+    {
+      "surah": "Saba'",
+      "nomorSurah": 34,
+      "nomorAyat": 52,
+      "arab": "وَّقَالُوْٓا اٰمَنَّا بِهٖۚ وَاَنّٰى لَهُمُ التَّنَاوُشُ مِنْ مَّكَانٍۢ بَعِيْدٍۚ",
+      "terjemahan": "(Ketika melihat azab) mereka berkata, “Kami beriman kepadanya (kebenaran).” Namun, bagaimana mungkin (di akhirat) mereka dapat mencapai keimanan (dengan mudah) dari tempat yang jauh (dunia fana)?"
+    },
+    {
+      "surah": "Al-Anbiya'",
+      "nomorSurah": 21,
+      "nomorAyat": 61,
+      "arab": "قَالُوْا فَأْتُوْا بِهٖ عَلٰٓى اَعْيُنِ النَّاسِ لَعَلَّهُمْ يَشْهَدُوْنَ",
+      "terjemahan": "Mereka berkata, “(Kalau demikian,) bawalah dia dengan diperlihatkan kepada orang banyak agar mereka menyaksikan(-nya).”"
+    },
+    {
+      "surah": "Al-Hijr",
+      "nomorSurah": 15,
+      "nomorAyat": 36,
+      "arab": "قَالَ رَبِّ فَاَنْظِرْنِيْٓ اِلٰى يَوْمِ يُبْعَثُوْنَ",
+      "terjemahan": "(Iblis) berkata, “Wahai Tuhanku, tangguhkanlah (usia)-ku sampai hari mereka (manusia) dibangkitkan.”"
+    },
+    {
+      "surah": "Asy-Syu'ara'",
+      "nomorSurah": 26,
+      "nomorAyat": 224,
+      "arab": "وَالشُّعَرَاۤءُ يَتَّبِعُهُمُ الْغَاوٗنَ ۗ",
+      "terjemahan": "Para penyair itu diikuti oleh orang-orang yang sesat."
+    },
+    {
+      "surah": "As-Saff",
+      "nomorSurah": 61,
+      "nomorAyat": 2,
+      "arab": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْا لِمَ تَقُوْلُوْنَ مَا لَا تَفْعَلُوْنَ",
+      "terjemahan": "Wahai orang-orang yang beriman, mengapa kamu mengatakan sesuatu yang tidak kamu kerjakan?"
+    },
+    {
+      "surah": "Al-Anbiya'",
+      "nomorSurah": 21,
+      "nomorAyat": 10,
+      "arab": "لَقَدْ اَنْزَلْنَآ اِلَيْكُمْ كِتٰبًا فِيْهِ ذِكْرُكُمْۗ اَفَلَا تَعْقِلُوْنَ ࣖ",
+      "terjemahan": "Sungguh, Kami benar-benar telah menurunkan kepadamu sebuah Kitab (Al-Qur’an) yang di dalamnya terdapat peringatan bagimu. Apakah kamu tidak mengerti?"
+    },
+    {
+      "surah": "Al-Muddassir",
+      "nomorSurah": 74,
+      "nomorAyat": 19,
+      "arab": "فَقُتِلَ كَيْفَ قَدَّرَۙ",
+      "terjemahan": "Maka, binasalah dia. Bagaimanakah dia menetapkan?"
+    },
+    {
+      "surah": "An-Naml",
+      "nomorSurah": 27,
+      "nomorAyat": 35,
+      "arab": "وَاِنِّيْ مُرْسِلَةٌ اِلَيْهِمْ بِهَدِيَّةٍ فَنٰظِرَةٌ ۢبِمَ يَرْجِعُ الْمُرْسَلُوْنَ",
+      "terjemahan": "Sesungguhnya aku akan mengirim utusan kepada mereka dengan (membawa) hadiah dan (aku) akan menunggu apa yang akan dibawa kembali oleh para utusan itu.”"
+    },
+    {
+      "surah": "Al-Mutaffifin",
+      "nomorSurah": 83,
+      "nomorAyat": 20,
+      "arab": "كِتٰبٌ مَّرْقُوْمٌۙ",
+      "terjemahan": "(Itulah) kitab yang berisi catatan (amal)"
+    },
+    {
+      "surah": "Al-Baqarah",
+      "nomorSurah": 2,
+      "nomorAyat": 42,
+      "arab": "وَلَا تَلْبِسُوا الْحَقَّ بِالْبَاطِلِ وَتَكْتُمُوا الْحَقَّ وَاَنْتُمْ تَعْلَمُوْنَ",
+      "terjemahan": "Janganlah kamu campuradukkan kebenaran dengan kebatilan dan (jangan pula) kamu sembunyikan kebenaran, sedangkan kamu mengetahui(-nya)."
+    },
+    {
+      "surah": "Al-Kausar",
+      "nomorSurah": 108,
+      "nomorAyat": 2,
+      "arab": "فَصَلِّ لِرَبِّكَ وَانْحَرْۗ",
+      "terjemahan": "Maka, laksanakanlah salat karena Tuhanmu dan berkurbanlah!"
+    },
+    {
+      "surah": "Al-Furqan",
+      "nomorSurah": 25,
+      "nomorAyat": 64,
+      "arab": "وَالَّذِيْنَ يَبِيْتُوْنَ لِرَبِّهِمْ سُجَّدًا وَّقِيَامًا",
+      "terjemahan": "Dan, orang-orang yang mengisi waktu malamnya untuk beribadah kepada Tuhan mereka dengan bersujud dan berdiri."
+    },
+    {
+      "surah": "Al-Mursalat",
+      "nomorSurah": 77,
+      "nomorAyat": 18,
+      "arab": "كَذٰلِكَ نَفْعَلُ بِالْمُجْرِمِيْنَ",
+      "terjemahan": "Demikianlah Kami memperlakukan para pendurhaka."
+    },
+    {
+      "surah": "Taha",
+      "nomorSurah": 20,
+      "nomorAyat": 102,
+      "arab": "يَّوْمَ يُنْفَخُ فِى الصُّوْرِ وَنَحْشُرُ الْمُجْرِمِيْنَ يَوْمَىِٕذٍ زُرْقًا ۖ",
+      "terjemahan": "(yaitu) pada hari ketika sangkakala ditiup. Pada hari itu Kami kumpulkan para pendurhaka dengan (wajah) pucat (penuh ketakutan)."
+    },
+    {
+      "surah": "An-Nazi'at",
+      "nomorSurah": 79,
+      "nomorAyat": 37,
+      "arab": "فَاَمَّا مَنْ طَغٰىۖ",
+      "terjemahan": "Adapun orang yang melampaui batas"
+    },
+    {
+      "surah": "Al-Qasas",
+      "nomorSurah": 28,
+      "nomorAyat": 33,
+      "arab": "قَالَ رَبِّ اِنِّيْ قَتَلْتُ مِنْهُمْ نَفْسًا فَاَخَافُ اَنْ يَّقْتُلُوْنِ",
+      "terjemahan": "(Musa) berkata, “Ya Tuhanku, sesungguhnya aku telah membunuh seseorang dari mereka sehingga aku takut mereka akan membunuhku."
+    },
+    {
+      "surah": "Asy-Syu'ara'",
+      "nomorSurah": 26,
+      "nomorAyat": 193,
+      "arab": "نَزَلَ بِهِ الرُّوْحُ الْاَمِيْنُ ۙ",
+      "terjemahan": "Ia (Al-Qur’an) dibawa turun oleh Ruhulamin (Jibril)."
+    },
+    {
+      "surah": "Taha",
+      "nomorSurah": 20,
+      "nomorAyat": 70,
+      "arab": "فَاُلْقِيَ السَّحَرَةُ سُجَّدًا قَالُوْٓا اٰمَنَّا بِرَبِّ هٰرُوْنَ وَمُوْسٰى",
+      "terjemahan": "Lalu, para penyihir itu merunduk sujud seraya berkata, “Kami telah percaya kepada Tuhannya Harun dan Musa.”"
+    },
+    {
+      "surah": "An-Nahl",
+      "nomorSurah": 16,
+      "nomorAyat": 19,
+      "arab": "وَاللّٰهُ يَعْلَمُ مَا تُسِرُّوْنَ وَمَا تُعْلِنُوْنَ",
+      "terjemahan": "Allah mengetahui apa yang kamu rahasiakan dan apa yang kamu tampakkan."
+    },
+    {
+      "surah": "Al-Mutaffifin",
+      "nomorSurah": 83,
+      "nomorAyat": 5,
+      "arab": "لِيَوْمٍ عَظِيْمٍۙ",
+      "terjemahan": "pada suatu hari yang besar (Kiamat),"
+    },
+    {
+      "surah": "Al-Waqi'ah",
+      "nomorSurah": 56,
+      "nomorAyat": 12,
+      "arab": "فِيْ جَنّٰتِ النَّعِيْمِ",
+      "terjemahan": "(Mereka) berada dalam surga (yang penuh) kenikmatan."
+    },
+    {
+      "surah": "As-Saffat",
+      "nomorSurah": 37,
+      "nomorAyat": 59,
+      "arab": "اِلَّا مَوْتَتَنَا الْاُوْلٰى وَمَا نَحْنُ بِمُعَذَّبِيْنَ",
+      "terjemahan": "kecuali kematian kita yang pertama saja (di dunia) dan kita tidak akan diazab (di akhirat ini)?”"
+    },
+    {
+      "surah": "Al-Qamar",
+      "nomorSurah": 54,
+      "nomorAyat": 22,
+      "arab": "وَلَقَدْ يَسَّرْنَا الْقُرْاٰنَ لِلذِّكْرِ فَهَلْ مِنْ مُّدَّكِرٍ ࣖ",
+      "terjemahan": "Sungguh, Kami benar-benar telah memudahkan Al-Qur’an sebagai pelajaran. Maka, adakah orang yang mau mengambil pelajaran?"
+    },
+    {
+      "surah": "Ali 'Imran",
+      "nomorSurah": 3,
+      "nomorAyat": 51,
+      "arab": "اِنَّ اللّٰهَ رَبِّيْ وَرَبُّكُمْ فَاعْبُدُوْهُ ۗهٰذَا صِرَاطٌ مُّسْتَقِيْمٌ",
+      "terjemahan": "Sesungguhnya Allah itu Tuhanku dan Tuhanmu. Oleh karena itu, sembahlah Dia. Inilah jalan yang lurus.”"
+    },
+    {
+      "surah": "Al-Anbiya'",
+      "nomorSurah": 21,
+      "nomorAyat": 106,
+      "arab": "اِنَّ فِيْ هٰذَا لَبَلٰغًا لِّقَوْمٍ عٰبِدِيْنَ ۗ",
+      "terjemahan": "Sesungguhnya di dalam (Al-Qur’an) ini benar-benar terdapat pesan (yang jelas) bagi kaum penyembah (Allah)."
+    },
+    {
+      "surah": "Al-Humazah",
+      "nomorSurah": 104,
+      "nomorAyat": 3,
+      "arab": "يَحْسَبُ اَنَّ مَالَهٗٓ اَخْلَدَهٗۚ",
+      "terjemahan": "Dia (manusia) mengira bahwa hartanya dapat mengekalkannya."
+    },
+    {
+      "surah": "Nuh",
+      "nomorSurah": 71,
+      "nomorAyat": 22,
+      "arab": "وَمَكَرُوْا مَكْرًا كُبَّارًاۚ",
+      "terjemahan": "Mereka pun melakukan tipu daya yang sangat besar."
+    },
+    {
+      "surah": "Al-Baqarah",
+      "nomorSurah": 2,
+      "nomorAyat": 18,
+      "arab": "صُمٌّ ۢ بُكْمٌ عُمْيٌ فَهُمْ لَا يَرْجِعُوْنَۙ",
+      "terjemahan": "(Mereka) tuli, bisu, lagi buta, sehingga mereka tidak dapat kembali."
+    },
+    {
+      "surah": "Az-Zariyat",
+      "nomorSurah": 51,
+      "nomorAyat": 36,
+      "arab": "فَمَا وَجَدْنَا فِيْهَا غَيْرَ بَيْتٍ مِّنَ الْمُسْلِمِيْنَۚ",
+      "terjemahan": "Kami tidak mendapati di dalamnya, kecuali sebuah rumah dari orang-orang muslim (Lut dan keluarganya)."
+    },
+    {
+      "surah": "Al-Haqqah",
+      "nomorSurah": 69,
+      "nomorAyat": 36,
+      "arab": "وَّلَا طَعَامٌ اِلَّا مِنْ غِسْلِيْنٍۙ",
+      "terjemahan": "Tidak ada makanan (baginya), kecuali dari darah dan nanah."
+    },
+    {
+      "surah": "At-Tariq",
+      "nomorSurah": 86,
+      "nomorAyat": 9,
+      "arab": "يَوْمَ تُبْلَى السَّرَاۤىِٕرُۙ",
+      "terjemahan": "pada hari ditampakkan segala rahasia."
+    },
+    {
+      "surah": "Maryam",
+      "nomorSurah": 19,
+      "nomorAyat": 27,
+      "arab": "فَاَتَتْ بِهٖ قَوْمَهَا تَحْمِلُهٗ ۗقَالُوْا يٰمَرْيَمُ لَقَدْ جِئْتِ شَيْـًٔا فَرِيًّا",
+      "terjemahan": "Dia (Maryam) membawa dia (bayi itu) kepada kaumnya dengan menggendongnya. Mereka (kaumnya) berkata, “Wahai Maryam, sungguh, engkau benar-benar telah membawa sesuatu yang sangat mungkar."
+    },
+    {
+      "surah": "Az-Zariyat",
+      "nomorSurah": 51,
+      "nomorAyat": 12,
+      "arab": "يَسْـَٔلُوْنَ اَيَّانَ يَوْمُ الدِّيْنِۗ",
+      "terjemahan": "Mereka bertanya, “Kapankah hari Pembalasan itu?”"
+    },
+    {
+      "surah": "An-Najm",
+      "nomorSurah": 53,
+      "nomorAyat": 44,
+      "arab": "وَاَنَّهٗ هُوَ اَمَاتَ وَاَحْيَاۙ",
+      "terjemahan": "bahwa sesungguhnya Dialah yang mematikan dan menghidupkan,"
+    },
+    {
+      "surah": "An-Nazi'at",
+      "nomorSurah": 79,
+      "nomorAyat": 24,
+      "arab": "فَقَالَ اَنَا۠ رَبُّكُمُ الْاَعْلٰىۖ",
+      "terjemahan": "Dia berkata, “Akulah Tuhanmu yang paling tinggi.”"
+    },
+    {
+      "surah": "Al-Mu'minun",
+      "nomorSurah": 23,
+      "nomorAyat": 67,
+      "arab": "مُسْتَكْبِرِيْنَۙ بِهٖ سٰمِرًا تَهْجُرُوْنَ",
+      "terjemahan": "dengan menyombongkan diri dan mengucapkan perkataan-perkataan keji terhadapnya (Al-Qur’an) pada waktu kamu bercakap-cakap pada malam hari."
+    },
+    {
+      "surah": "Asy-Syura",
+      "nomorSurah": 42,
+      "nomorAyat": 30,
+      "arab": "وَمَآ اَصَابَكُمْ مِّنْ مُّصِيْبَةٍ فَبِمَا كَسَبَتْ اَيْدِيْكُمْ وَيَعْفُوْا عَنْ كَثِيْرٍۗ",
+      "terjemahan": "Musibah apa pun yang menimpa kamu adalah karena perbuatan tanganmu sendiri dan (Allah) memaafkan banyak (kesalahanmu)."
+    },
+    {
+      "surah": "Al-Mutaffifin",
+      "nomorSurah": 83,
+      "nomorAyat": 34,
+      "arab": "فَالْيَوْمَ الَّذِيْنَ اٰمَنُوْا مِنَ الْكُفَّارِ يَضْحَكُوْنَۙ",
+      "terjemahan": "Pada hari ini (hari Kiamat), orang-orang yang berimanlah yang mentertawakan orang-orang kafir."
+    },
+    {
+      "surah": "Al-Qalam",
+      "nomorSurah": 68,
+      "nomorAyat": 33,
+      "arab": "كَذٰلِكَ الْعَذَابُۗ وَلَعَذَابُ الْاٰخِرَةِ اَكْبَرُۘ لَوْ كَانُوْا يَعْلَمُوْنَ ࣖ",
+      "terjemahan": "Seperti itulah azab (di dunia). Sungguh, azab akhirat lebih besar sekiranya mereka mengetahui."
+    },
+    {
+      "surah": "Al-Ma'un",
+      "nomorSurah": 107,
+      "nomorAyat": 4,
+      "arab": "فَوَيْلٌ لِّلْمُصَلِّيْنَۙ",
+      "terjemahan": "Celakalah orang-orang yang melaksanakan salat,"
+    },
+    {
+      "surah": "Nuh",
+      "nomorSurah": 71,
+      "nomorAyat": 8,
+      "arab": "ثُمَّ اِنِّيْ دَعَوْتُهُمْ جِهَارًاۙ",
+      "terjemahan": "Kemudian, sesungguhnya aku menyeru mereka dengan cara terang-terangan."
+    },
+    {
+      "surah": "An-Nisa'",
+      "nomorSurah": 4,
+      "nomorAyat": 70,
+      "arab": "ذٰلِكَ الْفَضْلُ مِنَ اللّٰهِ ۗوَكَفٰى بِاللّٰهِ عَلِيْمًا ࣖ",
+      "terjemahan": "Itulah karunia dari Allah. Cukuplah Allah Yang Maha Mengetahui."
+    },
+    {
+      "surah": "An-Naba'",
+      "nomorSurah": 78,
+      "nomorAyat": 39,
+      "arab": "ذٰلِكَ الْيَوْمُ الْحَقُّۚ فَمَنْ شَاۤءَ اتَّخَذَ اِلٰى رَبِّهٖ مَاٰبًا",
+      "terjemahan": "Itulah hari yang hak (pasti terjadi). Siapa yang menghendaki (keselamatan) niscaya menempuh jalan kembali kepada Tuhannya (dengan beramal saleh)."
+    },
+    {
+      "surah": "Al-Fajr",
+      "nomorSurah": 89,
+      "nomorAyat": 11,
+      "arab": "الَّذِيْنَ طَغَوْا فِى الْبِلَادِۖ",
+      "terjemahan": "yang berbuat sewenang-wenang dalam negeri,"
+    },
+    {
+      "surah": "An-Najm",
+      "nomorSurah": 53,
+      "nomorAyat": 4,
+      "arab": "اِنْ هُوَ اِلَّا وَحْيٌ يُّوْحٰىۙ",
+      "terjemahan": "Ia (Al-Qur’an itu) tidak lain, kecuali wahyu yang disampaikan (kepadanya)"
+    },
+    {
+      "surah": "Al-Mujadilah",
+      "nomorSurah": 58,
+      "nomorAyat": 21,
+      "arab": "كَتَبَ اللّٰهُ لَاَغْلِبَنَّ اَنَا۠ وَرُسُلِيْۗ اِنَّ اللّٰهَ قَوِيٌّ عَزِيْزٌ",
+      "terjemahan": "Allah telah menetapkan, “Aku dan rasul-rasul-Ku pasti menang.” Sesungguhnya Allah Maha Kuat lagi Maha Perkasa."
+    },
+    {
+      "surah": "Al-Ikhlas",
+      "nomorSurah": 112,
+      "nomorAyat": 2,
+      "arab": "اَللّٰهُ الصَّمَدُۚ",
+      "terjemahan": "Allah tempat meminta segala sesuatu."
+    },
+    {
+      "surah": "Al-Balad",
+      "nomorSurah": 90,
+      "nomorAyat": 7,
+      "arab": "اَيَحْسَبُ اَنْ لَّمْ يَرَهٗٓ اَحَدٌۗ",
+      "terjemahan": "Apakah dia mengira bahwa tidak ada seorang pun yang melihatnya?"
+    },
+    {
+      "surah": "At-Takasur",
+      "nomorSurah": 102,
       "nomorAyat": 6,
-      "arab": "إِنَّ مَعَ الْعُسْرِ يُسْرًا",
-      "terjemahan": "Sesungguhnya bersama kesulitan ada kemudahan."
+      "arab": "لَتَرَوُنَّ الْجَحِيْمَۙ",
+      "terjemahan": "Pasti kamu benar-benar akan melihat (neraka) Jahim."
+    },
+    {
+      "surah": "Al-Insyiqaq",
+      "nomorSurah": 84,
+      "nomorAyat": 3,
+      "arab": "وَاِذَا الْاَرْضُ مُدَّتْۙ",
+      "terjemahan": "Apabila bumi diratakan,"
+    },
+    {
+      "surah": "An-Nahl",
+      "nomorSurah": 16,
+      "nomorAyat": 82,
+      "arab": "فَاِنْ تَوَلَّوْا فَاِنَّمَا عَلَيْكَ الْبَلٰغُ الْمُبِيْنُ",
+      "terjemahan": "Jika mereka (kaum musyrik) berpaling, sesungguhnya kewajibanmu (Nabi Muhammad) hanyalah (melakukan) penyampaian yang jelas."
+    },
+    {
+      "surah": "An-Nur",
+      "nomorSurah": 24,
+      "nomorAyat": 56,
+      "arab": "وَاَقِيْمُوا الصَّلٰوةَ وَاٰتُوا الزَّكٰوةَ وَاَطِيْعُوا الرَّسُوْلَ لَعَلَّكُمْ تُرْحَمُوْنَ",
+      "terjemahan": "Dirikanlah salat, tunaikanlah zakat, dan taatlah kepada Rasul (Nabi Muhammad) agar kamu dirahmati."
+    },
+    {
+      "surah": "Al-Baqarah",
+      "nomorSurah": 2,
+      "nomorAyat": 2,
+      "arab": "ذٰلِكَ الْكِتٰبُ لَا رَيْبَ ۛ فِيْهِ ۛ هُدًى لِّلْمُتَّقِيْنَۙ",
+      "terjemahan": "Kitab (Al-Qur’an) ini tidak ada keraguan di dalamnya; (ia merupakan) petunjuk bagi orang-orang yang bertakwa,"
+    },
+    {
+      "surah": "Al-Qiyamah",
+      "nomorSurah": 75,
+      "nomorAyat": 37,
+      "arab": "اَلَمْ يَكُ نُطْفَةً مِّنْ مَّنِيٍّ يُّمْنٰى",
+      "terjemahan": "Bukankah dia dahulu setetes mani yang ditumpahkan (ke dalam rahim)?"
+    },
+    {
+      "surah": "Sad",
+      "nomorSurah": 38,
+      "nomorAyat": 42,
+      "arab": "اُرْكُضْ بِرِجْلِكَۚ هٰذَا مُغْتَسَلٌۢ بَارِدٌ وَّشَرَابٌ",
+      "terjemahan": "(Allah berfirman,) “Entakkanlah kakimu (ke bumi)! Inilah air yang sejuk untuk mandi dan minum.”"
+    },
+    {
+      "surah": "Al-Mursalat",
+      "nomorSurah": 77,
+      "nomorAyat": 1,
+      "arab": "وَالْمُرْسَلٰتِ عُرْفًاۙ",
+      "terjemahan": "Demi (malaikat-malaikat) yang diutus untuk membawa kebaikan"
+    },
+    {
+      "surah": "Asy-Syu'ara'",
+      "nomorSurah": 26,
+      "nomorAyat": 202,
+      "arab": "فَيَأْتِيَهُمْ بَغْتَةً وَّهُمْ لَا يَشْعُرُوْنَ ۙ",
+      "terjemahan": "Maka, datanglah ia (azab) kepada mereka secara tiba-tiba, sedangkan mereka tidak menyadarinya."
+    },
+    {
+      "surah": "At-Tagabun",
+      "nomorSurah": 64,
+      "nomorAyat": 13,
+      "arab": "اَللّٰهُ لَآ اِلٰهَ اِلَّا هُوَۗ وَعَلَى اللّٰهِ فَلْيَتَوَكَّلِ الْمُؤْمِنُوْنَ",
+      "terjemahan": "(Dialah) Allah. Tidak ada tuhan selain Dia. Kepada Allahlah hendaknya orang-orang mukmin itu bertawakal."
+    },
+    {
+      "surah": "Al-Infitar",
+      "nomorSurah": 82,
+      "nomorAyat": 8,
+      "arab": "فِيْٓ اَيِّ صُوْرَةٍ مَّا شَاۤءَ رَكَّبَكَۗ",
+      "terjemahan": "Dalam bentuk apa saja yang dikehendaki, Dia menyusun (tubuh)-mu."
+    },
+    {
+      "surah": "Al-Mu'minun",
+      "nomorSurah": 23,
+      "nomorAyat": 52,
+      "arab": "وَاِنَّ هٰذِهٖٓ اُمَّتُكُمْ اُمَّةً وَّاحِدَةً وَّاَنَا۠ رَبُّكُمْ فَاتَّقُوْنِ",
+      "terjemahan": "Sesungguhnya (agama tauhid) inilah agama kamu, agama yang satu, dan Akulah Tuhanmu. Maka, bertakwalah kepada-Ku.”"
+    },
+    {
+      "surah": "An-Nahl",
+      "nomorSurah": 16,
+      "nomorAyat": 1,
+      "arab": "اَتٰىٓ اَمْرُ اللّٰهِ فَلَا تَسْتَعْجِلُوْهُ ۗسُبْحٰنَهٗ وَتَعٰلٰى عَمَّا يُشْرِكُوْنَ",
+      "terjemahan": "Ketetapan Allah pasti datang. Maka, janganlah kamu meminta agar dipercepat (kedatangan)-nya. Maha Suci dan Maha Tinggi Dia dari apa yang mereka persekutukan."
+    },
+    {
+      "surah": "Al-Haqqah",
+      "nomorSurah": 69,
+      "nomorAyat": 50,
+      "arab": "وَاِنَّهٗ لَحَسْرَةٌ عَلَى الْكٰفِرِيْنَۚ",
+      "terjemahan": "Sesungguhnya ia (pendustaan terhadap Al-Qur’an) benar-benar menjadi penyesalan bagi orang-orang kafir (di akhirat)."
+    },
+    {
+      "surah": "Al-Ma'arij",
+      "nomorSurah": 70,
+      "nomorAyat": 9,
+      "arab": "وَتَكُوْنُ الْجِبَالُ كَالْعِهْنِۙ",
+      "terjemahan": "gunung-gunung menjadi seperti bulu (yang beterbangan),"
+    },
+    {
+      "surah": "Yusuf",
+      "nomorSurah": 12,
+      "nomorAyat": 22,
+      "arab": "وَلَمَّا بَلَغَ اَشُدَّهٗٓ اٰتَيْنٰهُ حُكْمًا وَّعِلْمًا ۗوَكَذٰلِكَ نَجْزِى الْمُحْسِنِيْنَ",
+      "terjemahan": "Ketika dia telah cukup dewasa, Kami berikan kepadanya kearifan dan ilmu. Demikianlah, Kami memberi balasan kepada orang-orang yang berbuat baik."
+    },
+    {
+      "surah": "Al-A'la",
+      "nomorSurah": 87,
+      "nomorAyat": 17,
+      "arab": "وَالْاٰخِرَةُ خَيْرٌ وَّاَبْقٰىۗ",
+      "terjemahan": "padahal kehidupan akhirat itu lebih baik dan lebih kekal."
+    },
+    {
+      "surah": "Al-Muddassir",
+      "nomorSurah": 74,
+      "nomorAyat": 33,
+      "arab": "وَالَّيْلِ اِذْ اَدْبَرَۙ",
+      "terjemahan": "demi malam ketika telah berlalu,"
+    },
+    {
+      "surah": "Asy-Syu'ara'",
+      "nomorSurah": 26,
+      "nomorAyat": 104,
+      "arab": "وَاِنَّ رَبَّكَ لَهُوَ الْعَزِيْزُ الرَّحِيْمُ ࣖ",
+      "terjemahan": "Sesungguhnya Tuhanmu, Dialah yang benar-benar Maha Perkasa lagi Maha Penyayang."
+    },
+    {
+      "surah": "Maryam",
+      "nomorSurah": 19,
+      "nomorAyat": 56,
+      "arab": "وَاذْكُرْ فِى الْكِتٰبِ اِدْرِيْسَۖ اِنَّهٗ كَانَ صِدِّيْقًا نَّبِيًّا ۙ",
+      "terjemahan": "Ceritakanlah (Nabi Muhammad kisah) Idris di dalam Kitab (Al-Qur’an). Sesungguhnya dia adalah orang yang sangat benar dan membenarkan lagi seorang nabi."
+    },
+    {
+      "surah": "Ar-Ra'd",
+      "nomorSurah": 13,
+      "nomorAyat": 29,
+      "arab": "اَلَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ طُوْبٰى لَهُمْ وَحُسْنُ مَاٰبٍ",
+      "terjemahan": "Orang-orang yang beriman dan beramal saleh, bagi mereka kebahagiaan dan tempat kembali yang baik."
+    },
+    {
+      "surah": "Al-Humazah",
+      "nomorSurah": 104,
+      "nomorAyat": 7,
+      "arab": "الَّتِيْ تَطَّلِعُ عَلَى الْاَفْـِٕدَةِۗ",
+      "terjemahan": "yang (membakar) naik sampai ke hati."
+    },
+    {
+      "surah": "Al-Qari'ah",
+      "nomorSurah": 101,
+      "nomorAyat": 1,
+      "arab": "اَلْقَارِعَةُۙ",
+      "terjemahan": "Al-Qāri‘ah (hari Kiamat yang menggetarkan)."
+    },
+    {
+      "surah": "Al-Mu'minun",
+      "nomorSurah": 23,
+      "nomorAyat": 59,
+      "arab": "وَالَّذِيْنَ هُمْ بِرَبِّهِمْ لَا يُشْرِكُوْنَ ۙ",
+      "terjemahan": "orang-orang yang tidak mempersekutukan Tuhannya,"
+    },
+    {
+      "surah": "Nuh",
+      "nomorSurah": 71,
+      "nomorAyat": 17,
+      "arab": "وَاللّٰهُ اَنْۢبَتَكُمْ مِّنَ الْاَرْضِ نَبَاتًاۙ",
+      "terjemahan": "Allah benar-benar menciptakanmu dari tanah."
+    },
+    {
+      "surah": "Al-'Adiyat",
+      "nomorSurah": 100,
+      "nomorAyat": 5,
+      "arab": "فَوَسَطْنَ بِهٖ جَمْعًاۙ",
+      "terjemahan": "lalu menyerbu ke tengah-tengah kumpulan musuh,"
+    },
+    {
+      "surah": "Az-Zalzalah",
+      "nomorSurah": 99,
+      "nomorAyat": 7,
+      "arab": "فَمَنْ يَّعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَّرَهٗۚ",
+      "terjemahan": "Siapa yang mengerjakan kebaikan seberat zarah, dia akan melihat (balasan)-nya."
+    },
+    {
+      "surah": "Asy-Syu'ara'",
+      "nomorSurah": 26,
+      "nomorAyat": 48,
+      "arab": "رَبِّ مُوْسٰى وَهٰرُوْنَ",
+      "terjemahan": "(yaitu) Tuhannya Musa dan Harun.”"
+    },
+    {
+      "surah": "Al-Mulk",
+      "nomorSurah": 67,
+      "nomorAyat": 1,
+      "arab": "تَبٰرَكَ الَّذِيْ بِيَدِهِ الْمُلْكُۖ وَهُوَ عَلٰى كُلِّ شَيْءٍ قَدِيْرٌۙ",
+      "terjemahan": "Maha Berkah Zat yang menguasai (segala) kerajaan dan Dia Maha Kuasa atas segala sesuatu,"
+    },
+    {
+      "surah": "As-Saffat",
+      "nomorSurah": 37,
+      "nomorAyat": 53,
+      "arab": "ءَاِذَا مِتْنَا وَكُنَّا تُرَابًا وَّعِظَامًا ءَاِنَّا لَمَدِيْنُوْنَ",
+      "terjemahan": "Apabila kami telah mati (lalu) menjadi tanah dan tulang-belulang, apakah kami benar-benar (akan dibangkitkan untuk) diberi balasan?’”"
+    },
+    {
+      "surah": "Al-Fath",
+      "nomorSurah": 48,
+      "nomorAyat": 13,
+      "arab": "وَمَنْ لَّمْ يُؤْمِنْۢ بِاللّٰهِ وَرَسُوْلِهٖ فَاِنَّآ اَعْتَدْنَا لِلْكٰفِرِيْنَ سَعِيْرًا",
+      "terjemahan": "Siapa yang tidak beriman kepada Allah dan Rasul-Nya, sesungguhnya Kami telah menyediakan untuk orang-orang kafir itu (neraka) Sa‘ir (yang menyala-nyala)."
+    },
+    {
+      "surah": "Az-Zumar",
+      "nomorSurah": 39,
+      "nomorAyat": 31,
+      "arab": "ثُمَّ اِنَّكُمْ يَوْمَ الْقِيٰمَةِ عِنْدَ رَبِّكُمْ تَخْتَصِمُوْنَ ࣖ   ۔",
+      "terjemahan": "Kemudian, sesungguhnya kamu sekalian pada hari Kiamat akan berbantah-bantahan di hadapan Tuhanmu."
+    },
+    {
+      "surah": "Yunus",
+      "nomorSurah": 10,
+      "nomorAyat": 105,
+      "arab": "وَاَنْ اَقِمْ وَجْهَكَ لِلدِّيْنِ حَنِيْفًاۚ وَلَا تَكُوْنَنَّ مِنَ الْمُشْرِكِيْنَ",
+      "terjemahan": "(Aku juga diperintah dengan firman-Nya), “Hadapkanlah wajahmu kepada agama (Islam) dengan lurus dan janganlah sekali-kali engkau termasuk orang-orang musyrik."
+    },
+    {
+      "surah": "Al-Mu'minun",
+      "nomorSurah": 23,
+      "nomorAyat": 79,
+      "arab": "وَهُوَ الَّذِيْ ذَرَاَكُمْ فِى الْاَرْضِ وَاِلَيْهِ تُحْشَرُوْنَ",
+      "terjemahan": "Dialah yang menciptakan dan mengembangbiakkan kamu di bumi dan kepada-Nyalah kamu akan dikumpulkan."
+    },
+    {
+      "surah": "Al-A'raf",
+      "nomorSurah": 7,
+      "nomorAyat": 177,
+      "arab": "سَاۤءَ مَثَلًا ۨالْقَوْمُ الَّذِيْنَ كَذَّبُوْا بِاٰيٰتِنَا وَاَنْفُسَهُمْ كَانُوْا يَظْلِمُوْنَ",
+      "terjemahan": "Sangat buruk perumpamaan kaum yang mendustakan ayat-ayat Kami. Mereka hanya menzalimi diri mereka sendiri."
+    },
+    {
+      "surah": "Al-Mu'minun",
+      "nomorSurah": 23,
+      "nomorAyat": 111,
+      "arab": "اِنِّيْ جَزَيْتُهُمُ الْيَوْمَ بِمَا صَبَرُوْٓاۙ اَنَّهُمْ هُمُ الْفَاۤىِٕزُوْنَ",
+      "terjemahan": "Sesungguhnya pada hari ini Aku memberi balasan kepada mereka karena kesabaran mereka. Sesungguhnya mereka itulah orang-orang yang menang."
+    },
+    {
+      "surah": "Al-Muzzammil",
+      "nomorSurah": 73,
+      "nomorAyat": 4,
+      "arab": "اَوْ زِدْ عَلَيْهِ وَرَتِّلِ الْقُرْاٰنَ تَرْتِيْلًاۗ",
+      "terjemahan": "atau lebih dari (seperdua) itu. Bacalah Al-Qur’an itu dengan perlahan-lahan."
+    },
+    {
+      "surah": "Asy-Syura",
+      "nomorSurah": 42,
+      "nomorAyat": 41,
+      "arab": "وَلَمَنِ انْتَصَرَ بَعْدَ ظُلْمِهٖ فَاُولٰۤىِٕكَ مَا عَلَيْهِمْ مِّنْ سَبِيْلٍۗ",
+      "terjemahan": "Akan tetapi, sungguh siapa yang membela diri setelah teraniaya, tidak ada satu alasan pun (untuk menyalahkan) mereka."
+    },
+    {
+      "surah": "Al-Kahf",
+      "nomorSurah": 18,
+      "nomorAyat": 89,
+      "arab": "ثُمَّ اَتْبَعَ سَبَبًا",
+      "terjemahan": "Kemudian, dia mengikuti suatu jalan (yang lain)."
+    },
+    {
+      "surah": "Al-Qamar",
+      "nomorSurah": 54,
+      "nomorAyat": 23,
+      "arab": "كَذَّبَتْ ثَمُوْدُ بِالنُّذُرِ",
+      "terjemahan": "(Kaum) Samud pun telah mendustakan peringatan-peringatan."
+    },
+    {
+      "surah": "Al-Buruj",
+      "nomorSurah": 85,
+      "nomorAyat": 20,
+      "arab": "وَّاللّٰهُ مِنْ وَّرَاۤىِٕهِمْ مُّحِيْطٌۚ",
+      "terjemahan": "padahal Allah mengepung dari belakang mereka."
+    },
+    {
+      "surah": "Al-Lail",
+      "nomorSurah": 92,
+      "nomorAyat": 16,
+      "arab": "الَّذِيْ كَذَّبَ وَتَوَلّٰىۗ",
+      "terjemahan": "yang mendustakan (kebenaran) dan berpaling (dari keimanan)."
+    },
+    {
+      "surah": "Al-Lail",
+      "nomorSurah": 92,
+      "nomorAyat": 15,
+      "arab": "لَا يَصْلٰىهَآ اِلَّا الْاَشْقَىۙ",
+      "terjemahan": "Tidak masuk ke dalamnya kecuali orang yang paling celaka,"
+    },
+    {
+      "surah": "Ad-Dukhan",
+      "nomorSurah": 44,
+      "nomorAyat": 16,
+      "arab": "يَوْمَ نَبْطِشُ الْبَطْشَةَ الْكُبْرٰىۚ اِنَّا مُنْتَقِمُوْنَ",
+      "terjemahan": "(Ingatlah) pada hari (ketika) Kami menghantam mereka dengan hantaman yang besar. Sesungguhnya Kami adalah pemberi balasan."
+    },
+    {
+      "surah": "Al-Baqarah",
+      "nomorSurah": 2,
+      "nomorAyat": 3,
+      "arab": "الَّذِيْنَ يُؤْمِنُوْنَ بِالْغَيْبِ وَيُقِيْمُوْنَ الصَّلٰوةَ وَمِمَّا رَزَقْنٰهُمْ يُنْفِقُوْنَ ۙ",
+      "terjemahan": "(yaitu) orang-orang yang beriman pada yang gaib, menegakkan salat, dan menginfakkan sebagian rezeki yang Kami anugerahkan kepada mereka,"
+    },
+    {
+      "surah": "Al-Muddassir",
+      "nomorSurah": 74,
+      "nomorAyat": 49,
+      "arab": "فَمَا لَهُمْ عَنِ التَّذْكِرَةِ مُعْرِضِيْنَۙ",
+      "terjemahan": "Lalu, mengapa mereka (orang-orang kafir) berpaling dari peringatan (Allah)"
+    },
+    {
+      "surah": "An-Najm",
+      "nomorSurah": 53,
+      "nomorAyat": 53,
+      "arab": "وَالْمُؤْتَفِكَةَ اَهْوٰىۙ",
+      "terjemahan": "Dia juga menjungkirbalikkan negeri kaum Lut,"
+    },
+    {
+      "surah": "Al-A'raf",
+      "nomorSurah": 7,
+      "nomorAyat": 68,
+      "arab": "اُبَلِّغُكُمْ رِسٰلٰتِ رَبِّيْ وَاَنَا۠ لَكُمْ نَاصِحٌ اَمِيْنٌ",
+      "terjemahan": "Aku sampaikan kepadamu risalah-risalah (amanat) Tuhanku dan aku terhadap kamu adalah penasihat yang tepercaya."
+    },
+    {
+      "surah": "Al-Mursalat",
+      "nomorSurah": 77,
+      "nomorAyat": 44,
+      "arab": "اِنَّا كَذٰلِكَ نَجْزِى الْمُحْسِنِيْنَ",
+      "terjemahan": "Sesungguhnya demikianlah Kami beri balasan kepada orang-orang yang berbuat baik."
+    },
+    {
+      "surah": "Al-Qari'ah",
+      "nomorSurah": 101,
+      "nomorAyat": 4,
+      "arab": "يَوْمَ يَكُوْنُ النَّاسُ كَالْفَرَاشِ الْمَبْثُوْثِۙ",
+      "terjemahan": "Pada hari itu manusia seperti laron yang beterbangan"
+    },
+    {
+      "surah": "At-Takwir",
+      "nomorSurah": 81,
+      "nomorAyat": 28,
+      "arab": "لِمَنْ شَاۤءَ مِنْكُمْ اَنْ يَّسْتَقِيْمَۗ",
+      "terjemahan": "(yaitu) bagi siapa di antaramu yang hendak menempuh jalan yang lurus."
+    },
+    {
+      "surah": "Al-Haqqah",
+      "nomorSurah": 69,
+      "nomorAyat": 35,
+      "arab": "فَلَيْسَ لَهُ الْيَوْمَ هٰهُنَا حَمِيْمٌۙ",
+      "terjemahan": "Maka, pada hari ini tidak ada seorang pun teman setia baginya di sini (neraka)."
+    },
+    {
+      "surah": "Al-Hijr",
+      "nomorSurah": 15,
+      "nomorAyat": 91,
+      "arab": "الَّذِيْنَ جَعَلُوا الْقُرْاٰنَ عِضِيْنَ",
+      "terjemahan": "(yaitu) orang-orang yang telah menjadikan Al-Qur’an itu terbagi-bagi."
+    },
+    {
+      "surah": "'Abasa",
+      "nomorSurah": 80,
+      "nomorAyat": 39,
+      "arab": "ضَاحِكَةٌ مُّسْتَبْشِرَةٌ ۚ",
+      "terjemahan": "tertawa lagi gembira ria."
+    },
+    {
+      "surah": "Yasin",
+      "nomorSurah": 36,
+      "nomorAyat": 51,
+      "arab": "وَنُفِخَ فِى الصُّوْرِ فَاِذَا هُمْ مِّنَ الْاَجْدَاثِ اِلٰى رَبِّهِمْ يَنْسِلُوْنَ",
+      "terjemahan": "Sangkakala pun ditiup dan seketika itu mereka bergerak cepat dari kuburnya menuju kepada Tuhannya."
+    },
+    {
+      "surah": "Al-Mursalat",
+      "nomorSurah": 77,
+      "nomorAyat": 45,
+      "arab": "وَيْلٌ يَّوْمَىِٕذٍ لِّلْمُكَذِّبِيْنَ",
+      "terjemahan": "Celakalah pada hari itu para pendusta (kebenaran)."
+    },
+    {
+      "surah": "Al-Mutaffifin",
+      "nomorSurah": 83,
+      "nomorAyat": 32,
+      "arab": "وَاِذَا رَاَوْهُمْ قَالُوْٓا اِنَّ هٰٓؤُلَاۤءِ لَضَاۤلُّوْنَۙ",
+      "terjemahan": "Apabila melihat (orang-orang mukmin), mereka mengatakan, “Sesungguhnya mereka benar-benar orang-orang sesat,”"
+    },
+    {
+      "surah": "Yunus",
+      "nomorSurah": 10,
+      "nomorAyat": 80,
+      "arab": "فَلَمَّا جَاۤءَ السَّحَرَةُ قَالَ لَهُمْ مُّوْسٰٓى اَلْقُوْا مَآ اَنْتُمْ مُّلْقُوْنَ",
+      "terjemahan": "Ketika para penyihir itu datang, Musa berkata kepada mereka, “Lemparkanlah apa yang hendak kamu lemparkan!”"
+    },
+    {
+      "surah": "Fussilat",
+      "nomorSurah": 41,
+      "nomorAyat": 3,
+      "arab": "كِتٰبٌ فُصِّلَتْ اٰيٰتُهٗ قُرْاٰنًا عَرَبِيًّا لِّقَوْمٍ يَّعْلَمُوْنَۙ",
+      "terjemahan": "Kitab yang ayat-ayatnya dijelaskan sebagai bacaan dalam bahasa Arab untuk kaum yang mengetahui,"
+    },
+    {
+      "surah": "Luqman",
+      "nomorSurah": 31,
+      "nomorAyat": 8,
+      "arab": "اِنَّ الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ لَهُمْ جَنّٰتُ النَّعِيْمِۙ",
+      "terjemahan": "Sesungguhnya orang-orang yang beriman dan mengerjakan kebajikan, baginya surga-surga yang penuh kenikmatan."
+    },
+    {
+      "surah": "As-Saffat",
+      "nomorSurah": 37,
+      "nomorAyat": 57,
+      "arab": "وَلَوْلَا نِعْمَةُ رَبِّيْ لَكُنْتُ مِنَ الْمُحْضَرِيْنَ",
+      "terjemahan": "Sekiranya bukan karena nikmat Tuhanku, pastilah aku termasuk orang-orang yang diseret (ke neraka)."
+    },
+    {
+      "surah": "Al-Muddassir",
+      "nomorSurah": 74,
+      "nomorAyat": 30,
+      "arab": "عَلَيْهَا تِسْعَةَ عَشَرَۗ",
+      "terjemahan": "Di atasnya ada sembilan belas (malaikat penjaga)."
+    },
+    {
+      "surah": "Al-An'am",
+      "nomorSurah": 6,
+      "nomorAyat": 163,
+      "arab": "لَا شَرِيْكَ لَهٗ ۚوَبِذٰلِكَ اُمِرْتُ وَاَنَا۠ اَوَّلُ الْمُسْلِمِيْنَ",
+      "terjemahan": "Tidak ada sekutu bagi-Nya. Itulah yang diperintahkan kepadaku. Aku adalah orang yang pertama dalam kelompok orang muslim.”"
+    },
+    {
+      "surah": "At-Tur",
+      "nomorSurah": 52,
+      "nomorAyat": 1,
+      "arab": "وَالطُّوْرِۙ",
+      "terjemahan": "Demi gunung (Sinai),"
+    },
+    {
+      "surah": "Al-Haqqah",
+      "nomorSurah": 69,
+      "nomorAyat": 13,
+      "arab": "فَاِذَا نُفِخَ فِى الصُّوْرِ نَفْخَةٌ وَّاحِدَةٌ ۙ",
+      "terjemahan": "Apabila sangkakala ditiup dengan sekali tiupan"
+    },
+    {
+      "surah": "An-Nazi'at",
+      "nomorSurah": 79,
+      "nomorAyat": 21,
+      "arab": "فَكَذَّبَ وَعَصٰىۖ",
+      "terjemahan": "Akan tetapi, dia (Fir‘aun) mendustakan (kerasulan) dan mendurhakai (Allah)."
+    },
+    {
+      "surah": "Al-Qiyamah",
+      "nomorSurah": 75,
+      "nomorAyat": 17,
+      "arab": "اِنَّ عَلَيْنَا جَمْعَهٗ وَقُرْاٰنَهٗ ۚ",
+      "terjemahan": "Sesungguhnya tugas Kamilah untuk mengumpulkan (dalam hatimu) dan membacakannya."
+    },
+    {
+      "surah": "Az-Zariyat",
+      "nomorSurah": 51,
+      "nomorAyat": 22,
+      "arab": "وَفِى السَّمَاۤءِ رِزْقُكُمْ وَمَا تُوْعَدُوْنَ",
+      "terjemahan": "Di langit terdapat pula (hujan yang menjadi sebab) rezekimu dan apa yang dijanjikan kepadamu."
+    },
+    {
+      "surah": "An-Naba'",
+      "nomorSurah": 78,
+      "nomorAyat": 10,
+      "arab": "وَّجَعَلْنَا الَّيْلَ لِبَاسًاۙ",
+      "terjemahan": "Kami menjadikan malam sebagai pakaian."
+    },
+    {
+      "surah": "As-Sajdah",
+      "nomorSurah": 32,
+      "nomorAyat": 7,
+      "arab": "الَّذِيْٓ اَحْسَنَ كُلَّ شَيْءٍ خَلَقَهٗ وَبَدَاَ خَلْقَ الْاِنْسَانِ مِنْ طِيْنٍ",
+      "terjemahan": "(Dia juga) yang memperindah segala sesuatu yang Dia ciptakan dan memulai penciptaan manusia dari tanah."
+    },
+    {
+      "surah": "Al-Ma'arij",
+      "nomorSurah": 70,
+      "nomorAyat": 22,
+      "arab": "اِلَّا الْمُصَلِّيْنَۙ",
+      "terjemahan": "kecuali orang-orang yang mengerjakan salat,"
+    },
+    {
+      "surah": "Az-Zumar",
+      "nomorSurah": 39,
+      "nomorAyat": 2,
+      "arab": "اِنَّآ اَنْزَلْنَآ اِلَيْكَ الْكِتٰبَ بِالْحَقِّ فَاعْبُدِ اللّٰهَ مُخْلِصًا لَّهُ الدِّيْنَۗ",
+      "terjemahan": "Sesungguhnya Kami menurunkan Kitab (Al-Qur’an) kepadamu (Nabi Muhammad) dengan hak. Maka, sembahlah Allah dengan mengikhlaskan ketaatan kepada-Nya."
+    },
+    {
+      "surah": "Al-Haqqah",
+      "nomorSurah": 69,
+      "nomorAyat": 9,
+      "arab": "وَجَاۤءَ فِرْعَوْنُ وَمَنْ قَبْلَهٗ وَالْمُؤْتَفِكٰتُ بِالْخَاطِئَةِۚ",
+      "terjemahan": "Begitu juga, Firʻaun dan orang-orang yang sebelumnya serta (penduduk) negeri-negeri yang dijungkirbalikkan datang dengan membawa kesalahan yang besar."
+    },
+    {
+      "surah": "An-Nazi'at",
+      "nomorSurah": 79,
+      "nomorAyat": 28,
+      "arab": "رَفَعَ سَمْكَهَا فَسَوّٰىهَاۙ",
+      "terjemahan": "Dia telah meninggikan bangunannya, lalu menyempurnakannya."
+    },
+    {
+      "surah": "Al-Muzzammil",
+      "nomorSurah": 73,
+      "nomorAyat": 16,
+      "arab": "فَعَصٰى فِرْعَوْنُ الرَّسُوْلَ فَاَخَذْنٰهُ اَخْذًا وَّبِيْلًاۚ",
+      "terjemahan": "Namun, Fir‘aun mendurhakai rasul itu sehingga Kami siksa dia dengan siksaan yang berat."
+    },
+    {
+      "surah": "Ali 'Imran",
+      "nomorSurah": 3,
+      "nomorAyat": 132,
+      "arab": "وَاَطِيْعُوا اللّٰهَ وَالرَّسُوْلَ لَعَلَّكُمْ تُرْحَمُوْنَۚ",
+      "terjemahan": "Taatilah Allah dan Rasul (Nabi Muhammad) agar kamu diberi rahmat."
+    },
+    {
+      "surah": "Saba'",
+      "nomorSurah": 34,
+      "nomorAyat": 49,
+      "arab": "قُلْ جَاۤءَ الْحَقُّ وَمَا يُبْدِئُ الْبَاطِلُ وَمَا يُعِيْدُ",
+      "terjemahan": "Katakanlah, “Kebenaran telah datang dan yang batil itu tidak akan memulai dan tidak (pula) akan mengulangi.”"
+    },
+    {
+      "surah": "Al-Qamar",
+      "nomorSurah": 54,
+      "nomorAyat": 19,
+      "arab": "اِنَّآ اَرْسَلْنَا عَلَيْهِمْ رِيْحًا صَرْصَرًا فِيْ يَوْمِ نَحْسٍ مُّسْتَمِرٍّۙ",
+      "terjemahan": "Sesungguhnya Kami telah mengembuskan angin yang sangat kencang kepada mereka pada hari nahas yang terus-menerus,"
+    },
+    {
+      "surah": "Al-Mursalat",
+      "nomorSurah": 77,
+      "nomorAyat": 50,
+      "arab": "فَبِاَيِّ حَدِيْثٍۢ بَعْدَهٗ يُؤْمِنُوْنَ ࣖ   ۔",
+      "terjemahan": "Maka, pada perkataan manakah sesudahnya (Al-Qur’an) mereka akan beriman?"
+    },
+    {
+      "surah": "Al-A'raf",
+      "nomorSurah": 7,
+      "nomorAyat": 204,
+      "arab": "وَاِذَا قُرِئَ الْقُرْاٰنُ فَاسْتَمِعُوْا لَهٗ وَاَنْصِتُوْا لَعَلَّكُمْ تُرْحَمُوْنَ",
+      "terjemahan": "Jika dibacakan Al-Qur’an, dengarkanlah (dengan saksama) dan diamlah agar kamu dirahmati."
+    },
+    {
+      "surah": "Al-Kahf",
+      "nomorSurah": 18,
+      "nomorAyat": 108,
+      "arab": "خٰلِدِيْنَ فِيْهَا لَا يَبْغُوْنَ عَنْهَا حِوَلًا",
+      "terjemahan": "Mereka kekal di dalamnya, mereka tidak ingin pindah dari sana."
+    },
+    {
+      "surah": "Az-Zariyat",
+      "nomorSurah": 51,
+      "nomorAyat": 44,
+      "arab": "فَعَتَوْا عَنْ اَمْرِ رَبِّهِمْ فَاَخَذَتْهُمُ الصّٰعِقَةُ وَهُمْ يَنْظُرُوْنَ",
+      "terjemahan": "Lalu, mereka bersikap angkuh terhadap perintah Tuhannya. Maka, mereka disambar petir sementara mereka menyaksikan(-nya)."
+    },
+    {
+      "surah": "Qaf",
+      "nomorSurah": 50,
+      "nomorAyat": 40,
+      "arab": "وَمِنَ الَّيْلِ فَسَبِّحْهُ وَاَدْبَارَ السُّجُوْدِ",
+      "terjemahan": "Bertasbihlah pula kepada-Nya pada sebagian malam hari dan setiap selesai salat."
+    },
+    {
+      "surah": "Sad",
+      "nomorSurah": 38,
+      "nomorAyat": 54,
+      "arab": "اِنَّ هٰذَا لَرِزْقُنَا مَا لَهٗ مِنْ نَّفَادٍۚ",
+      "terjemahan": "Sesungguhnya ini adalah benar-benar rezeki (dari) Kami yang tidak habis-habisnya."
+    },
+    {
+      "surah": "Al-Baqarah",
+      "nomorSurah": 2,
+      "nomorAyat": 66,
+      "arab": "فَجَعَلْنٰهَا نَكَالًا لِّمَا بَيْنَ يَدَيْهَا وَمَا خَلْفَهَا وَمَوْعِظَةً لِّلْمُتَّقِيْنَ",
+      "terjemahan": "Maka, Kami jadikan (yang demikian) itu sebagai peringatan bagi orang-orang pada masa itu dan bagi mereka yang datang kemudian, serta menjadi pelajaran bagi orang-orang yang bertakwa."
+    },
+    {
+      "surah": "Al-Bayyinah",
+      "nomorSurah": 98,
+      "nomorAyat": 7,
+      "arab": "اِنَّ الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ اُولٰۤىِٕكَ هُمْ خَيْرُ الْبَرِيَّةِۗ",
+      "terjemahan": "Sesungguhnya orang-orang yang beriman dan mengerjakan kebajikan, mereka itulah sebaik-baik makhluk."
+    },
+    {
+      "surah": "An-Nazi'at",
+      "nomorSurah": 79,
+      "nomorAyat": 38,
+      "arab": "وَاٰثَرَ الْحَيٰوةَ الدُّنْيَاۙ",
+      "terjemahan": "dan lebih mengutamakan kehidupan dunia,"
+    },
+    {
+      "surah": "Al-Waqi'ah",
+      "nomorSurah": 56,
+      "nomorAyat": 96,
+      "arab": "فَسَبِّحْ بِاسْمِ رَبِّكَ الْعَظِيْمِ ࣖ",
+      "terjemahan": "Maka, bertasbihlah dengan (menyebut) nama Tuhanmu Yang Maha Agung."
+    },
+    {
+      "surah": "Al-Anbiya'",
+      "nomorSurah": 21,
+      "nomorAyat": 95,
+      "arab": "وَحَرٰمٌ عَلٰى قَرْيَةٍ اَهْلَكْنٰهَآ اَنَّهُمْ لَا يَرْجِعُوْنَ",
+      "terjemahan": "Mustahil bagi (penduduk) suatu negeri yang telah Kami binasakan akan kembali (ke dunia),"
+    },
+    {
+      "surah": "Al-Qadr",
+      "nomorSurah": 97,
+      "nomorAyat": 5,
+      "arab": "سَلٰمٌ ۛهِيَ حَتّٰى مَطْلَعِ الْفَجْرِ ࣖ",
+      "terjemahan": "Sejahteralah (malam) itu sampai terbit fajar."
+    },
+    {
+      "surah": "Ar-Rahman",
+      "nomorSurah": 55,
+      "nomorAyat": 18,
+      "arab": "فَبِاَيِّ اٰلَاۤءِ رَبِّكُمَا تُكَذِّبٰنِ",
+      "terjemahan": ".Maka, nikmat Tuhanmu manakah yang kamu dustakan (wahai jin dan manusia)?"
+    },
+    {
+      "surah": "Yasin",
+      "nomorSurah": 36,
+      "nomorAyat": 62,
+      "arab": "وَلَقَدْ اَضَلَّ مِنْكُمْ جِبِلًّا كَثِيْرًا ۗاَفَلَمْ تَكُوْنُوْا تَعْقِلُوْنَ",
+      "terjemahan": "Sungguh, ia (setan itu) benar-benar telah menyesatkan sangat banyak orang dari kamu. Maka, apakah kamu tidak mengerti?"
+    },
+    {
+      "surah": "Al-Anfal",
+      "nomorSurah": 8,
+      "nomorAyat": 18,
+      "arab": "ذٰلِكُمْ وَاَنَّ اللّٰهَ مُوْهِنُ كَيْدِ الْكٰفِرِيْنَ",
+      "terjemahan": "Demikian itu (adalah kemenangan yang besar) dan sesungguhnya Allah melemahkan tipu daya orang-orang kafir."
+    },
+    {
+      "surah": "Al-Isra'",
+      "nomorSurah": 17,
+      "nomorAyat": 50,
+      "arab": "۞ قُلْ كُوْنُوْا حِجَارَةً اَوْ حَدِيْدًاۙ",
+      "terjemahan": "Katakanlah (Nabi Muhammad), “Jadilah kamu batu atau besi,"
+    },
+    {
+      "surah": "Sad",
+      "nomorSurah": 38,
+      "nomorAyat": 50,
+      "arab": "جَنّٰتِ عَدْنٍ مُّفَتَّحَةً لَّهُمُ الْاَبْوَابُۚ",
+      "terjemahan": "(Yaitu) surga ‘Adn yang pintu-pintunya terbuka bagi mereka."
+    },
+    {
+      "surah": "Asy-Syu'ara'",
+      "nomorSurah": 26,
+      "nomorAyat": 178,
+      "arab": "اِنِّيْ لَكُمْ رَسُوْلٌ اَمِيْنٌ ۙ",
+      "terjemahan": "Sesungguhnya aku adalah seorang rasul tepercaya (yang diutus) kepadamu."
+    },
+    {
+      "surah": "An-Naba'",
+      "nomorSurah": 78,
+      "nomorAyat": 8,
+      "arab": "وَّخَلَقْنٰكُمْ اَزْوَاجًاۙ",
+      "terjemahan": "Kami menciptakan kamu berpasang-pasangan."
+    },
+    {
+      "surah": "Hud",
+      "nomorSurah": 11,
+      "nomorAyat": 111,
+      "arab": "وَاِنَّ كُلًّا لَّمَّا لَيُوَفِّيَنَّهُمْ رَبُّكَ اَعْمَالَهُمْ ۗاِنَّهٗ بِمَا يَعْمَلُوْنَ خَبِيْرٌ",
+      "terjemahan": "Sesungguhnya kepada setiap (yang berselisih itu) Tuhanmu pasti akan memberi balasan secara penuh atas perbuatan mereka. Sesungguhnya Dia Maha Teliti terhadap apa yang mereka kerjakan."
+    },
+    {
+      "surah": "Taha",
+      "nomorSurah": 20,
+      "nomorAyat": 21,
+      "arab": "قَالَ خُذْهَا وَلَا تَخَفْۗ سَنُعِيْدُهَا سِيْرَتَهَا الْاُوْلٰى",
+      "terjemahan": "Dia (Allah) berfirman, “Ambillah dan jangan takut! Kami akan mengembalikannya pada keadaannya semula."
+    },
+    {
+      "surah": "Taha",
+      "nomorSurah": 20,
+      "nomorAyat": 9,
+      "arab": "وَهَلْ اَتٰىكَ حَدِيْثُ مُوْسٰى ۘ",
+      "terjemahan": "Apakah telah sampai kepadamu (Nabi Muhammad) kisah Musa?"
+    },
+    {
+      "surah": "Al-Gasyiyah",
+      "nomorSurah": 88,
+      "nomorAyat": 24,
+      "arab": "فَيُعَذِّبُهُ اللّٰهُ الْعَذَابَ الْاَكْبَرَۗ",
+      "terjemahan": "Allah akan mengazabnya dengan azab yang paling besar."
+    },
+    {
+      "surah": "Al-Mu'minun",
+      "nomorSurah": 23,
+      "nomorAyat": 87,
+      "arab": "سَيَقُوْلُوْنَ لِلّٰهِ ۗقُلْ اَفَلَا تَتَّقُوْنَ",
+      "terjemahan": "Mereka akan menjawab, “Milik Allah.” Katakanlah, “Apakah kamu tidak bertakwa?”"
+    },
+    {
+      "surah": "Asy-Syu'ara'",
+      "nomorSurah": 26,
+      "nomorAyat": 124,
+      "arab": "اِذْ قَالَ لَهُمْ اَخُوْهُمْ هُوْدٌ اَلَا تَتَّقُوْنَ ۚ",
+      "terjemahan": "Ketika saudara mereka, Hud, berkata kepada mereka, “Mengapa kamu tidak bertakwa?"
+    },
+    {
+      "surah": "Taha",
+      "nomorSurah": 20,
+      "nomorAyat": 30,
+      "arab": "هٰرُوْنَ اَخِى ۙ",
+      "terjemahan": "(yaitu) Harun, saudaraku."
+    },
+    {
+      "surah": "Az-Zukhruf",
+      "nomorSurah": 43,
+      "nomorAyat": 1,
+      "arab": "حٰمۤ  ۚ",
+      "terjemahan": "Ḥā Mīm."
+    },
+    {
+      "surah": "Al-'Ankabut",
+      "nomorSurah": 29,
+      "nomorAyat": 30,
+      "arab": "قَالَ رَبِّ انْصُرْنِيْ عَلَى الْقَوْمِ الْمُفْسِدِيْنَ ࣖ",
+      "terjemahan": "Dia (Lut) berdoa, “Ya Tuhanku, tolonglah aku (dengan menimpakan azab) atas kaum yang berbuat kerusakan itu.”"
+    },
+    {
+      "surah": "Al-'Adiyat",
+      "nomorSurah": 100,
+      "nomorAyat": 8,
+      "arab": "وَاِنَّهٗ لِحُبِّ الْخَيْرِ لَشَدِيْدٌ ۗ",
+      "terjemahan": "Sesungguhnya cintanya pada harta benar-benar berlebihan."
+    },
+    {
+      "surah": "Al-Haqqah",
+      "nomorSurah": 69,
+      "nomorAyat": 46,
+      "arab": "ثُمَّ لَقَطَعْنَا مِنْهُ الْوَتِيْنَۖ",
+      "terjemahan": "Kemudian, Kami benar-benar memotong urat nadinya."
+    },
+    {
+      "surah": "Al-Infitar",
+      "nomorSurah": 82,
+      "nomorAyat": 7,
+      "arab": "الَّذِيْ خَلَقَكَ فَسَوّٰىكَ فَعَدَلَكَۙ",
+      "terjemahan": "yang telah menciptakanmu lalu menyempurnakan kejadianmu dan menjadikan (susunan tubuh)-mu seimbang?"
+    },
+    {
+      "surah": "Al-Kahf",
+      "nomorSurah": 18,
+      "nomorAyat": 25,
+      "arab": "وَلَبِثُوْا فِيْ كَهْفِهِمْ ثَلٰثَ مِائَةٍ سِنِيْنَ وَازْدَادُوْا تِسْعًا",
+      "terjemahan": "Mereka tinggal dalam gua selama tiga ratus tahun dan ditambah sembilan tahun."
+    },
+    {
+      "surah": "Asy-Syu'ara'",
+      "nomorSurah": 26,
+      "nomorAyat": 199,
+      "arab": "فَقَرَاَهٗ عَلَيْهِمْ مَّا كَانُوْا بِهٖ مُؤْمِنِيْنَ ۗ",
+      "terjemahan": "Lalu, dia membacakannya kepada mereka (orang-orang kafir), niscaya mereka tidak juga akan beriman kepadanya."
+    },
+    {
+      "surah": "Al-Qalam",
+      "nomorSurah": 68,
+      "nomorAyat": 27,
+      "arab": "بَلْ نَحْنُ مَحْرُوْمُوْنَ",
+      "terjemahan": "Bahkan, kita tidak memperoleh apa pun.”"
+    },
+    {
+      "surah": "Fatir",
+      "nomorSurah": 35,
+      "nomorAyat": 30,
+      "arab": "لِيُوَفِّيَهُمْ اُجُوْرَهُمْ وَيَزِيْدَهُمْ مِّنْ فَضْلِهٖۗ اِنَّهٗ غَفُوْرٌ شَكُوْرٌ",
+      "terjemahan": "(Demikian itu) agar Allah menyempurnakan pahala mereka dan menambah karunia-Nya. Sesungguhnya Allah Maha Pengampun lagi Maha Mensyukuri."
+    },
+    {
+      "surah": "At-Takwir",
+      "nomorSurah": 81,
+      "nomorAyat": 2,
+      "arab": "وَاِذَا النُّجُوْمُ انْكَدَرَتْۖ",
+      "terjemahan": "apabila bintang-bintang berjatuhan,"
+    },
+    {
+      "surah": "As-Saffat",
+      "nomorSurah": 37,
+      "nomorAyat": 175,
+      "arab": "وَّاَبْصِرْهُمْۗ فَسَوْفَ يُبْصِرُوْنَ",
+      "terjemahan": "Lihatlah mereka! Maka, kelak mereka akan melihat (azab itu)."
+    },
+    {
+      "surah": "Al-Haqqah",
+      "nomorSurah": 69,
+      "nomorAyat": 39,
+      "arab": "وَمَا لَا تُبْصِرُوْنَۙ",
+      "terjemahan": "dan demi apa yang tidak kamu lihat,"
+    },
+    {
+      "surah": "Asy-Syu'ara'",
+      "nomorSurah": 26,
+      "nomorAyat": 119,
+      "arab": "فَاَنْجَيْنٰهُ وَمَنْ مَّعَهٗ فِى الْفُلْكِ الْمَشْحُوْنِ",
+      "terjemahan": "Kami selamatkan dia (Nuh) dan orang-orang yang bersamanya di dalam kapal yang penuh muatan."
+    },
+    {
+      "surah": "'Abasa",
+      "nomorSurah": 80,
+      "nomorAyat": 8,
+      "arab": "وَاَمَّا مَنْ جَاۤءَكَ يَسْعٰىۙ",
+      "terjemahan": "Adapun orang yang datang kepadamu dengan bersegera (untuk mendapatkan pengajaran),"
+    },
+    {
+      "surah": "Al-Anbiya'",
+      "nomorSurah": 21,
+      "nomorAyat": 53,
+      "arab": "قَالُوْا وَجَدْنَآ اٰبَاۤءَنَا لَهَا عٰبِدِيْنَ",
+      "terjemahan": "Mereka menjawab, “Kami mendapati nenek moyang kami menjadi para penyembahnya”"
+    },
+    {
+      "surah": "Ar-Rahman",
+      "nomorSurah": 55,
+      "nomorAyat": 36,
+      "arab": "فَبِاَيِّ اٰلَاۤءِ رَبِّكُمَا تُكَذِّبٰنِ",
+      "terjemahan": "Maka, nikmat Tuhanmu manakah yang kamu dustakan (wahai jin dan manusia)?"
+    },
+    {
+      "surah": "Al-An'am",
+      "nomorSurah": 6,
+      "nomorAyat": 75,
+      "arab": "وَكَذٰلِكَ نُرِيْٓ اِبْرٰهِيْمَ مَلَكُوْتَ السَّمٰوٰتِ وَالْاَرْضِ وَلِيَكُوْنَ مِنَ الْمُوْقِنِيْنَ",
+      "terjemahan": "Demikianlah Kami memperlihatkan kepada Ibrahim kekuasaan (Kami yang terdapat) di langit dan bumi dan agar dia termasuk orang-orang yang yakin."
+    },
+    {
+      "surah": "Taha",
+      "nomorSurah": 20,
+      "nomorAyat": 64,
+      "arab": "فَاَجْمِعُوْا كَيْدَكُمْ ثُمَّ ائْتُوْا صَفًّاۚ وَقَدْ اَفْلَحَ الْيَوْمَ مَنِ اسْتَعْلٰى",
+      "terjemahan": "Kumpulkanlah segala tipu daya (sihir)-mu, kemudian datanglah dalam satu barisan! Sungguh, beruntung orang yang menang pada hari ini.”"
+    },
+    {
+      "surah": "An-Najm",
+      "nomorSurah": 53,
+      "nomorAyat": 25,
+      "arab": "فَلِلّٰهِ الْاٰخِرَةُ وَالْاُوْلٰى ࣖ",
+      "terjemahan": "(Tidak!) Milik Allahlah kehidupan akhirat dan dunia."
+    },
+    {
+      "surah": "Al-Ma'arij",
+      "nomorSurah": 70,
+      "nomorAyat": 15,
+      "arab": "كَلَّاۗ اِنَّهَا لَظٰىۙ",
+      "terjemahan": "Sekali-kali tidak! Sesungguhnya ia (neraka) itu adalah api yang bergejolak"
+    },
+    {
+      "surah": "Al-Anbiya'",
+      "nomorSurah": 21,
+      "nomorAyat": 54,
+      "arab": "قَالَ لَقَدْ كُنْتُمْ اَنْتُمْ وَاٰبَاۤؤُكُمْ فِيْ ضَلٰلٍ مُّبِيْنٍ",
+      "terjemahan": "Dia (Ibrahim) berkata, “Sungguh, kamu dan nenek moyang kamu berada dalam kesesatan yang nyata.”"
+    },
+    {
+      "surah": "As-Saffat",
+      "nomorSurah": 37,
+      "nomorAyat": 144,
+      "arab": "لَلَبِثَ فِيْ بَطْنِهٖٓ اِلٰى يَوْمِ يُبْعَثُوْنَۚ",
+      "terjemahan": "niscaya dia akan tetap tinggal di perutnya (ikan) sampai hari Kebangkitan."
+    },
+    {
+      "surah": "Al-A'la",
+      "nomorSurah": 87,
+      "nomorAyat": 19,
+      "arab": "صُحُفِ اِبْرٰهِيْمَ وَمُوْسٰى ࣖ",
+      "terjemahan": "(yaitu) suhuf (yang diturunkan kepada) Ibrahim dan Musa."
+    },
+    {
+      "surah": "Al-Fajr",
+      "nomorSurah": 89,
+      "nomorAyat": 29,
+      "arab": "فَادْخُلِيْ فِيْ عِبٰدِيْۙ",
+      "terjemahan": "Lalu, masuklah ke dalam golongan hamba-hamba-Ku"
+    },
+    {
+      "surah": "An-Naba'",
+      "nomorSurah": 78,
+      "nomorAyat": 17,
+      "arab": "اِنَّ يَوْمَ الْفَصْلِ كَانَ مِيْقَاتًاۙ",
+      "terjemahan": "Sesungguhnya hari Keputusan itu adalah waktu yang telah ditetapkan,"
+    },
+    {
+      "surah": "Al-Waqi'ah",
+      "nomorSurah": 56,
+      "nomorAyat": 23,
+      "arab": "كَاَمْثَالِ اللُّؤْلُؤِ الْمَكْنُوْنِۚ",
+      "terjemahan": "laksana mutiara yang tersimpan dengan baik"
+    },
+    {
+      "surah": "Asy-Syu'ara'",
+      "nomorSurah": 26,
+      "nomorAyat": 11,
+      "arab": "قَوْمَ فِرْعَوْنَ ۗ اَلَا يَتَّقُوْنَ",
+      "terjemahan": "(Yaitu) kaum Fir‘aun. Mengapa mereka tidak bertakwa?”"
+    },
+    {
+      "surah": "Sad",
+      "nomorSurah": 38,
+      "nomorAyat": 43,
+      "arab": "وَوَهَبْنَا لَهٗٓ اَهْلَهٗ وَمِثْلَهُمْ مَّعَهُمْ رَحْمَةً مِّنَّا وَذِكْرٰى لِاُولِى الْاَلْبَابِ",
+      "terjemahan": "Kami anugerahkan (pula) kepadanya (Ayyub) keluarganya dan (Kami lipat gandakan) jumlah mereka sebagai rahmat dari Kami dan pelajaran bagi orang-orang yang berpikiran sehat."
+    },
+    {
+      "surah": "Az-Zumar",
+      "nomorSurah": 39,
+      "nomorAyat": 70,
+      "arab": "وَوُفِّيَتْ كُلُّ نَفْسٍ مَّا عَمِلَتْ وَهُوَ اَعْلَمُ بِمَا يَفْعَلُوْنَ ࣖ",
+      "terjemahan": "Setiap jiwa diberi balasan dengan sempurna sesuai dengan apa yang telah dikerjakannya dan Dia paling tahu tentang apa yang mereka lakukan."
+    },
+    {
+      "surah": "An-Naml",
+      "nomorSurah": 27,
+      "nomorAyat": 50,
+      "arab": "وَمَكَرُوْا مَكْرًا وَّمَكَرْنَا مَكْرًا وَّهُمْ لَا يَشْعُرُوْنَ",
+      "terjemahan": "Mereka membuat tipu daya dan Kami pun menyusun tipu daya, sedangkan mereka tidak sadar."
+    },
+    {
+      "surah": "Yusuf",
+      "nomorSurah": 12,
+      "nomorAyat": 57,
+      "arab": "وَلَاَجْرُ الْاٰخِرَةِ خَيْرٌ لِّلَّذِيْنَ اٰمَنُوْا وَكَانُوْا يَتَّقُوْنَ ࣖ",
+      "terjemahan": "Sungguh, pahala akhirat itu (pasti) lebih baik bagi orang-orang yang beriman dan selalu bertakwa."
+    },
+    {
+      "surah": "Asy-Syu'ara'",
+      "nomorSurah": 26,
+      "nomorAyat": 38,
+      "arab": "فَجُمِعَ السَّحَرَةُ لِمِيْقَاتِ يَوْمٍ مَّعْلُوْمٍ ۙ",
+      "terjemahan": "Maka, dikumpulkanlah para penyihir pada waktu (yang ditetapkan) pada hari yang telah ditentukan."
+    },
+    {
+      "surah": "Al-Hijr",
+      "nomorSurah": 15,
+      "nomorAyat": 54,
+      "arab": "قَالَ اَبَشَّرْتُمُوْنِيْ عَلٰٓى اَنْ مَّسَّنِيَ الْكِبَرُ فَبِمَ تُبَشِّرُوْنَ",
+      "terjemahan": "Dia (Ibrahim) berkata, “Benarkah kamu memberi kabar gembira kepadaku, padahal usiaku telah lanjut. Maka, dengan (cara) apa kamu memberi kabar gembira?”"
+    },
+    {
+      "surah": "Al-Balad",
+      "nomorSurah": 90,
+      "nomorAyat": 4,
+      "arab": "لَقَدْ خَلَقْنَا الْاِنْسَانَ فِيْ كَبَدٍۗ",
+      "terjemahan": "sungguh, Kami benar-benar telah menciptakan manusia dalam keadaan susah payah."
+    },
+    {
+      "surah": "Al-Buruj",
+      "nomorSurah": 85,
+      "nomorAyat": 19,
+      "arab": "بَلِ الَّذِيْنَ كَفَرُوْا فِيْ تَكْذِيْبٍۙ",
+      "terjemahan": "Memang orang-orang kafir (selalu) mendustakan,"
+    },
+    {
+      "surah": "Al-Kahf",
+      "nomorSurah": 18,
+      "nomorAyat": 106,
+      "arab": "ذٰلِكَ جَزَاۤؤُهُمْ جَهَنَّمُ بِمَا كَفَرُوْا وَاتَّخَذُوْٓا اٰيٰتِيْ وَرُسُلِيْ هُزُوًا",
+      "terjemahan": "Itulah balasan mereka (berupa neraka) Jahanam karena mereka telah kufur serta menjadikan ayat-ayat-Ku dan rasul-rasul-Ku sebagai olok-olokan."
+    },
+    {
+      "surah": "Sad",
+      "nomorSurah": 38,
+      "nomorAyat": 45,
+      "arab": "وَاذْكُرْ عِبٰدَنَآ اِبْرٰهِيْمَ وَاِسْحٰقَ وَيَعْقُوْبَ اُولِى الْاَيْدِيْ وَالْاَبْصَارِ",
+      "terjemahan": "Ingatlah hamba-hamba Kami: Ibrahim, Ishaq, dan Ya‘qub yang mempunyai kekuatan (dalam taat kepada Allah) dan penglihatan (mata hati yang jernih)."
+    },
+    {
+      "surah": "Asy-Syu'ara'",
+      "nomorSurah": 26,
+      "nomorAyat": 92,
+      "arab": "وَقِيْلَ لَهُمْ اَيْنَ مَا كُنْتُمْ تَعْبُدُوْنَ ۙ",
+      "terjemahan": "Dikatakan kepada mereka, “Di mana berhala-berhala yang selalu kamu sembah"
+    },
+    {
+      "surah": "Al-Qamar",
+      "nomorSurah": 54,
+      "nomorAyat": 49,
+      "arab": "اِنَّا كُلَّ شَيْءٍ خَلَقْنٰهُ بِقَدَرٍ",
+      "terjemahan": "Sesungguhnya Kami menciptakan segala sesuatu sesuai dengan ukuran."
+    },
+    {
+      "surah": "Ad-Dukhan",
+      "nomorSurah": 44,
+      "nomorAyat": 56,
+      "arab": "لَا يَذُوْقُوْنَ فِيْهَا الْمَوْتَ اِلَّا الْمَوْتَةَ الْاُوْلٰىۚ وَوَقٰىهُمْ عَذَابَ الْجَحِيْمِۙ",
+      "terjemahan": "Mereka tidak akan merasakan mati di dalamnya selain kematian pertama (di dunia). Allah melindungi mereka dari azab (neraka) Jahim"
+    },
+    {
+      "surah": "Ali 'Imran",
+      "nomorSurah": 3,
+      "nomorAyat": 1,
+      "arab": "الۤمّۤ",
+      "terjemahan": "Alif Lām Mīm."
+    },
+    {
+      "surah": "Al-Buruj",
+      "nomorSurah": 85,
+      "nomorAyat": 1,
+      "arab": "وَالسَّمَاۤءِ ذَاتِ الْبُرُوْجِۙ",
+      "terjemahan": "Demi langit yang mempunyai gugusan bintang,"
+    },
+    {
+      "surah": "Taha",
+      "nomorSurah": 20,
+      "nomorAyat": 42,
+      "arab": "اِذْهَبْ اَنْتَ وَاَخُوْكَ بِاٰيٰتِيْ وَلَا تَنِيَا فِيْ ذِكْرِيْۚ",
+      "terjemahan": "Pergilah engkau beserta saudaramu dengan (membawa) tanda-tanda (kekuasaan)-Ku dan janganlah kamu berdua lalai dalam mengingat-Ku."
+    },
+    {
+      "surah": "Nuh",
+      "nomorSurah": 71,
+      "nomorAyat": 13,
+      "arab": "مَا لَكُمْ لَا تَرْجُوْنَ لِلّٰهِ وَقَارًاۚ",
+      "terjemahan": "Mengapa kamu tidak takut akan kebesaran Allah?"
+    },
+    {
+      "surah": "Al-Gasyiyah",
+      "nomorSurah": 88,
+      "nomorAyat": 23,
+      "arab": "اِلَّا مَنْ تَوَلّٰى وَكَفَرَۙ",
+      "terjemahan": "Akan tetapi, orang yang berpaling dan kufur,"
+    },
+    {
+      "surah": "Az-Zukhruf",
+      "nomorSurah": 43,
+      "nomorAyat": 74,
+      "arab": "اِنَّ الْمُجْرِمِيْنَ فِيْ عَذَابِ جَهَنَّمَ خٰلِدُوْنَۖ",
+      "terjemahan": "Sesungguhnya para pendurhaka itu kekal di dalam azab (neraka) Jahanam."
+    },
+    {
+      "surah": "Al-Waqi'ah",
+      "nomorSurah": 56,
+      "nomorAyat": 83,
+      "arab": "فَلَوْلَآ اِذَا بَلَغَتِ الْحُلْقُوْمَۙ",
+      "terjemahan": "Kalau begitu, mengapa (kamu) tidak (menahan nyawa) ketika telah sampai di kerongkongan,"
+    },
+    {
+      "surah": "Ad-Dukhan",
+      "nomorSurah": 44,
+      "nomorAyat": 41,
+      "arab": "يَوْمَ لَا يُغْنِيْ مَوْلًى عَنْ مَّوْلًى شَيْـًٔا وَّلَا هُمْ يُنْصَرُوْنَۙ",
+      "terjemahan": "(yaitu) hari (ketika) seorang teman setia sama sekali tidak dapat memberi manfaat sedikit pun kepada teman lainnya dan mereka tidak akan mendapat pertolongan,"
+    },
+    {
+      "surah": "At-Tur",
+      "nomorSurah": 52,
+      "nomorAyat": 29,
+      "arab": "فَذَكِّرْ فَمَآ اَنْتَ بِنِعْمَتِ رَبِّكَ بِكَاهِنٍ وَّلَا مَجْنُوْنٍۗ",
+      "terjemahan": "(Wahai Nabi Muhammad,) teruslah menyampaikan peringatan karena berkat nikmat Tuhanmulah, engkau bukan seorang tukang tenung dan bukan pula orang gila!"
+    },
+    {
+      "surah": "Ibrahim",
+      "nomorSurah": 14,
+      "nomorAyat": 33,
+      "arab": "وَسَخَّرَ لَكُمُ الشَّمْسَ وَالْقَمَرَ دَاۤىِٕبَيْنِۚ وَسَخَّرَ لَكُمُ الَّيْلَ وَالنَّهَارَ ۚ",
+      "terjemahan": "Dia telah menundukkan bagimu matahari dan bulan yang terus-menerus beredar (dalam orbitnya) dan telah pula menundukkan bagimu malam dan siang."
+    },
+    {
+      "surah": "Az-Zukhruf",
+      "nomorSurah": 43,
+      "nomorAyat": 25,
+      "arab": "فَانْتَقَمْنَا مِنْهُمْ فَانْظُرْ كَيْفَ كَانَ عَاقِبَةُ الْمُكَذِّبِيْنَ ࣖ",
+      "terjemahan": "Lalu kami membinasakan mereka. Maka, perhatikanlah bagaimana kesudahan orang-orang yang mendustakan (kebenaran)."
+    },
+    {
+      "surah": "Al-Qalam",
+      "nomorSurah": 68,
+      "nomorAyat": 3,
+      "arab": "وَاِنَّ لَكَ لَاَجْرًا غَيْرَ مَمْنُوْنٍۚ",
+      "terjemahan": "Sesungguhnya bagi engkaulah pahala yang tidak putus-putus."
+    },
+    {
+      "surah": "Qaf",
+      "nomorSurah": 50,
+      "nomorAyat": 19,
+      "arab": "وَجَاۤءَتْ سَكْرَةُ الْمَوْتِ بِالْحَقِّ ۗذٰلِكَ مَا كُنْتَ مِنْهُ تَحِيْدُ",
+      "terjemahan": "(Seketika itu) datanglah sakratulmautdengan sebenar-benarnya. Itulah yang dahulu hendak engkau hindari."
+    },
+    {
+      "surah": "Maryam",
+      "nomorSurah": 19,
+      "nomorAyat": 79,
+      "arab": "كَلَّا ۗسَنَكْتُبُ مَا يَقُوْلُ وَنَمُدُّ لَهٗ مِنَ الْعَذَابِ مَدًّا ۙ",
+      "terjemahan": "Sama sekali tidak! Kami akan menulis apa yang dia katakan dan Kami akan memperpanjang azab untuknya secara sempurna."
+    },
+    {
+      "surah": "At-Taubah",
+      "nomorSurah": 9,
+      "nomorAyat": 10,
+      "arab": "لَا يَرْقُبُوْنَ فِيْ مُؤْمِنٍ اِلًّا وَّلَا ذِمَّةً ۗوَاُولٰۤىِٕكَ هُمُ الْمُعْتَدُوْنَ",
+      "terjemahan": "Mereka tidak memelihara (hubungan) kekerabatan dengan orang mukmin dan tidak (pula mengindahkan) perjanjian. Mereka itulah orang-orang yang melampaui batas."
+    },
+    {
+      "surah": "Maryam",
+      "nomorSurah": 19,
+      "nomorAyat": 91,
+      "arab": "اَنْ دَعَوْا لِلرَّحْمٰنِ وَلَدًا ۚ",
+      "terjemahan": "(Hal itu terjadi) karena mereka menganggap (Allah) Yang Maha Pengasih mempunyai anak."
+    },
+    {
+      "surah": "Al-Gasyiyah",
+      "nomorSurah": 88,
+      "nomorAyat": 9,
+      "arab": "لِّسَعْيِهَا رَاضِيَةٌ  ۙ",
+      "terjemahan": "merasa puas karena usahanya."
+    },
+    {
+      "surah": "Taha",
+      "nomorSurah": 20,
+      "nomorAyat": 49,
+      "arab": "قَالَ فَمَنْ رَّبُّكُمَا يٰمُوْسٰى",
+      "terjemahan": "Dia (Fir‘aun) berkata, “Siapakah Tuhanmu berdua, wahai Musa?”"
+    },
+    {
+      "surah": "Yusuf",
+      "nomorSurah": 12,
+      "nomorAyat": 91,
+      "arab": "قَالُوْا تَاللّٰهِ لَقَدْ اٰثَرَكَ اللّٰهُ عَلَيْنَا وَاِنْ كُنَّا لَخٰطِـِٕيْنَ",
+      "terjemahan": "Mereka berkata, “Demi Allah, Allah benar-benar telah melebihkan engkau di atas kami dan sesungguhnya kami benar-benar orang-orang yang bersalah.”"
+    },
+    {
+      "surah": "Al-Qiyamah",
+      "nomorSurah": 75,
+      "nomorAyat": 20,
+      "arab": "كَلَّا بَلْ تُحِبُّوْنَ الْعَاجِلَةَۙ",
+      "terjemahan": "Sekali-kali tidak! Bahkan, kamu mencintai kehidupan dunia,"
+    },
+    {
+      "surah": "An-Naml",
+      "nomorSurah": 27,
+      "nomorAyat": 53,
+      "arab": "وَاَنْجَيْنَا الَّذِيْنَ اٰمَنُوْا وَكَانُوْا يَتَّقُوْنَ",
+      "terjemahan": "Kami menyelamatkan orang-orang yang beriman dan selalu bertakwa."
+    },
+    {
+      "surah": "Al-Mursalat",
+      "nomorSurah": 77,
+      "nomorAyat": 40,
+      "arab": "وَيْلٌ يَّوْمَىِٕذٍ لِّلْمُكَذِّبِيْنَ ࣖ",
+      "terjemahan": "Celakalah pada hari itu para pendusta (kebenaran)."
+    },
+    {
+      "surah": "An-Nahl",
+      "nomorSurah": 16,
+      "nomorAyat": 87,
+      "arab": "وَاَلْقَوْا اِلَى اللّٰهِ يَوْمَىِٕذِ ِۨالسَّلَمَ وَضَلَّ عَنْهُمْ مَّا كَانُوْا يَفْتَرُوْنَ",
+      "terjemahan": "Pada hari itu mereka menyatakan tunduk kepada Allah dan lenyaplah dari mereka apa yang selalu mereka ada-adakan."
+    },
+    {
+      "surah": "An-Nahl",
+      "nomorSurah": 16,
+      "nomorAyat": 8,
+      "arab": "وَّالْخَيْلَ وَالْبِغَالَ وَالْحَمِيْرَ لِتَرْكَبُوْهَا وَزِيْنَةًۗ وَيَخْلُقُ مَا لَا تَعْلَمُوْنَ",
+      "terjemahan": "(Dia telah menciptakan) kuda, bagal, dan keledai untuk kamu tunggangi dan (menjadi) perhiasan. Allah menciptakan apa yang tidak kamu ketahui."
+    },
+    {
+      "surah": "Az-Zumar",
+      "nomorSurah": 39,
+      "nomorAyat": 28,
+      "arab": "قُرْاٰنًا عَرَبِيًّا غَيْرَ ذِيْ عِوَجٍ لَّعَلَّهُمْ يَتَّقُوْنَ",
+      "terjemahan": "(Yaitu) Al-Qur’an dalam bahasa Arab yang tidak ada kebengkokan (di dalamnya) agar mereka bertakwa."
+    },
+    {
+      "surah": "Maryam",
+      "nomorSurah": 19,
+      "nomorAyat": 33,
+      "arab": "وَالسَّلٰمُ عَلَيَّ يَوْمَ وُلِدْتُّ وَيَوْمَ اَمُوْتُ وَيَوْمَ اُبْعَثُ حَيًّا",
+      "terjemahan": "Kesejahteraan semoga dilimpahkan kepadaku pada hari kelahiranku, hari wafatku, dan hari aku dibangkitkan hidup (kembali).”"
+    },
+    {
+      "surah": "Hud",
+      "nomorSurah": 11,
+      "nomorAyat": 33,
+      "arab": "قَالَ اِنَّمَا يَأْتِيْكُمْ بِهِ اللّٰهُ اِنْ شَاۤءَ وَمَآ اَنْتُمْ بِمُعْجِزِيْنَ",
+      "terjemahan": "Dia (Nuh) menjawab, “Sesungguhnya hanya Allah yang akan mendatangkannya (azab) kepadamu jika Dia menghendaki dan sekali-kali kamu tidak akan dapat melepaskan diri (darinya)."
+    },
+    {
+      "surah": "Al-Insyiqaq",
+      "nomorSurah": 84,
+      "nomorAyat": 24,
+      "arab": "فَبَشِّرْهُمْ بِعَذَابٍ اَلِيْمٍۙ",
+      "terjemahan": "Maka, berilah mereka kabar ‘gembira’ dengan azab yang pedih,"
+    },
+    {
+      "surah": "At-Tariq",
+      "nomorSurah": 86,
+      "nomorAyat": 7,
+      "arab": "يَّخْرُجُ مِنْۢ بَيْنِ الصُّلْبِ وَالتَّرَاۤىِٕبِۗ",
+      "terjemahan": "yang keluar dari antara tulang sulbi (punggung) dan tulang dada."
+    },
+    {
+      "surah": "Al-Qari'ah",
+      "nomorSurah": 101,
+      "nomorAyat": 10,
+      "arab": "وَمَآ اَدْرٰىكَ مَا هِيَهْۗ",
+      "terjemahan": "Tahukah kamu apakah (neraka Hawiyah) itu?"
+    },
+    {
+      "surah": "Al-Qamar",
+      "nomorSurah": 54,
+      "nomorAyat": 44,
+      "arab": "اَمْ يَقُوْلُوْنَ نَحْنُ جَمِيْعٌ مُّنْتَصِرٌ",
+      "terjemahan": "Bahkan, apakah mereka mengatakan, “Kami adalah golongan yang pasti menang.”"
+    },
+    {
+      "surah": "Asy-Syu'ara'",
+      "nomorSurah": 26,
+      "nomorAyat": 174,
+      "arab": "اِنَّ فِيْ ذٰلِكَ لَاٰيَةً ۗوَمَا كَانَ اَكْثَرُهُمْ مُّؤْمِنِيْنَ",
+      "terjemahan": "Sesungguhnya pada yang demikian itu benar-benar terdapat tanda (kekuasaan Allah), tetapi kebanyakan mereka tidak beriman."
+    },
+    {
+      "surah": "Al-Buruj",
+      "nomorSurah": 85,
+      "nomorAyat": 16,
+      "arab": "فَعَّالٌ لِّمَا يُرِيْدُۗ",
+      "terjemahan": "Maha Kuasa berbuat apa saja yang Dia kehendaki."
+    },
+    {
+      "surah": "Ali 'Imran",
+      "nomorSurah": 3,
+      "nomorAyat": 2,
+      "arab": "اَللّٰهُ لَآ اِلٰهَ اِلَّا هُوَ الْحَيُّ الْقَيُّوْمُۗ",
+      "terjemahan": "Allah, tidak ada tuhan selain Dia, Yang Maha Hidup lagi Maha Mengurus (makhluk-Nya) secara terus-menerus."
+    },
+    {
+      "surah": "Ali 'Imran",
+      "nomorSurah": 3,
+      "nomorAyat": 131,
+      "arab": "وَاتَّقُوا النَّارَ الَّتِيْٓ اُعِدَّتْ لِلْكٰفِرِيْنَ ۚ",
+      "terjemahan": "Lindungilah dirimu dari api neraka yang disediakan bagi orang-orang kafir."
+    },
+    {
+      "surah": "An-Naml",
+      "nomorSurah": 27,
+      "nomorAyat": 5,
+      "arab": "اُولٰۤىِٕكَ الَّذِيْنَ لَهُمْ سُوْۤءُ الْعَذَابِ وَهُمْ فِى الْاٰخِرَةِ هُمُ الْاَخْسَرُوْنَ",
+      "terjemahan": "Mereka itulah orang-orang yang mendapat siksaan buruk (di dunia) dan di akhirat mereka adalah orang-orang yang paling rugi."
+    },
+    {
+      "surah": "Ali 'Imran",
+      "nomorSurah": 3,
+      "nomorAyat": 43,
+      "arab": "يٰمَرْيَمُ اقْنُتِيْ لِرَبِّكِ وَاسْجُدِيْ وَارْكَعِيْ مَعَ الرّٰكِعِيْنَ",
+      "terjemahan": "Wahai Maryam, taatlah kepada Tuhanmu, sujudlah, dan rukuklah bersama orang-orang yang rukuk.”"
+    },
+    {
+      "surah": "Asy-Syu'ara'",
+      "nomorSurah": 26,
+      "nomorAyat": 162,
+      "arab": "اِنِّيْ لَكُمْ رَسُوْلٌ اَمِيْنٌ ۙ",
+      "terjemahan": "Sesungguhnya aku adalah seorang rasul tepercaya (yang diutus) kepadamu."
+    },
+    {
+      "surah": "Al-Hajj",
+      "nomorSurah": 22,
+      "nomorAyat": 32,
+      "arab": "ذٰلِكَ وَمَنْ يُّعَظِّمْ شَعَاۤىِٕرَ اللّٰهِ فَاِنَّهَا مِنْ تَقْوَى الْقُلُوْبِ",
+      "terjemahan": "Demikianlah (perintah Allah). Siapa yang mengagungkan syiar-syiar Allah sesungguhnya hal itu termasuk dalam ketakwaan hati."
+    },
+    {
+      "surah": "An-Naml",
+      "nomorSurah": 27,
+      "nomorAyat": 38,
+      "arab": "قَالَ يٰٓاَيُّهَا الْمَلَؤُا اَيُّكُمْ يَأْتِيْنِيْ بِعَرْشِهَا قَبْلَ اَنْ يَّأْتُوْنِيْ مُسْلِمِيْنَ",
+      "terjemahan": "Dia (Sulaiman) berkata, “Wahai para pembesar, siapakah di antara kamu yang sanggup membawakanku singgasananya sebelum mereka datang menyerahkan diri?”"
+    },
+    {
+      "surah": "Al-Anbiya'",
+      "nomorSurah": 21,
+      "nomorAyat": 11,
+      "arab": "وَكَمْ قَصَمْنَا مِنْ قَرْيَةٍ كَانَتْ ظَالِمَةً وَّاَنْشَأْنَا بَعْدَهَا قَوْمًا اٰخَرِيْنَ",
+      "terjemahan": "Betapa banyak (penduduk) negeri yang zalim telah Kami binasakan dan Kami lahirkan generasi yang lain setelah mereka (sebagai penggantinya)."
+    },
+    {
+      "surah": "Al-A'raf",
+      "nomorSurah": 7,
+      "nomorAyat": 112,
+      "arab": "يَأْتُوْكَ بِكُلِّ سٰحِرٍ عَلِيْمٍ",
+      "terjemahan": "(agar) mereka membawa semua penyihir yang pandai kepadamu.”"
+    },
+    {
+      "surah": "Al-Baqarah",
+      "nomorSurah": 2,
+      "nomorAyat": 227,
+      "arab": "وَاِنْ عَزَمُوا الطَّلَاقَ فَاِنَّ اللّٰهَ سَمِيْعٌ عَلِيْمٌ",
+      "terjemahan": "Jika mereka berketetapan hati untuk bercerai, sesungguhnya Allah Maha Mendengar lagi Maha Mengetahui."
+    },
+    {
+      "surah": "Al-Waqi'ah",
+      "nomorSurah": 56,
+      "nomorAyat": 64,
+      "arab": "ءَاَنْتُمْ تَزْرَعُوْنَهٗٓ اَمْ نَحْنُ الزّٰرِعُوْنَ",
+      "terjemahan": "Apakah kamu yang menumbuhkannya atau Kami yang menumbuhkan?"
+    },
+    {
+      "surah": "Az-Zumar",
+      "nomorSurah": 39,
+      "nomorAyat": 14,
+      "arab": "قُلِ اللّٰهَ اَعْبُدُ مُخْلِصًا لَّهٗ دِيْنِيْۚ",
+      "terjemahan": "Katakanlah, “Hanya Allah yang aku sembah dengan mengikhlaskan ketaatanku kepada-Nya.”"
+    },
+    {
+      "surah": "Maryam",
+      "nomorSurah": 19,
+      "nomorAyat": 3,
+      "arab": "اِذْ نَادٰى رَبَّهٗ نِدَاۤءً خَفِيًّا",
+      "terjemahan": "(yaitu) ketika dia berdoa kepada Tuhannya dengan suara yang lirih."
+    },
+    {
+      "surah": "Al-A'la",
+      "nomorSurah": 87,
+      "nomorAyat": 2,
+      "arab": "الَّذِيْ خَلَقَ فَسَوّٰىۖ",
+      "terjemahan": "yang menciptakan, lalu menyempurnakan (ciptaan-Nya),"
+    },
+    {
+      "surah": "Al-Hijr",
+      "nomorSurah": 15,
+      "nomorAyat": 70,
+      "arab": "قَالُوْٓا اَوَلَمْ نَنْهَكَ عَنِ الْعٰلَمِيْنَ",
+      "terjemahan": "Mereka berkata, “Bukankah kami telah melarangmu (menerima) manusia (para tamu)?”"
+    },
+    {
+      "surah": "Ar-Rahman",
+      "nomorSurah": 55,
+      "nomorAyat": 20,
+      "arab": "بَيْنَهُمَا بَرْزَخٌ لَّا يَبْغِيٰنِۚ",
+      "terjemahan": "Di antara keduanya ada pembatas yang tidak dilampaui oleh masing-masing."
+    },
+    {
+      "surah": "Nuh",
+      "nomorSurah": 71,
+      "nomorAyat": 10,
+      "arab": "فَقُلْتُ اسْتَغْفِرُوْا رَبَّكُمْ اِنَّهٗ كَانَ غَفَّارًاۙ",
+      "terjemahan": "Lalu, aku berkata (kepada mereka), “Mohonlah ampun kepada Tuhanmu. Sesungguhnya Dia Maha Pengampun."
+    },
+    {
+      "surah": "Al-Qiyamah",
+      "nomorSurah": 75,
+      "nomorAyat": 3,
+      "arab": "اَيَحْسَبُ الْاِنْسَانُ اَلَّنْ نَّجْمَعَ عِظَامَهٗ ۗ",
+      "terjemahan": "Apakah manusia mengira bahwa Kami tidak akan mengumpulkan (kembali) tulang-belulangnya?"
+    },
+    {
+      "surah": "As-Saffat",
+      "nomorSurah": 37,
+      "nomorAyat": 142,
+      "arab": "فَالْتَقَمَهُ الْحُوْتُ وَهُوَ مُلِيْمٌ",
+      "terjemahan": "Dia kemudian ditelan oleh ikan besar dalam keadaan tercela."
+    },
+    {
+      "surah": "Yasin",
+      "nomorSurah": 36,
+      "nomorAyat": 8,
+      "arab": "اِنَّا جَعَلْنَا فِيْٓ اَعْنَاقِهِمْ اَغْلٰلًا فَهِيَ اِلَى الْاَذْقَانِ فَهُمْ مُّقْمَحُوْنَ",
+      "terjemahan": "Sesungguhnya Kami telah memasang belenggu di leher mereka, lalu (tangan mereka yang terbelenggu diangkat) ke dagu, karena itu mereka tertengadah."
+    },
+    {
+      "surah": "Saba'",
+      "nomorSurah": 34,
+      "nomorAyat": 35,
+      "arab": "وَقَالُوْا نَحْنُ اَكْثَرُ اَمْوَالًا وَّاَوْلَادًاۙ وَّمَا نَحْنُ بِمُعَذَّبِيْنَ",
+      "terjemahan": "Mereka berkata, “Kami memiliki lebih banyak harta dan anak (daripadamu) dan kami tidak akan diazab.”"
+    },
+    {
+      "surah": "Al-Qamar",
+      "nomorSurah": 54,
+      "nomorAyat": 47,
+      "arab": "اِنَّ الْمُجْرِمِيْنَ فِيْ ضَلٰلٍ وَّسُعُرٍۘ",
+      "terjemahan": "Sesungguhnya para pendurhaka berada dalam kesesatan dan akan berada dalam (neraka) Sa‘ir (yang menyala-nyala)."
+    },
+    {
+      "surah": "Al-Haqqah",
+      "nomorSurah": 69,
+      "nomorAyat": 40,
+      "arab": "اِنَّهٗ لَقَوْلُ رَسُوْلٍ كَرِيْمٍۙ",
+      "terjemahan": "sesungguhnya ia (Al-Qur’an) itu benar-benar wahyu (yang diturunkan kepada) Rasul yang mulia."
+    },
+    {
+      "surah": "At-Tin",
+      "nomorSurah": 95,
+      "nomorAyat": 7,
+      "arab": "فَمَا يُكَذِّبُكَ بَعْدُ بِالدِّيْنِۗ",
+      "terjemahan": "Maka, apa alasanmu (wahai orang kafir) mendustakan hari Pembalasan setelah (adanya bukti-bukti) itu?"
+    },
+    {
+      "surah": "Al-Hajj",
+      "nomorSurah": 22,
+      "nomorAyat": 21,
+      "arab": "وَلَهُمْ مَّقَامِعُ مِنْ حَدِيْدٍ",
+      "terjemahan": "Untuk mereka (azab berupa) palu (godam) dari besi."
+    },
+    {
+      "surah": "Al-Mutaffifin",
+      "nomorSurah": 83,
+      "nomorAyat": 16,
+      "arab": "ثُمَّ اِنَّهُمْ لَصَالُوا الْجَحِيْمِۗ",
+      "terjemahan": "Sesungguhnya mereka kemudian benar-benar masuk (neraka) Jahim."
+    },
+    {
+      "surah": "Al-Haqqah",
+      "nomorSurah": 69,
+      "nomorAyat": 30,
+      "arab": "خُذُوْهُ فَغُلُّوْهُۙ",
+      "terjemahan": "(Allah berfirman,) “Tangkap dia lalu belenggu tangannya ke lehernya."
+    },
+    {
+      "surah": "Al-Qamar",
+      "nomorSurah": 54,
+      "nomorAyat": 51,
+      "arab": "وَلَقَدْ اَهْلَكْنَآ اَشْيَاعَكُمْ فَهَلْ مِنْ مُّدَّكِرٍ",
+      "terjemahan": "Sungguh, Kami benar-benar telah membinasakan orang yang (kekafirannya) serupa dengan kamu. Maka, adakah orang yang mau mengambil pelajaran?"
+    },
+    {
+      "surah": "Al-Mu'minun",
+      "nomorSurah": 23,
+      "nomorAyat": 114,
+      "arab": "قٰلَ اِنْ لَّبِثْتُمْ اِلَّا قَلِيْلًا لَّوْ اَنَّكُمْ كُنْتُمْ تَعْلَمُوْنَ",
+      "terjemahan": "Dia (Allah) berfirman, “Kamu tinggal (di bumi) hanya sebentar jika kamu benar-benar mengetahui.”"
+    },
+    {
+      "surah": "Al-A'raf",
+      "nomorSurah": 7,
+      "nomorAyat": 196,
+      "arab": "اِنَّ وَلِيِّ َۧ اللّٰهُ الَّذِيْ نَزَّلَ الْكِتٰبَۖ وَهُوَ يَتَوَلَّى الصّٰلِحِيْنَ",
+      "terjemahan": "Sesungguhnya pelindungku adalah Allah yang telah menurunkan kitab suci (Al-Qur’an). Dia melindungi orang-orang saleh."
     },
     {
       "surah": "Al-Ikhlas",
       "nomorSurah": 112,
       "nomorAyat": 1,
-      "arab": "قُلْ هُوَ اللَّهُ أَحَدٌ",
-      "terjemahan": "Katakanlah: Dialah Allah, Yang Maha Esa."
+      "arab": "قُلْ هُوَ اللّٰهُ اَحَدٌۚ",
+      "terjemahan": "Katakanlah (Nabi Muhammad), “Dialah Allah Yang Maha Esa."
     },
     {
-      "surah": "Ad-Duha",
-      "nomorSurah": 93,
-      "nomorAyat": 3,
-      "arab": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ",
-      "terjemahan": "Tuhanmu tidak meninggalkan engkau dan tidak (pula) membenci engkau."
+      "surah": "As-Saffat",
+      "nomorSurah": 37,
+      "nomorAyat": 134,
+      "arab": "اِذْ نَجَّيْنٰهُ وَاَهْلَهٗٓ اَجْمَعِيْنَۙ",
+      "terjemahan": "(Ingatlah) ketika Kami telah menyelamatkan dia dan pengikutnya semua,"
     },
     {
-      "surah": "Al-Asr",
-      "nomorSurah": 103,
-      "nomorAyat": 3,
-      "arab": "إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ",
-      "terjemahan": "Kecuali orang-orang yang beriman dan mengerjakan amal saleh serta saling menasihati untuk kebenaran dan saling menasihati untuk kesabaran."
+      "surah": "Ar-Rahman",
+      "nomorSurah": 55,
+      "nomorAyat": 72,
+      "arab": "حُوْرٌ مَّقْصُوْرٰتٌ فِى الْخِيَامِۚ",
+      "terjemahan": "Bidadari-bidadari yang dipingit dalam kemah-kemah."
     },
     {
-      "surah": "Al-Baqarah",
-      "nomorSurah": 2,
-      "nomorAyat": 152,
-      "arab": "فَاذْكُرُونِي أَذْكُرْكُمْ وَاشْكُرُوا لِي وَلَا تَكْفُرُونِ",
-      "terjemahan": "Maka ingatlah kepada-Ku, niscaya Aku ingat kepadamu. Bersyukurlah kepada-Ku dan janganlah kamu mengingkari (nikmat)-Ku."
+      "surah": "Al-Insyiqaq",
+      "nomorSurah": 84,
+      "nomorAyat": 20,
+      "arab": "فَمَا لَهُمْ لَا يُؤْمِنُوْنَۙ",
+      "terjemahan": "Maka, mengapa mereka tidak mau beriman?"
     },
     {
-      "surah": "Ar-Ra'd",
-      "nomorSurah": 13,
-      "nomorAyat": 28,
-      "arab": "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ",
-      "terjemahan": "Ingatlah, hanya dengan mengingat Allah hati menjadi tenteram."
+      "surah": "Al-Mutaffifin",
+      "nomorSurah": 83,
+      "nomorAyat": 22,
+      "arab": "اِنَّ الْاَبْرَارَ لَفِيْ نَعِيْمٍۙ",
+      "terjemahan": "Sesungguhnya orang-orang yang berbakti benar-benar berada dalam (surga yang penuh) kenikmatan."
     },
     {
-      "surah": "Al-Baqarah",
-      "nomorSurah": 2,
-      "nomorAyat": 153,
-      "arab": "يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ ۚ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ",
-      "terjemahan": "Wahai orang-orang yang beriman, jadikanlah sabar dan salat sebagai penolongmu. Sesungguhnya Allah beserta orang-orang yang sabar."
+      "surah": "Yasin",
+      "nomorSurah": 36,
+      "nomorAyat": 35,
+      "arab": "لِيَأْكُلُوْا مِنْ ثَمَرِهٖۙ وَمَا عَمِلَتْهُ اَيْدِيْهِمْ ۗ اَفَلَا يَشْكُرُوْنَ",
+      "terjemahan": "agar mereka dapat makan dari buahnya, dan dari hasil usaha tangan mereka. Mengapa mereka tidak bersyukur?"
     },
     {
-      "surah": "Ali 'Imran",
-      "nomorSurah": 3,
-      "nomorAyat": 139,
-      "arab": "وَلَا تَهِنُوا وَلَا تَحْزَنُوا وَأَنتُمُ الْأَعْلَوْنَ إِن كُنتُم مُّؤْمِنِينَ",
-      "terjemahan": "Janganlah kamu merasa lemah dan janganlah (pula) kamu bersedih hati, padahal kamulah orang-orang yang paling tinggi (derajatnya) jika kamu orang-orang beriman."
+      "surah": "Al-Waqi'ah",
+      "nomorSurah": 56,
+      "nomorAyat": 14,
+      "arab": "وَقَلِيْلٌ مِّنَ الْاٰخِرِيْنَۗ",
+      "terjemahan": "dan sedikit dari orang-orang yang (datang) kemudian."
     },
     {
-      "surah": "At-Talaq",
-      "nomorSurah": 65,
-      "nomorAyat": 3,
-      "arab": "وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ ۚ إِنَّ اللَّهَ بَالِغُ أَمْرِهِ",
-      "terjemahan": "Barang siapa bertawakal kepada Allah, niscaya Allah mencukupkan (keperluan)nya. Sesungguhnya Allah melaksanakan urusan (yang dikehendaki)-Nya."
+      "surah": "Az-Zariyat",
+      "nomorSurah": 51,
+      "nomorAyat": 30,
+      "arab": "قَالُوْا كَذٰلِكِۙ قَالَ رَبُّكِ ۗاِنَّهٗ هُوَ الْحَكِيْمُ الْعَلِيْمُ  ۔",
+      "terjemahan": "Mereka berkata, “Demikianlah Tuhanmu berfirman. Sesungguhnya Dialah Yang Maha Bijaksana lagi Maha Mengetahui.”"
     },
     {
-      "surah": "Al-Qamar",
-      "nomorSurah": 54,
-      "nomorAyat": 17,
-      "arab": "وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ",
-      "terjemahan": "Dan sungguh, telah Kami mudahkan Al-Qur'an untuk peringatan. Maka adakah yang mau mengambil pelajaran?"
+      "surah": "Asy-Syu'ara'",
+      "nomorSurah": 26,
+      "nomorAyat": 50,
+      "arab": "قَالُوْا لَا ضَيْرَ ۖاِنَّآ اِلٰى رَبِّنَا مُنْقَلِبُوْنَ ۚ",
+      "terjemahan": "Mereka menjawab, “Tidak ada yang kami takutkan. Sesungguhnya kami akan kembali kepada Tuhan kami."
     },
     {
-      "surah": "Al-Hadid",
-      "nomorSurah": 57,
-      "nomorAyat": 4,
-      "arab": "وَهُوَ مَعَكُمْ أَيْنَ مَا كُنتُمْ ۚ وَاللَّهُ بِمَا تَعْمَلُونَ بَصِيرٌ",
-      "terjemahan": "Dia bersama kamu di mana pun kamu berada. Allah Maha Melihat apa yang kamu kerjakan."
+      "surah": "Asy-Syu'ara'",
+      "nomorSurah": 26,
+      "nomorAyat": 147,
+      "arab": "فِيْ جَنّٰتٍ وَّعُيُوْنٍ ۙ",
+      "terjemahan": "(Yaitu,) di dalam kebun-kebun dan mata air."
     },
     {
-      "surah": "Al-Baqarah",
-      "nomorSurah": 2,
-      "nomorAyat": 186,
-      "arab": "فَإِنِّي قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ",
-      "terjemahan": "Maka sesungguhnya Aku dekat. Aku kabulkan doa orang yang berdoa apabila ia memohon kepada-Ku."
+      "surah": "Az-Zumar",
+      "nomorSurah": 39,
+      "nomorAyat": 34,
+      "arab": "لَهُمْ مَّا يَشَاۤءُوْنَ عِنْدَ رَبِّهِمْ ۗ ذٰلِكَ جَزَاۤءُ الْمُحْسِنِيْنَۚ",
+      "terjemahan": "Mereka memperoleh apa yang mereka kehendaki di sisi Tuhannya. Itulah balasan bagi orang-orang yang berbuat kebaikan."
     },
     {
-      "surah": "Ghafir",
-      "nomorSurah": 40,
-      "nomorAyat": 60,
-      "arab": "وَقَالَ رَبُّكُمُ ادْعُونِي أَسْتَجِبْ لَكُمْ",
-      "terjemahan": "Dan Tuhanmu berfirman: Berdoalah kepada-Ku, niscaya Aku kabulkan permintaanmu."
-    },
-    {
-      "surah": "Yusuf",
-      "nomorSurah": 12,
-      "nomorAyat": 87,
-      "arab": "إِنَّهُ لَا يَيْأَسُ مِن رَّوْحِ اللَّهِ إِلَّا الْقَوْمُ الْكَافِرُونَ",
-      "terjemahan": "Sesungguhnya tidak ada yang berputus asa dari rahmat Allah, kecuali kaum yang kafir."
-    },
-    {
-      "surah": "Al-Baqarah",
-      "nomorSurah": 2,
+      "surah": "Al-A'raf",
+      "nomorSurah": 7,
       "nomorAyat": 45,
-      "arab": "وَاسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ ۚ وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى الْخَاشِعِينَ",
-      "terjemahan": "Mohonlah pertolongan (kepada Allah) dengan sabar dan salat. Sesungguhnya (salat) itu sangat berat, kecuali bagi orang-orang yang khusyuk."
+      "arab": "اَلَّذِيْنَ يَصُدُّوْنَ عَنْ سَبِيْلِ اللّٰهِ وَيَبْغُوْنَهَا عِوَجًاۚ وَهُمْ بِالْاٰخِرَةِ كٰفِرُوْنَۘ",
+      "terjemahan": "(Mereka adalah) orang-orang yang menghalang-halangi (orang lain) dari jalan Allah serta menginginkan jalan itu menjadi bengkok dan mereka itu orang-orang yang mengingkari (kehidupan) akhirat."
     },
     {
-      "surah": "Al-Fatihah",
-      "nomorSurah": 1,
-      "nomorAyat": 5,
-      "arab": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
-      "terjemahan": "Hanya kepada Engkaulah kami menyembah dan hanya kepada Engkaulah kami memohon pertolongan."
+      "surah": "An-Najm",
+      "nomorSurah": 53,
+      "nomorAyat": 8,
+      "arab": "ثُمَّ دَنَا فَتَدَلّٰىۙ",
+      "terjemahan": "Dia kemudian mendekat (kepada Nabi Muhammad), lalu bertambah dekat,"
+    },
+    {
+      "surah": "Asy-Syu'ara'",
+      "nomorSurah": 26,
+      "nomorAyat": 200,
+      "arab": "كَذٰلِكَ سَلَكْنٰهُ فِيْ قُلُوْبِ الْمُجْرِمِيْنَ ۗ",
+      "terjemahan": "Demikianlah, Kami masukkan (sifat dusta dan ingkar) ke dalam hati para pendurhaka."
+    },
+    {
+      "surah": "Asy-Syu'ara'",
+      "nomorSurah": 26,
+      "nomorAyat": 99,
+      "arab": "وَمَآ اَضَلَّنَآ اِلَّا الْمُجْرِمُوْنَ",
+      "terjemahan": "Tidak ada yang menyesatkan kami, kecuali para pendosa."
+    },
+    {
+      "surah": "Al-Waqi'ah",
+      "nomorSurah": 56,
+      "nomorAyat": 4,
+      "arab": "اِذَا رُجَّتِ الْاَرْضُ رَجًّاۙ",
+      "terjemahan": "Apabila bumi diguncangkan sedahsyat-dahsyatnya"
+    },
+    {
+      "surah": "Hud",
+      "nomorSurah": 11,
+      "nomorAyat": 99,
+      "arab": "وَاُتْبِعُوْا فِيْ هٰذِهٖ لَعْنَةً وَّيَوْمَ الْقِيٰمَةِۗ بِئْسَ الرِّفْدُ الْمَرْفُوْدُ",
+      "terjemahan": "Mereka diikuti dengan laknat di sini (dunia) dan (kelak) di hari Kiamat. (Laknat) itu seburuk-buruk pemberian yang diserahkan."
     },
     {
       "surah": "Al-Mu'minun",
       "nomorSurah": 23,
-      "nomorAyat": 118,
-      "arab": "وَقُل رَّبِّ اغْفِرْ وَارْحَمْ وَأَنتَ خَيْرُ الرَّاحِمِينَ",
-      "terjemahan": "Dan katakanlah: Ya Tuhanku, ampunilah dan berilah rahmat, dan Engkau adalah Pemberi rahmat yang paling baik."
-    },
-    {
-      "surah": "Ta-Ha",
-      "nomorSurah": 20,
-      "nomorAyat": 114,
-      "arab": "وَقُل رَّبِّ زِدْنِي عِلْمًا",
-      "terjemahan": "Dan katakanlah: Ya Tuhanku, tambahkanlah ilmu kepadaku."
-    },
-    {
-      "surah": "Al-Hujurat",
-      "nomorSurah": 49,
-      "nomorAyat": 13,
-      "arab": "إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ ۚ إِنَّ اللَّهَ عَلِيمٌ خَبِيرٌ",
-      "terjemahan": "Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah orang yang paling bertakwa. Sesungguhnya Allah Maha Mengetahui lagi Maha Mengenal."
-    },
-    {
-      "surah": "An-Nahl",
-      "nomorSurah": 16,
-      "nomorAyat": 128,
-      "arab": "إِنَّ اللَّهَ مَعَ الَّذِينَ اتَّقَوا وَّالَّذِينَ هُم مُّحْسِنُونَ",
-      "terjemahan": "Sesungguhnya Allah beserta orang-orang yang bertakwa dan orang-orang yang berbuat kebaikan."
+      "nomorAyat": 11,
+      "arab": "الَّذِيْنَ يَرِثُوْنَ الْفِرْدَوْسَۗ هُمْ فِيْهَا خٰلِدُوْنَ",
+      "terjemahan": "(Yaitu) orang-orang yang akan mewarisi (surga) Firdaus. Mereka kekal di dalamnya."
     },
     {
       "surah": "Al-Mulk",
       "nomorSurah": 67,
-      "nomorAyat": 2,
-      "arab": "الَّذِي خَلَقَ الْمَوْتَ وَالْحَيَاةَ لِيَبْلُوَكُمْ أَيُّكُمْ أَحْسَنُ عَمَلًا ۚ وَهُوَ الْعَزِيزُ الْغَفُورُ",
-      "terjemahan": "Yang menciptakan mati dan hidup agar Dia menguji kamu, siapa di antara kamu yang lebih baik amalnya. Dan Dialah Yang Maha Perkasa lagi Maha Pengampun."
+      "nomorAyat": 14,
+      "arab": "اَلَا يَعْلَمُ مَنْ خَلَقَۗ وَهُوَ اللَّطِيْفُ الْخَبِيْرُ ࣖ",
+      "terjemahan": "Apakah (pantas) Zat yang menciptakan itu tidak mengetahui, sedangkan Dia (juga) Maha Halus lagi Maha Mengetahui?"
     },
     {
-      "surah": "Al-'Ankabut",
-      "nomorSurah": 29,
-      "nomorAyat": 69,
-      "arab": "وَالَّذِينَ جَاهَدُوا فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا ۚ وَإِنَّ اللَّهَ لَمَعَ الْمُحْسِنِينَ",
-      "terjemahan": "Dan orang-orang yang bersungguh-sungguh (mencari keridaan) Kami, benar-benar akan Kami tunjukkan kepada mereka jalan-jalan Kami. Sesungguhnya Allah benar-benar beserta orang-orang yang berbuat baik."
+      "surah": "Al-Ahzab",
+      "nomorSurah": 33,
+      "nomorAyat": 45,
+      "arab": "يٰٓاَيُّهَا النَّبِيُّ اِنَّآ اَرْسَلْنٰكَ شَاهِدًا وَّمُبَشِّرًا وَّنَذِيْرًاۙ",
+      "terjemahan": "Wahai Nabi (Muhammad), sesungguhnya Kami mengutus engkau untuk menjadi saksi, pemberi kabar gembira, dan pemberi peringatan"
     },
     {
-      "surah": "Al-Insyirah",
-      "nomorSurah": 94,
-      "nomorAyat": 1,
-      "arab": "أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ",
-      "terjemahan": "Bukankah Kami telah melapangkan dadamu?"
+      "surah": "At-Takwir",
+      "nomorSurah": 81,
+      "nomorAyat": 11,
+      "arab": "وَاِذَا السَّمَاۤءُ كُشِطَتْۖ",
+      "terjemahan": "apabila langit dilenyapkan,"
     },
     {
-      "surah": "Al-Insyirah",
-      "nomorSurah": 94,
-      "nomorAyat": 4,
-      "arab": "وَرَفَعْنَا لَكَ ذِكْرَكَ",
-      "terjemahan": "Dan Kami tinggikan sebutan (nama)mu bagimu."
+      "surah": "Al-Kausar",
+      "nomorSurah": 108,
+      "nomorAyat": 3,
+      "arab": "اِنَّ شَانِئَكَ هُوَ الْاَبْتَرُ ࣖ",
+      "terjemahan": "Sesungguhnya orang yang membencimu, dialah yang terputus (dari rahmat Allah)."
+    },
+    {
+      "surah": "'Abasa",
+      "nomorSurah": 80,
+      "nomorAyat": 32,
+      "arab": "مَتَاعًا لَّكُمْ وَلِاَنْعَامِكُمْۗ",
+      "terjemahan": "(Semua itu disediakan) untuk kesenanganmu dan hewan-hewan ternakmu."
+    },
+    {
+      "surah": "Al-Infitar",
+      "nomorSurah": 82,
+      "nomorAyat": 17,
+      "arab": "وَمَآ اَدْرٰىكَ مَا يَوْمُ الدِّيْنِۙ",
+      "terjemahan": "Tahukah engkau apakah hari Pembalasan itu?"
+    },
+    {
+      "surah": "At-Tur",
+      "nomorSurah": 52,
+      "nomorAyat": 11,
+      "arab": "فَوَيْلٌ يَّوْمَىِٕذٍ لِّلْمُكَذِّبِيْنَۙ",
+      "terjemahan": "Maka, pada hari itu celakalah orang-orang yang mendustakan,"
+    },
+    {
+      "surah": "At-Tin",
+      "nomorSurah": 95,
+      "nomorAyat": 3,
+      "arab": "وَهٰذَا الْبَلَدِ الْاَمِيْنِۙ",
+      "terjemahan": "dan demi negeri (Makkah) yang aman ini,"
     },
     {
       "surah": "Al-Insyirah",
       "nomorSurah": 94,
       "nomorAyat": 8,
-      "arab": "وَإِلَىٰ رَبِّكَ فَارْغَبْ",
-      "terjemahan": "Dan hanya kepada Tuhanmulah engkau berharap."
+      "arab": "وَاِلٰى رَبِّكَ فَارْغَبْ ࣖ",
+      "terjemahan": "dan hanya kepada Tuhanmu berharaplah!"
     },
     {
-      "surah": "Al-Asr",
-      "nomorSurah": 103,
-      "nomorAyat": 2,
-      "arab": "إِنَّ الْإِنسَانَ لَفِي خُسْرٍ",
-      "terjemahan": "Sesungguhnya manusia benar-benar berada dalam kerugian."
-    },
-    {
-      "surah": "Al-Anfal",
-      "nomorSurah": 8,
-      "nomorAyat": 46,
-      "arab": "وَأَطِيعُوا اللَّهَ وَرَسُولَهُ وَلَا تَنَازَعُوا فَتَفْشَلُوا وَتَذْهَبَ رِيحُكُمْ ۖ وَاصْبِرُوا ۚ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ",
-      "terjemahan": "Taatilah Allah dan Rasul-Nya, dan janganlah kamu berselisih sehingga kamu menjadi gentar dan kekuatanmu hilang. Dan bersabarlah. Sesungguhnya Allah beserta orang-orang yang sabar."
+      "surah": "Al-Gasyiyah",
+      "nomorSurah": 88,
+      "nomorAyat": 18,
+      "arab": "وَاِلَى السَّمَاۤءِ كَيْفَ رُفِعَتْۗ",
+      "terjemahan": "Bagaimana langit ditinggikan?"
     },
     {
       "surah": "Al-Fajr",
       "nomorSurah": 89,
-      "nomorAyat": 27,
-      "arab": "يَا أَيَّتُهَا النَّفْسُ الْمُطْمَئِنَّةُ",
-      "terjemahan": "Wahai jiwa yang tenang."
+      "nomorAyat": 22,
+      "arab": "وَّجَاۤءَ رَبُّكَ وَالْمَلَكُ صَفًّا صَفًّاۚ",
+      "terjemahan": "Tuhanmu datang, begitu pula para malaikat (yang datang) berbaris-baris,"
     },
     {
-      "surah": "Ali 'Imran",
-      "nomorSurah": 3,
-      "nomorAyat": 173,
-      "arab": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
-      "terjemahan": "Cukuplah Allah menjadi penolong kami dan Dia adalah sebaik-baik pelindung."
+      "surah": "Al-Ma'arij",
+      "nomorSurah": 70,
+      "nomorAyat": 12,
+      "arab": "وَصَاحِبَتِهٖ وَاَخِيْهِۙ",
+      "terjemahan": "istrinya, saudaranya,"
+    },
+    {
+      "surah": "Maryam",
+      "nomorSurah": 19,
+      "nomorAyat": 86,
+      "arab": "وَنَسُوْقُ الْمُجْرِمِيْنَ اِلٰى جَهَنَّمَ وِرْدًا ۘ",
+      "terjemahan": "dan Kami menggiring para pendurhaka ke (neraka) Jahanam dalam keadaan dahaga."
+    },
+    {
+      "surah": "Al-Qalam",
+      "nomorSurah": 68,
+      "nomorAyat": 10,
+      "arab": "وَلَا تُطِعْ كُلَّ حَلَّافٍ مَّهِيْنٍۙ",
+      "terjemahan": "Janganlah engkau patuhi setiap orang yang suka bersumpah lagi berkepribadian hina,"
+    },
+    {
+      "surah": "Al-Muzzammil",
+      "nomorSurah": 73,
+      "nomorAyat": 1,
+      "arab": "يٰٓاَيُّهَا الْمُزَّمِّلُۙ",
+      "terjemahan": "Wahai orang yang berkelumun (Nabi Muhammad),"
+    },
+    {
+      "surah": "Al-An'am",
+      "nomorSurah": 6,
+      "nomorAyat": 72,
+      "arab": "وَاَنْ اَقِيْمُوا الصَّلٰوةَ وَاتَّقُوْهُۗ وَهُوَ الَّذِيْٓ اِلَيْهِ تُحْشَرُوْنَ",
+      "terjemahan": "dan agar melaksanakan salat serta bertakwa kepada-Nya.” Dialah Tuhan yang hanya kepada-Nya kamu semua akan dihimpun."
+    },
+    {
+      "surah": "Az-Zalzalah",
+      "nomorSurah": 99,
+      "nomorAyat": 2,
+      "arab": "وَاَخْرَجَتِ الْاَرْضُ اَثْقَالَهَاۙ",
+      "terjemahan": "bumi mengeluarkan isi perutnya,"
+    },
+    {
+      "surah": "Ar-Rahman",
+      "nomorSurah": 55,
+      "nomorAyat": 39,
+      "arab": "فَيَوْمَئِذٍ لَّا يُسْـَٔلُ عَنْ ذَنْۢبِهٖٓ اِنْسٌ وَّلَا جَاۤنٌّۚ",
+      "terjemahan": "Maka, pada hari itu manusia dan jin tidak ditanya tentang dosanya"
+    },
+    {
+      "surah": "Al-Hijr",
+      "nomorSurah": 15,
+      "nomorAyat": 56,
+      "arab": "قَالَ وَمَنْ يَّقْنَطُ مِنْ رَّحْمَةِ رَبِّهٖٓ اِلَّا الضَّاۤلُّوْنَ",
+      "terjemahan": "Dia (Ibrahim) berkata, “Adakah orang yang berputus asa dari rahmat Tuhannya selain orang yang sesat?”"
+    },
+    {
+      "surah": "Al-A'raf",
+      "nomorSurah": 7,
+      "nomorAyat": 104,
+      "arab": "وَقَالَ مُوْسٰى يٰفِرْعَوْنُ اِنِّيْ رَسُوْلٌ مِّنْ رَّبِّ الْعٰلَمِيْنَۙ",
+      "terjemahan": "Musa berkata, “Wahai Fir‘aun, sesungguhnya aku adalah seorang utusan dari Tuhan semesta alam."
+    },
+    {
+      "surah": "As-Saffat",
+      "nomorSurah": 37,
+      "nomorAyat": 174,
+      "arab": "فَتَوَلَّ عَنْهُمْ حَتّٰى حِيْنٍۙ",
+      "terjemahan": "Maka, berpalinglah engkau (Nabi Muhammad) dari mereka sampai waktu tertentu!"
+    },
+    {
+      "surah": "'Abasa",
+      "nomorSurah": 80,
+      "nomorAyat": 19,
+      "arab": "مِنْ نُّطْفَةٍۗ خَلَقَهٗ فَقَدَّرَهٗۗ",
+      "terjemahan": "Dia menciptakannya dari setetes mani, lalu menentukan (takdir)-nya."
+    },
+    {
+      "surah": "Al-Hijr",
+      "nomorSurah": 15,
+      "nomorAyat": 57,
+      "arab": "قَالَ فَمَا خَطْبُكُمْ اَيُّهَا الْمُرْسَلُوْنَ",
+      "terjemahan": "Dia (Ibrahim) bertanya, “Apa urusan pentingmu, wahai para utusan?”"
+    },
+    {
+      "surah": "'Abasa",
+      "nomorSurah": 80,
+      "nomorAyat": 28,
+      "arab": "وَّعِنَبًا وَّقَضْبًاۙ",
+      "terjemahan": "anggur, sayur-sayuran,"
+    },
+    {
+      "surah": "Yasin",
+      "nomorSurah": 36,
+      "nomorAyat": 42,
+      "arab": "وَخَلَقْنَا لَهُمْ مِّنْ مِّثْلِهٖ مَا يَرْكَبُوْنَ",
+      "terjemahan": "(Begitu juga) Kami menciptakan untuk mereka dari jenis itu angkutan (lain) yang mereka kendarai."
+    },
+    {
+      "surah": "Yasin",
+      "nomorSurah": 36,
+      "nomorAyat": 20,
+      "arab": "وَجَاۤءَ مِنْ اَقْصَا الْمَدِيْنَةِ رَجُلٌ يَّسْعٰى قَالَ يٰقَوْمِ اتَّبِعُوا الْمُرْسَلِيْنَۙ",
+      "terjemahan": "Datanglah dengan bergegas dari ujung kota, seorang laki-laki. Dia berkata, “Wahai kaumku, ikutilah para rasul itu!"
+    },
+    {
+      "surah": "An-Nahl",
+      "nomorSurah": 16,
+      "nomorAyat": 74,
+      "arab": "فَلَا تَضْرِبُوْا لِلّٰهِ الْاَمْثَالَ ۗاِنَّ اللّٰهَ يَعْلَمُ وَاَنْتُمْ لَا تَعْلَمُوْنَ",
+      "terjemahan": "Maka, janganlah kamu mengadakan sekutu-sekutu bagi Allah. Sesungguhnya Allah mengetahui, sedangkan kamu tidak mengetahui."
+    },
+    {
+      "surah": "An-Najm",
+      "nomorSurah": 53,
+      "nomorAyat": 13,
+      "arab": "وَلَقَدْ رَاٰهُ نَزْلَةً اُخْرٰىۙ",
+      "terjemahan": "Sungguh, dia (Nabi Muhammad) benar-benar telah melihatnya (dalam rupa yang asli) pada waktu yang lain,"
+    },
+    {
+      "surah": "Az-Zariyat",
+      "nomorSurah": 51,
+      "nomorAyat": 47,
+      "arab": "وَالسَّمَاۤءَ بَنَيْنٰهَا بِاَيْىدٍ وَّاِنَّا لَمُوْسِعُوْنَ",
+      "terjemahan": "Langit Kami bangun dengan tangan (kekuatan Kami) dan sesungguhnya Kami benar-benar meluaskan(-nya)."
+    },
+    {
+      "surah": "Al-Haqqah",
+      "nomorSurah": 69,
+      "nomorAyat": 33,
+      "arab": "اِنَّهٗ كَانَ لَا يُؤْمِنُ بِاللّٰهِ الْعَظِيْمِۙ",
+      "terjemahan": "Sesungguhnya dia tidak beriman kepada Allah Yang Maha Agung."
+    },
+    {
+      "surah": "Taha",
+      "nomorSurah": 20,
+      "nomorAyat": 110,
+      "arab": "يَعْلَمُ مَا بَيْنَ اَيْدِيْهِمْ وَمَا خَلْفَهُمْ وَلَا يُحِيْطُوْنَ بِهٖ عِلْمًا",
+      "terjemahan": "Dia (Allah) mengetahui apa yang di hadapan mereka (yang akan terjadi) dan apa yang di belakang mereka (yang telah terjadi), sedangkan ilmu mereka tidak dapat meliputi-Nya."
+    },
+    {
+      "surah": "Al-'Asr",
+      "nomorSurah": 103,
+      "nomorAyat": 2,
+      "arab": "اِنَّ الْاِنْسَانَ لَفِيْ خُسْرٍۙ",
+      "terjemahan": "sesungguhnya manusia benar-benar berada dalam kerugian,"
+    },
+    {
+      "surah": "Al-Waqi'ah",
+      "nomorSurah": 56,
+      "nomorAyat": 65,
+      "arab": "لَوْ نَشَاۤءُ لَجَعَلْنٰهُ حُطَامًا فَظَلْتُمْ تَفَكَّهُوْنَۙ",
+      "terjemahan": "Seandainya Kami berkehendak, Kami benar-benar menjadikannya hancur sehingga kamu menjadi heran tercengang,"
+    },
+    {
+      "surah": "Ar-Rum",
+      "nomorSurah": 30,
+      "nomorAyat": 2,
+      "arab": "غُلِبَتِ الرُّوْمُۙ",
+      "terjemahan": "Bangsa Romawi telah dikalahkan,"
+    },
+    {
+      "surah": "Al-Muzzammil",
+      "nomorSurah": 73,
+      "nomorAyat": 11,
+      "arab": "وَذَرْنِيْ وَالْمُكَذِّبِيْنَ اُولِى النَّعْمَةِ وَمَهِّلْهُمْ قَلِيْلًا",
+      "terjemahan": "Biarkanlah Aku (yang bertindak) terhadap para pendusta yang memiliki segala kenikmatan hidup dan berilah mereka penangguhan sementara."
+    },
+    {
+      "surah": "Ad-Dukhan",
+      "nomorSurah": 44,
+      "nomorAyat": 10,
+      "arab": "فَارْتَقِبْ يَوْمَ تَأْتِى السَّمَاۤءُ بِدُخَانٍ مُّبِيْنٍ",
+      "terjemahan": "Maka, nantikanlah hari (ketika) langit mendatangkan kabut asap yang tampak jelas"
     },
     {
       "surah": "Al-Baqarah",
       "nomorSurah": 2,
-      "nomorAyat": 201,
-      "arab": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
-      "terjemahan": "Ya Tuhan kami, berilah kami kebaikan di dunia dan kebaikan di akhirat, dan lindungilah kami dari azab neraka."
+      "nomorAyat": 131,
+      "arab": "اِذْ قَالَ لَهٗ رَبُّهٗٓ اَسْلِمْۙ  قَالَ اَسْلَمْتُ لِرَبِّ الْعٰلَمِيْنَ",
+      "terjemahan": "(Ingatlah) ketika Tuhan berfirman kepadanya (Ibrahim), “Berserahdirilah!” Dia menjawab, “Aku berserah diri kepada Tuhan seluruh alam.”"
+    },
+    {
+      "surah": "Al-Qasas",
+      "nomorSurah": 28,
+      "nomorAyat": 66,
+      "arab": "فَعَمِيَتْ عَلَيْهِمُ الْاَنْۢبَاۤءُ يَوْمَىِٕذٍ فَهُمْ لَا يَتَسَاۤءَلُوْنَ",
+      "terjemahan": "Maka, tertutuplah bagi mereka segala macam alasan pada hari itu. Oleh karena itu, mereka tidak saling bertanya."
+    },
+    {
+      "surah": "Taha",
+      "nomorSurah": 20,
+      "nomorAyat": 7,
+      "arab": "وَاِنْ تَجْهَرْ بِالْقَوْلِ فَاِنَّهٗ يَعْلَمُ السِّرَّ وَاَخْفٰى",
+      "terjemahan": "Jika engkau mengeraskan ucapanmu, sesungguhnya Dia mengetahui (ucapan yang) rahasia dan yang lebih tersembunyi (darinya)."
+    },
+    {
+      "surah": "Taha",
+      "nomorSurah": 20,
+      "nomorAyat": 48,
+      "arab": "اِنَّا قَدْ اُوْحِيَ اِلَيْنَآ اَنَّ الْعَذَابَ عَلٰى مَنْ كَذَّبَ وَتَوَلّٰى",
+      "terjemahan": "Sesungguhnya telah diwahyukan kepada kami bahwa siksa itu (ditimpakan) kepada siapa pun yang mendustakan (para rasul) dan berpaling (dari tuntunannya).’”"
+    },
+    {
+      "surah": "Al-Qamar",
+      "nomorSurah": 54,
+      "nomorAyat": 3,
+      "arab": "وَكَذَّبُوْا وَاتَّبَعُوْٓا اَهْوَاۤءَهُمْ وَكُلُّ اَمْرٍ مُّسْتَقِرٌّ",
+      "terjemahan": "Mereka mendustakan (Nabi Muhammad) dan mengikuti keinginan mereka, padahal setiap urusan telah ada ketetapannya."
+    },
+    {
+      "surah": "Al-Waqi'ah",
+      "nomorSurah": 56,
+      "nomorAyat": 44,
+      "arab": "لَّا بَارِدٍ وَّلَا كَرِيْمٍ",
+      "terjemahan": "yang tidak sejuk dan tidak menyenangkan."
+    },
+    {
+      "surah": "Ibrahim",
+      "nomorSurah": 14,
+      "nomorAyat": 29,
+      "arab": "جَهَنَّمَ ۚيَصْلَوْنَهَاۗ وَبِئْسَ الْقَرَارُ",
+      "terjemahan": "(yaitu neraka) Jahanam? Mereka masuk ke dalamnya. (Itulah) seburuk-buruknya tempat kediaman."
+    },
+    {
+      "surah": "Al-Mursalat",
+      "nomorSurah": 77,
+      "nomorAyat": 32,
+      "arab": "اِنَّهَا تَرْمِيْ بِشَرَرٍ كَالْقَصْرِۚ",
+      "terjemahan": "Sesungguhnya ia (neraka) menyemburkan bunga api bagaikan istana (yang besar dan tinggi),"
+    },
+    {
+      "surah": "Al-Anfal",
+      "nomorSurah": 8,
+      "nomorAyat": 3,
+      "arab": "الَّذِيْنَ يُقِيْمُوْنَ الصَّلٰوةَ وَمِمَّا رَزَقْنٰهُمْ يُنْفِقُوْنَۗ",
+      "terjemahan": "(yaitu) orang-orang yang melaksanakan salat dan menginfakkan sebagian rezeki yang Kami anugerahkan kepada mereka."
+    },
+    {
+      "surah": "Ar-Rahman",
+      "nomorSurah": 55,
+      "nomorAyat": 35,
+      "arab": "يُرْسَلُ عَلَيْكُمَا شُوَاظٌ مِّنْ نَّارٍۙ وَّنُحَاسٌ فَلَا تَنْتَصِرَانِۚ",
+      "terjemahan": "Kepadamu, (wahai jin dan manusia,) disemburkan nyala api dan (ditumpahkan) cairan tembaga panas sehingga kamu tidak dapat menyelamatkan diri."
+    },
+    {
+      "surah": "Al-Jasiyah",
+      "nomorSurah": 45,
+      "nomorAyat": 27,
+      "arab": "وَلِلّٰهِ مُلْكُ السَّمٰوٰتِ وَالْاَرْضِۗ وَيَوْمَ تَقُوْمُ السَّاعَةُ يَوْمَىِٕذٍ يَّخْسَرُ الْمُبْطِلُوْنَ",
+      "terjemahan": "Milik Allahlah kerajaan langit dan bumi. Pada hari terjadinya kiamat rugilah pada hari itu orang-orang yang mengerjakan kebatilan."
+    },
+    {
+      "surah": "Maryam",
+      "nomorSurah": 19,
+      "nomorAyat": 87,
+      "arab": "لَا يَمْلِكُوْنَ الشَّفَاعَةَ اِلَّا مَنِ اتَّخَذَ عِنْدَ الرَّحْمٰنِ عَهْدًا ۘ",
+      "terjemahan": "Mereka tidak punya (hak mendapat atau memberi) syafaat (pertolongan), kecuali orang yang telah mengadakan perjanjian di sisi (Allah) Yang Maha Pengasih."
+    },
+    {
+      "surah": "Al-Anbiya'",
+      "nomorSurah": 21,
+      "nomorAyat": 63,
+      "arab": "قَالَ بَلْ فَعَلَهٗ كَبِيْرُهُمْ هٰذَا فَسْـَٔلُوْهُمْ اِنْ كَانُوْا يَنْطِقُوْنَ",
+      "terjemahan": "Dia (Ibrahim) menjawab, “Sebenarnya (patung) besar ini yang melakukannya. Tanyakanlah kepada mereka (patung-patung lainnya) jika mereka dapat berbicara.”"
+    },
+    {
+      "surah": "Al-Ahzab",
+      "nomorSurah": 33,
+      "nomorAyat": 64,
+      "arab": "اِنَّ اللّٰهَ لَعَنَ الْكٰفِرِيْنَ وَاَعَدَّ لَهُمْ سَعِيْرًاۙ",
+      "terjemahan": "Sesungguhnya Allah melaknat orang-orang kafir dan menyediakan bagi mereka (neraka) Sa‘ir (yang menyala-nyala)"
+    },
+    {
+      "surah": "At-Taubah",
+      "nomorSurah": 9,
+      "nomorAyat": 119,
+      "arab": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوا اتَّقُوا اللّٰهَ وَكُوْنُوْا مَعَ الصّٰدِقِيْنَ",
+      "terjemahan": "Wahai orang-orang yang beriman, bertakwalah kepada Allah dan tetaplah bersama orang-orang yang benar!"
+    },
+    {
+      "surah": "Al-Qiyamah",
+      "nomorSurah": 75,
+      "nomorAyat": 22,
+      "arab": "وُجُوْهٌ يَّوْمَىِٕذٍ نَّاضِرَةٌۙ",
+      "terjemahan": "Wajah-wajah (orang mukmin) pada hari itu berseri-seri"
+    },
+    {
+      "surah": "An-Nazi'at",
+      "nomorSurah": 79,
+      "nomorAyat": 4,
+      "arab": "فَالسّٰبِقٰتِ سَبْقًاۙ",
+      "terjemahan": "(malaikat) yang bergegas (melaksanakan perintah Allah) dengan cepat,"
+    },
+    {
+      "surah": "Hud",
+      "nomorSurah": 11,
+      "nomorAyat": 11,
+      "arab": "اِلَّا الَّذِيْنَ صَبَرُوْا وَعَمِلُوا الصّٰلِحٰتِۗ اُولٰۤىِٕكَ لَهُمْ مَّغْفِرَةٌ وَّاَجْرٌ كَبِيْرٌ",
+      "terjemahan": "Kecuali, orang-orang yang sabar dan beramal saleh, bagi mereka ampunan dan pahala yang besar."
+    },
+    {
+      "surah": "Al-Buruj",
+      "nomorSurah": 85,
+      "nomorAyat": 13,
+      "arab": "اِنَّهٗ هُوَ يُبْدِئُ وَيُعِيْدُۚ",
+      "terjemahan": "Sesungguhnya Dialah yang memulai (penciptaan makhluk) dan yang mengembalikan (hidup setelah mati)."
+    },
+    {
+      "surah": "Yasin",
+      "nomorSurah": 36,
+      "nomorAyat": 17,
+      "arab": "وَمَا عَلَيْنَآ اِلَّا الْبَلٰغُ الْمُبِيْنُ",
+      "terjemahan": "Adapun kewajiban kami hanyalah menyampaikan (perintah Allah) yang jelas.”"
+    },
+    {
+      "surah": "Al-Qiyamah",
+      "nomorSurah": 75,
+      "nomorAyat": 14,
+      "arab": "بَلِ الْاِنْسَانُ عَلٰى نَفْسِهٖ بَصِيْرَةٌۙ",
+      "terjemahan": "Bahkan, manusia menjadi saksi atas dirinya sendiri"
+    },
+    {
+      "surah": "Hud",
+      "nomorSurah": 11,
+      "nomorAyat": 121,
+      "arab": "وَقُلْ لِّلَّذِيْنَ لَا يُؤْمِنُوْنَ اعْمَلُوْا عَلٰى مَكَانَتِكُمْۗ اِنَّا عٰمِلُوْنَۙ",
+      "terjemahan": "Katakanlah (Nabi Muhammad) kepada orang-orang yang tidak beriman, “Berbuatlah menurut kemampuanmu. Kami pun benar-benar akan berbuat (seperti demikian)"
+    },
+    {
+      "surah": "Az-Zariyat",
+      "nomorSurah": 51,
+      "nomorAyat": 5,
+      "arab": "اِنَّمَا تُوْعَدُوْنَ لَصَادِقٌۙ",
+      "terjemahan": "sesungguhnya apa yang dijanjikan kepadamu pasti benar"
+    },
+    {
+      "surah": "Taha",
+      "nomorSurah": 20,
+      "nomorAyat": 126,
+      "arab": "قَالَ كَذٰلِكَ اَتَتْكَ اٰيٰتُنَا فَنَسِيْتَهَاۚ وَكَذٰلِكَ الْيَوْمَ تُنْسٰى",
+      "terjemahan": "Dia (Allah) berfirman, “Memang seperti itulah (balasanmu). (Dahulu) telah datang kepadamu ayat-ayat Kami, lalu engkau mengabaikannya. Begitu (pula) pada hari ini engkau diabaikan.”"
+    },
+    {
+      "surah": "Al-Hijr",
+      "nomorSurah": 15,
+      "nomorAyat": 2,
+      "arab": "رُبَمَا يَوَدُّ الَّذِيْنَ كَفَرُوْا لَوْ كَانُوْا مُسْلِمِيْنَ",
+      "terjemahan": "Orang-orang yang kufur itu sering kali (nanti di akhirat) menginginkan, sekiranya mereka dahulu (di dunia) menjadi orang-orang muslim."
+    },
+    {
+      "surah": "Asy-Syu'ara'",
+      "nomorSurah": 26,
+      "nomorAyat": 120,
+      "arab": "ثُمَّ اَغْرَقْنَا بَعْدُ الْبَاقِيْنَ",
+      "terjemahan": "Kemudian, Kami tenggelamkan orang-orang yang tersisa (tidak beriman) setelah itu."
+    },
+    {
+      "surah": "Al-Kahf",
+      "nomorSurah": 18,
+      "nomorAyat": 75,
+      "arab": "۞ قَالَ اَلَمْ اَقُلْ لَّكَ اِنَّكَ لَنْ تَسْتَطِيْعَ مَعِيَ صَبْرًا",
+      "terjemahan": "Dia berkata, “Bukankah sudah kukatakan kepadamu bahwa sesungguhnya engkau tidak akan mampu bersabar bersamaku?”"
+    },
+    {
+      "surah": "As-Saffat",
+      "nomorSurah": 37,
+      "nomorAyat": 50,
+      "arab": "فَاَقْبَلَ بَعْضُهُمْ عَلٰى بَعْضٍ يَّتَسَاۤءَلُوْنَ",
+      "terjemahan": "Mereka berhadap-hadapan satu sama lain sambil bercakap-cakap."
+    },
+    {
+      "surah": "Al-Humazah",
+      "nomorSurah": 104,
+      "nomorAyat": 6,
+      "arab": "نَارُ اللّٰهِ الْمُوْقَدَةُۙ",
+      "terjemahan": "(Ia adalah) api (azab) Allah yang dinyalakan"
+    },
+    {
+      "surah": "Al-Hijr",
+      "nomorSurah": 15,
+      "nomorAyat": 32,
+      "arab": "قَالَ يٰٓاِبْلِيْسُ مَا لَكَ اَلَّا تَكُوْنَ مَعَ السّٰجِدِيْنَ",
+      "terjemahan": "Dia (Allah) berfirman, “Wahai Iblis, apa yang menyebabkanmu enggan bersama mereka yang bersujud itu?”"
+    },
+    {
+      "surah": "Al-Ma'arij",
+      "nomorSurah": 70,
+      "nomorAyat": 36,
+      "arab": "فَمَالِ الَّذِيْنَ كَفَرُوْا قِبَلَكَ مُهْطِعِيْنَۙ",
+      "terjemahan": "Mengapa orang-orang kafir itu bersegera datang ke arahmu (Nabi Muhammad)"
+    },
+    {
+      "surah": "Al-A'raf",
+      "nomorSurah": 7,
+      "nomorAyat": 61,
+      "arab": "قَالَ يٰقَوْمِ لَيْسَ بِيْ ضَلٰلَةٌ وَّلٰكِنِّيْ رَسُوْلٌ مِّنْ رَّبِّ الْعٰلَمِيْنَ",
+      "terjemahan": "Dia (Nuh) menjawab, “Hai kaumku, tidak ada padaku kesesatan sedikit pun, tetapi aku adalah rasul dari Tuhan semesta alam."
+    },
+    {
+      "surah": "Al-Insyirah",
+      "nomorSurah": 94,
+      "nomorAyat": 3,
+      "arab": "الَّذِيْٓ اَنْقَضَ ظَهْرَكَۙ",
+      "terjemahan": "yang memberatkan punggungmu,"
+    },
+    {
+      "surah": "Al-Kahf",
+      "nomorSurah": 18,
+      "nomorAyat": 41,
+      "arab": "اَوْ يُصْبِحَ مَاۤؤُهَا غَوْرًا فَلَنْ تَسْتَطِيْعَ لَهٗ طَلَبًا",
+      "terjemahan": "atau airnya menjadi surut ke dalam tanah sehingga engkau tidak akan dapat menemukannya lagi.”"
+    },
+    {
+      "surah": "Al-Qalam",
+      "nomorSurah": 68,
+      "nomorAyat": 8,
+      "arab": "فَلَا تُطِعِ الْمُكَذِّبِيْنَ",
+      "terjemahan": "Maka, janganlah engkau patuhi orang-orang yang mendustakan (ayat-ayat Allah)."
+    },
+    {
+      "surah": "Muhammad",
+      "nomorSurah": 47,
+      "nomorAyat": 9,
+      "arab": "ذٰلِكَ بِاَنَّهُمْ كَرِهُوْا مَآ اَنْزَلَ اللّٰهُ فَاَحْبَطَ اَعْمَالَهُمْ",
+      "terjemahan": "Hal itu (terjadi) karena mereka membenci apa yang diturunkan Allah (Al-Qur’an) sehingga Dia menggugurkan amal-amalnya."
+    },
+    {
+      "surah": "Al-Qamar",
+      "nomorSurah": 54,
+      "nomorAyat": 55,
+      "arab": "فِيْ مَقْعَدِ صِدْقٍ عِنْدَ مَلِيْكٍ مُّقْتَدِرٍ ࣖ",
+      "terjemahan": "di tempat yang disenangi di sisi Tuhan Yang Maha Kuasa."
+    },
+    {
+      "surah": "Al-Ahzab",
+      "nomorSurah": 33,
+      "nomorAyat": 68,
+      "arab": "رَبَّنَآ اٰتِهِمْ ضِعْفَيْنِ مِنَ الْعَذَابِ وَالْعَنْهُمْ لَعْنًا كَبِيْرًا ࣖ",
+      "terjemahan": "Wahai Tuhan kami, timpakanlah kepada mereka azab dua kali lipat dan laknatlah mereka dengan laknat yang besar.”"
+    },
+    {
+      "surah": "Yasin",
+      "nomorSurah": 36,
+      "nomorAyat": 48,
+      "arab": "وَيَقُوْلُوْنَ مَتٰى هٰذَا الْوَعْدُ اِنْ كُنْتُمْ صٰدِقِيْنَ",
+      "terjemahan": "Mereka berkata, “Kapankah janji (hari Kebangkitan) ini (terjadi) jika kamu orang-orang benar?”"
     }
   ]
 }

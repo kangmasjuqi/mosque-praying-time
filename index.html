@@ -70,25 +70,25 @@
     background-size: 300% 300%;
     animation: drift 30s ease infinite;
     display: grid;
-    grid-template-columns: 70fr 30fr;
-    gap: 3vw;
+    grid-template-columns: 60fr 40fr;
+    gap: 2vw;
     align-items: stretch;
-    padding: 4vh 4vw 9vh;
+    padding: 2vh 2.5vw 6vh;
   }
   .timer-kiri {
     min-width: 0;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 3vh;
+    gap: 1.5vh;
   }
   .ayat {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 2.4vh;
-    padding: 4vh 2vw;
+    gap: 1.2vh;
+    padding: 2vh 1.5vw;
     text-align: center;
     background: rgba(255, 255, 255, .55);
     backdrop-filter: blur(10px);
@@ -98,7 +98,7 @@
     box-shadow: 0 12px 32px rgba(120, 100, 170, .15);
   }
   .ayat .ayat-label {
-    font-size: clamp(1.08rem, 1.8vw, 1.44rem);
+    font-size: clamp(1.6875rem, 2.8125vw, 2.25rem);
     letter-spacing: .15em;
     text-transform: uppercase;
     color: #6a55a6;
@@ -106,17 +106,17 @@
   }
   .ayat .ayat-arab {
     font-family: 'Amiri', 'Traditional Arabic', 'Geeza Pro', 'Scheherazade New', serif;
-    font-size: clamp(2.16rem, 3.84vw, 3.36rem);
-    line-height: 1.9;
+    font-size: clamp(3.375rem, 6vw, 5.25rem);
+    line-height: 1.4;
     direction: rtl;
   }
   .ayat .ayat-terjemahan {
-    font-size: clamp(1.32rem, 2.28vw, 1.8rem);
-    line-height: 1.5;
+    font-size: clamp(2.0625rem, 3.5625vw, 2.8125rem);
+    line-height: 1.3;
     font-style: italic;
   }
   .ayat .ayat-sumber {
-    font-size: clamp(1.14rem, 1.68vw, 1.44rem);
+    font-size: clamp(1.78125rem, 2.625vw, 2.25rem);
     opacity: .8;
   }
   @media (max-width: 900px) {
@@ -129,8 +129,8 @@
     100% { background-position: 0% 50%; }
   }
   .timer header { text-align: center; }
-  .timer .tanggal { font-size: clamp(1.2rem, 2.64vw, 1.8rem); }
-  #timer-footer { font-size: 1.08rem; }
+  .timer .tanggal { font-size: clamp(1.25rem, 2.75vw, 1.875rem); }
+  #timer-footer { font-size: 1.125rem; }
   .timer .jam {
     font-size: clamp(2.5rem, 8vw, 5.5rem);
     font-weight: 300;
@@ -141,9 +141,9 @@
     width: 100%;
     max-width: 1100px;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     grid-auto-rows: 1fr;
-    gap: 2vh 2vw;
+    gap: 1.2vh 1.2vw;
     align-content: center;
   }
   @media (max-width: 720px) { .grid { grid-template-columns: repeat(2, 1fr); } }
@@ -153,8 +153,8 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 1vh;
-    padding: 2vh 1vw;
+    gap: .5vh;
+    padding: 1vh .5vw;
     background: rgba(255, 255, 255, .55);
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
@@ -164,8 +164,8 @@
     transition: transform .6s, background .6s, box-shadow .6s, color .6s;
   }
   .kartu .nama {
-    font-size: clamp(1.08rem, 2.4vw, 1.56rem);
-    letter-spacing: .15em;
+    font-size: clamp(2.7rem, 6vw, 3.9rem);
+    letter-spacing: .05em;
     text-transform: uppercase;
     opacity: .8;
   }
@@ -174,6 +174,13 @@
     font-weight: 600;
     font-variant-numeric: tabular-nums;
   }
+  /* Warna pastel berbeda untuk tiap kartu; kartu berikutnya tetap menonjol di bawah */
+  .kartu[data-id="subuh"]   { background: linear-gradient(160deg, #dcebfa, #f4f9ff); }
+  .kartu[data-id="terbit"]  { background: linear-gradient(160deg, #fdf0d5, #fffaf0); }
+  .kartu[data-id="dzuhur"]  { background: linear-gradient(160deg, #d9f2e4, #f3fcf7); }
+  .kartu[data-id="ashar"]   { background: linear-gradient(160deg, #fde0cf, #fff6f0); }
+  .kartu[data-id="maghrib"] { background: linear-gradient(160deg, #f8dbe6, #fdf4f8); }
+  .kartu[data-id="isya"]    { background: linear-gradient(160deg, #e2def4, #f6f5fc); }
   .kartu.berikutnya {
     background: linear-gradient(135deg, #7d6bb5, #a894d8 60%, #c4b5ec);
     color: #fff;
@@ -186,7 +193,7 @@
     top: 1.2vh;
     right: 1.2vw;
     display: none;
-    font-size: .9rem;
+    font-size: 1.5rem;
     font-weight: 600;
     padding: .25em .7em;
     border-radius: 999px;
@@ -403,16 +410,26 @@
   const URL_KEUANGAN = 'data/laporan-keuangan.csv';
   const URL_PERSONEL = 'data/personel-dkm.csv';
   const URL_QURAN = 'data/quran.json';
+  const URL_JADWAL = 'data/jadwal-sholat.json';
   const MENIT_PER_HARI = 1440;
   const SLIDE = ['timer', 'keuangan', 'pengurus'];
+  const DAFTAR_SHOLAT = [
+    { id: 'subuh', nama: 'Subuh', kunci: 'subuh' },
+    { id: 'terbit', nama: 'Terbit', kunci: 'terbit' },
+    { id: 'dzuhur', nama: 'Dzuhur', kunci: 'dzuhur' },
+    { id: 'ashar', nama: 'Ashar', kunci: 'ashar' },
+    { id: 'maghrib', nama: 'Maghrib', kunci: 'maghrib' },
+    { id: 'isya', nama: 'Isya', kunci: 'isya' }
+  ];
   const $ = id => document.getElementById(id);
 
   let cfg = null;
   let fJam = null;
   let fTanggal = null;
-  let fHari = null;
+  let fIso = null;
   let quran = null;
-  let hariAyat = null;
+  let tabelJadwal = null;
+  let tanggalTerakhir = null;
   let jadwal = [];
   let transaksi = null;
   let modeTidur = null;
@@ -437,7 +454,21 @@
 
   const cariWaktu = id => jadwal.find(p => p.id === id).menit;
 
+  const adaJadwal = () => jadwal.every(p => p.menit !== null);
+
+  // Ambil baris jadwal untuk tanggal (YYYY-MM-DD, zona WIB) dan perbarui kartu
+  const muatJadwalHari = tanggal => {
+    const baris = tabelJadwal && tabelJadwal.jadwal.find(h => h.tanggal === tanggal);
+    jadwal = DAFTAR_SHOLAT.map(p => {
+      const waktu = baris ? baris[p.kunci] : '--:--';
+      return { ...p, waktu, menit: baris ? toMenit(waktu) : null };
+    });
+    idBerikutnya = null;
+    renderKartu();
+  };
+
   const apakahModeTidur = menit => {
+    if (!adaJadwal()) return false;
     const jeda = cfg.jedaModeTidurMenit;
     const subuh = cariWaktu('subuh');
     const dzuhur = cariWaktu('dzuhur');
@@ -446,7 +477,7 @@
       || dalamRentang(menit, normalisasi(isya + jeda), normalisasi(subuh - jeda));
   };
 
-  const sholatBerikutnya = menit => jadwal.find(p => p.menit > menit) || jadwal[0];
+  const sholatBerikutnya = menit => adaJadwal() ? (jadwal.find(p => p.menit > menit) || jadwal[0]) : null;
 
   const sedangTampil = (menitJam, detik, { setiapMenit, durasiDetik, mulaiMenit = 0 }) => {
     const posisiMenit = ((menitJam - mulaiMenit) % setiapMenit + setiapMenit) % setiapMenit;
@@ -605,7 +636,7 @@
     tick();
   };
 
-  const renderAyat = hari => {
+  const renderAyat = hariKe => {
     const daftar = quran && quran.ayat;
     if (!daftar || !daftar.length) {
       $('ayat-arab').textContent = '';
@@ -613,8 +644,8 @@
       $('ayat-sumber').textContent = '';
       return;
     }
-    // Tanggal 1 menampilkan ayat pertama, tanggal 2 ayat kedua, dan seterusnya
-    const a = daftar[(hari - 1) % daftar.length];
+    // Hari ke-1 dalam setahun menampilkan ayat pertama, hari berikutnya ayat berikutnya
+    const a = daftar[(hariKe - 1) % daftar.length];
     $('ayat-arab').textContent = a.arab;
     $('ayat-terjemahan').textContent = `“${a.terjemahan}”`;
     $('ayat-sumber').textContent = `QS. ${a.surah} (${a.nomorSurah}): ${a.nomorAyat}`;
@@ -630,10 +661,11 @@
     const menit = Number(ambil('hour')) * 60 + menitJam;
     const tanggal = fTanggal.format(sekarang);
 
-    const hari = Number(fHari.format(sekarang));
-    if (hari !== hariAyat) {
-      hariAyat = hari;
-      renderAyat(hari);
+    const iso = fIso.format(sekarang);
+    if (iso !== tanggalTerakhir) {
+      tanggalTerakhir = iso;
+      muatJadwalHari(iso);
+      renderAyat(hariKeTahun(iso));
     }
 
     $('tidur-tanggal').textContent = tanggal;
@@ -661,7 +693,7 @@
     tampilkanSlide(manual || otomatis);
 
     if (tampil === 'timer') {
-      const idNext = sholatBerikutnya(menit).id;
+      const idNext = sholatBerikutnya(menit)?.id ?? null;
       if (idNext !== idBerikutnya) {
         idBerikutnya = idNext;
         document.querySelectorAll('.kartu').forEach(k =>
@@ -706,20 +738,25 @@
     });
   };
 
-  const mulai = (data, baris, personel, kitab) => {
+  const hariKeTahun = iso => {
+    const [y, m, d] = iso.split('-').map(Number);
+    return (Date.UTC(y, m - 1, d) - Date.UTC(y, 0, 1)) / 86400000 + 1;
+  };
+
+  const mulai = (data, baris, personel, kitab, tabel) => {
     cfg = data;
     transaksi = baris;
     quran = kitab;
-    jadwal = data.jadwalSholat
-      .map(p => ({ ...p, menit: toMenit(p.waktu) }))
-      .sort((a, b) => a.menit - b.menit);
+    tabelJadwal = tabel;
     fJam = new Intl.DateTimeFormat('en-GB', {
       timeZone: cfg.zonaWaktuIana, hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23'
     });
     fTanggal = new Intl.DateTimeFormat('id-ID', {
       timeZone: cfg.zonaWaktuIana, weekday: 'long', day: 'numeric', month: 'long', year: 'numeric'
     });
-    fHari = new Intl.DateTimeFormat('en-US', { timeZone: cfg.zonaWaktuIana, day: 'numeric' });
+    fIso = new Intl.DateTimeFormat('en-CA', {
+      timeZone: cfg.zonaWaktuIana, year: 'numeric', month: '2-digit', day: '2-digit'
+    });
 
     const a = cfg.masjid.alamat;
     const alamat = [
@@ -733,7 +770,6 @@
     $('timer-footer').textContent = keterangan;
     $('keu-footer').textContent = `${cfg.masjid.nama} · ${alamat}`;
 
-    renderKartu();
     renderKeuangan();
     renderPengurus(personel, `${cfg.masjid.nama} · ${alamat}`);
     $('btn-prev').addEventListener('click', () => pindahSlide(-1));
@@ -760,9 +796,10 @@
     ambilTeks(URL_KONFIG),
     ambilTeks(URL_KEUANGAN).then(parseCsv).catch(() => null),
     ambilTeks(URL_PERSONEL).then(parseCsv).catch(() => null),
-    ambilTeks(URL_QURAN).then(JSON.parse).catch(() => null)
+    ambilTeks(URL_QURAN).then(JSON.parse).catch(() => null),
+    ambilTeks(URL_JADWAL).then(JSON.parse).catch(() => null)
   ])
-    .then(([teksKonfig, baris, personel, kitab]) => mulai(JSON.parse(teksKonfig), baris, personel, kitab))
+    .then(([teksKonfig, baris, personel, kitab, tabel]) => mulai(JSON.parse(teksKonfig), baris, personel, kitab, tabel))
     .catch(() => $('galat').classList.remove('hidden'));
 })();
 </script>

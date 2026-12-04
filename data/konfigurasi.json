@@ -21,14 +21,6 @@
     "mulaiMenit": 5,
     "durasiDetik": 30
   },
-  "jadwalSholat": [
-    { "id": "subuh",   "nama": "Subuh",   "waktu": "04:30" },
-    { "id": "terbit",  "nama": "Terbit",  "waktu": "05:45" },
-    { "id": "dzuhur",  "nama": "Dzuhur",  "waktu": "11:50" },
-    { "id": "ashar",   "nama": "Ashar",   "waktu": "15:10" },
-    { "id": "maghrib", "nama": "Maghrib", "waktu": "17:55" },
-    { "id": "isya",    "nama": "Isya",    "waktu": "19:05" }
-  ],
   "kategoriPemasukan": [
     { "nama": "Infaq Jumat",      "kata": ["jumat"] },
     { "nama": "Kotak Infaq",      "kata": ["kotak"] },
