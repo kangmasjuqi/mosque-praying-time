@@ -19,6 +19,8 @@
  *   --hari      Jumlah hari jadwal               (default: 365)
  *   --seed      Seed pengacakan ayat             (default: 20261205)
  *   --keluar    Folder output                    (default: data/)
+ *   --berkas    Nama file jadwal                 (default: jadwal-sholat.json)
+ *   --hanya-jadwal  Lewati ayat, tulis jadwal saja (tanpa nilai)
  *
  * Output: jadwal-sholat.json dan quran.json. Ayat dipilih secara acak
  * dengan seed tetap, sehingga hasil dapat diulang.
@@ -32,16 +34,26 @@ const JUMLAH_AYAT = 365;
 const MAKS_KATA_ARAB = 10;
 const BASIS_LOKASI = dirname(dirname(fileURLToPath(import.meta.url)));
 
-const args = Object.fromEntries(process.argv.slice(2).reduce((acc, cur, i, arr) => {
-  if (cur.startsWith('--')) acc.push([cur.slice(2), arr[i + 1]]);
-  return acc;
-}, []));
+const args = {};
+const daftarArgumen = process.argv.slice(2);
+for (let i = 0; i < daftarArgumen.length; i++) {
+  if (!daftarArgumen[i].startsWith('--')) continue;
+  const nilai = daftarArgumen[i + 1];
+  if (nilai === undefined || nilai.startsWith('--')) {
+    args[daftarArgumen[i].slice(2)] = 'true';
+  } else {
+    args[daftarArgumen[i].slice(2)] = nilai;
+    i++;
+  }
+}
 
 const provinsi = args.provinsi ?? 'DKI Jakarta';
 const kabkota = args.kabkota ?? 'Kota Jakarta';
 const hari = Number(args.hari ?? 365);
 const seed = Number(args.seed ?? 20261205);
 const keluar = resolve(BASIS_LOKASI, args.keluar ?? 'data');
+const berkasJadwal = args.berkas ?? 'jadwal-sholat.json';
+const hanyaJadwal = args['hanya-jadwal'] === 'true';
 
 const hariIniWib = () => new Intl.DateTimeFormat('en-CA', {
   timeZone: 'Asia/Jakarta', year: 'numeric', month: '2-digit', day: '2-digit'
@@ -112,7 +124,7 @@ async function ambilAyat() {
 }
 
 const jadwal = await ambilJadwal();
-const ayat = await ambilAyat();
+const ayat = hanyaJadwal ? [] : await ambilAyat();
 const akhirTanggal = jadwal.at(-1).tanggal;
 
 const dataJadwal = {
@@ -130,6 +142,8 @@ const dataQuran = {
 };
 
 await mkdir(keluar, { recursive: true });
-await writeFile(join(keluar, 'jadwal-sholat.json'), JSON.stringify(dataJadwal, null, 2) + '\n');
-await writeFile(join(keluar, 'quran.json'), JSON.stringify(dataQuran, null, 2) + '\n');
-console.log(`Selesai: ${jadwal.length} hari jadwal (${mulai} s/d ${akhirTanggal}), ${ayat.length} ayat -> ${keluar}`);
+await writeFile(join(keluar, berkasJadwal), JSON.stringify(dataJadwal, null, 2) + '\n');
+if (!hanyaJadwal) {
+  await writeFile(join(keluar, 'quran.json'), JSON.stringify(dataQuran, null, 2) + '\n');
+}
+console.log(`Selesai: ${jadwal.length} hari jadwal (${mulai} s/d ${akhirTanggal}) ${kabkota} -> ${join(keluar, berkasJadwal)}`);

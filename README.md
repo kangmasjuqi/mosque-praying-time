@@ -124,10 +124,53 @@ Data jadwal shalat dan ayat harian dibuat oleh [scripts/generate-data.mjs](scrip
 | `--hari` | `365` | Jumlah hari jadwal |
 | `--seed` | `20261205` | Seed pengacakan ayat. Seed yang sama menghasilkan urutan yang sama |
 | `--keluar` | `data/` | Folder tujuan output |
+| `--berkas` | `jadwal-sholat.json` | Nama file jadwal di folder tujuan |
+| `--hanya-jadwal` | mati | Tanpa nilai. Lewati pengambilan ayat dan tulis jadwal saja |
 
-Generator menulis `jadwal-sholat.json` dan `quran.json`. Jika menjalankannya untuk kota lain, `quran.json` juga ditulis ulang. Hasilnya tetap sama selama `--seed` tidak berubah.
+Generator menulis `jadwal-sholat.json` dan `quran.json`. Jika menjalankannya untuk kota lain, `quran.json` juga ditulis ulang. Hasilnya tetap sama selama `--seed` tidak berubah. Dengan `--hanya-jadwal`, hanya file jadwal yang ditulis.
 
 **Perbarui jadwal setiap tahun.** Jadwal 365 hari habis pada tanggal terakhir di `periode.sampai`. Sesudah itu kartu waktu menampilkan `--:--`. Jalankan ulang generator sebelum tanggal tersebut, misalnya dengan `--mulai` diisi tanggal baru.
+
+### Cadangan jadwal untuk provinsi lain (`jadwalsholat/`)
+
+Folder [jadwalsholat/](jadwalsholat/) berisi jadwal 365 hari (2026-12-05 s/d 2027-12-04) yang sudah diunduh untuk 22 wilayah. Tujuannya sebagai cadangan jika equran.id atau sumber data tidak dapat diakses di masa depan. Dengan cadangan ini, masjid dapat langsung memakai jadwal wilayahnya tanpa mengunduh ulang.
+
+| Wilayah | Kota acuan | Berkas |
+|---|---|---|
+| Jawa Barat | Kota Bandung | `jadwal-sholat-jawa-barat.json` |
+| Jawa Tengah | Kota Semarang | `jadwal-sholat-jawa-tengah.json` |
+| Jawa Timur | Kota Surabaya | `jadwal-sholat-jawa-timur.json` |
+| DKI Jakarta | Kota Jakarta | `jadwal-sholat-dki-jakarta.json` (sama dengan `data/jadwal-sholat.json`) |
+| Banten | Kota Serang | `jadwal-sholat-banten.json` |
+| D.I. Yogyakarta | Kota Yogyakarta | `jadwal-sholat-di-yogyakarta.json` |
+| Bali | Kota Denpasar | `jadwal-sholat-bali.json` |
+| Sumatera Utara | Kota Medan | `jadwal-sholat-sumatera-utara.json` |
+| Sumatera Selatan | Kota Palembang | `jadwal-sholat-sumatera-selatan.json` |
+| Lampung | Kota Bandar Lampung | `jadwal-sholat-lampung.json` |
+| Kalimantan Barat | Kota Pontianak | `jadwal-sholat-kalimantan-barat.json` |
+| Kalimantan Selatan | Kota Banjarmasin | `jadwal-sholat-kalimantan-selatan.json` |
+| Kalimantan Timur | Kota Samarinda | `jadwal-sholat-kalimantan-timur.json` |
+| Sulawesi Selatan | Kota Makassar | `jadwal-sholat-sulawesi-selatan.json` |
+| Sulawesi Tengah | Kota Palu | `jadwal-sholat-sulawesi-tengah.json` |
+| Sulawesi Tenggara | Kota Kendari | `jadwal-sholat-sulawesi-tenggara.json` |
+| Nusa Tenggara Barat | Kota Mataram | `jadwal-sholat-nusa-tenggara-barat.json` |
+| Nusa Tenggara Timur | Kota Kupang | `jadwal-sholat-nusa-tenggara-timur.json` |
+| Maluku | Kota Ambon | `jadwal-sholat-maluku.json` |
+| Maluku Utara | Kota Ternate | `jadwal-sholat-maluku-utara.json` |
+| Papua | Kota Jayapura | `jadwal-sholat-papua.json` |
+| Papua Barat | Kota Sorong | `jadwal-sholat-papua-barat.json` |
+
+Cara memakai cadangan: salin berkas yang sesuai ke `data/jadwal-sholat.json`, lalu perbarui `lokasi` dan `zonaWaktu` di `data/konfigurasi.json` bila perlu. Kota acuan dipilih satu per provinsi. Jika masjid berada di kota lain dalam provinsi yang sama, jadwalnya bisa berbeda beberapa menit, jadi jalankan generator dengan `--kabkota` yang sesuai.
+
+Cadangan dibuat dengan perintah berikut. Semua unduhan dijalankan paralel:
+
+```bash
+node scripts/generate-data.mjs --provinsi "Jawa Barat" --kabkota "Kota Bandung" \
+  --mulai 2026-12-05 --hari 365 --keluar jadwalsholat --hanya-jadwal \
+  --berkas jadwal-sholat-jawa-barat.json
+```
+
+Pemilihan wilayah: tujuh wilayah pertama adalah permintaan khusus (Jawa, Jakarta, Banten, Yogyakarta, dan Bali). Untuk pulau lain dipilih tiga provinsi terbesar berdasarkan jumlah penduduk. Nusa Tenggara, Maluku, dan Papua hanya memiliki dua provinsi yang tersedia di equran.id di luar Bali, sehingga masing-masing hanya dua. Papua Selatan, Papua Tengah, Papua Pegunungan, dan Papua Barat Daya belum tersedia di daftar equran.id.
 
 ## Struktur Folder
 
@@ -141,6 +184,7 @@ data/
   laporan-keuangan.csv      Transaksi keuangan
 scripts/
   generate-data.mjs         Pembuat jadwal-sholat.json dan quran.json
+jadwalsholat/               Cadangan jadwal 365 hari untuk 22 wilayah
 docs/screenshots/           Tangkapan layar untuk README
 ```
 
@@ -153,8 +197,9 @@ docs/screenshots/           Tangkapan layar untuk README
 | Teks ayat Arab dan terjemahan Bahasa Indonesia (`data/quran.json`) | API Al-Qur'an equran.id, https://equran.id/apidev/v2 (endpoint `GET /api/v2/surat/{nomor}`) | Terjemahan dan teks Arab dari Kementerian Agama RI. |
 | Pemilihan 365 ayat | `scripts/generate-data.mjs` | Dari seluruh 114 surat, dipilih ayat dengan teks Arab maksimal 10 kata dan terjemahan tidak kosong, lalu diacak dengan seed tetap. |
 | Data pengurus dan keuangan (`data/*.csv`) | Contoh buatan | Nama dan angka hanya contoh untuk demo. Ganti dengan data masjid Anda. |
+| Cadangan jadwal 22 wilayah (`jadwalsholat/`) | API jadwal shalat equran.id (Kemenag RI), diunduh pada 2026-12-05 | Dipakai sebagai cadangan jika equran.id tidak dapat diakses. |
 
-Layanan equran.id bersifat publik dan tidak memerlukan kunci API. Jika layanan berubah atau tidak tersedia, generator akan berhenti dengan pesan galat dan file data lama tidak ditimpa.
+Layanan equran.id bersifat publik dan tidak memerlukan kunci API. Jika layanan berubah atau tidak tersedia, generator akan berhenti dengan pesan galat dan file data lama tidak ditimpa. Dalam kondisi itu, gunakan berkas di `jadwalsholat/` seperti dijelaskan di atas.
 
 ## Lisensi Penggunaan
 
