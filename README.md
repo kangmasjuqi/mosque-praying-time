@@ -8,9 +8,9 @@ RahmaTimer adalah tampilan jadwal shalat untuk layar masjid. Aplikasi ini berjal
 
 | Timer Shalat | Laporan Keuangan |
 |---|---|
-| ![Timer shalat](docs/screenshots/01-timer.png) | ![Laporan keuangan](docs/screenshots/02-keuangan.png) |
+| ![Timer shalat](docs/screenshots/01-timer_v2.png) | ![Laporan keuangan](docs/screenshots/02-keuangan_v2.png) |
 | **Pengurus DKM** | **Mode Tidur** |
-| ![Pengurus DKM](docs/screenshots/03-pengurus.png) | ![Mode tidur](docs/screenshots/04-mode-tidur.png) |
+| ![Pengurus DKM](docs/screenshots/03-pengurus_v2.png) | ![Mode tidur](docs/screenshots/04-mode-tidur.png) |
 
 Semua tangkapan layar berukuran 16:9 (1920×1080).
 

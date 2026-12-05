@@ -132,9 +132,17 @@
   .timer .tanggal { font-size: clamp(1.25rem, 2.75vw, 1.875rem); }
   #timer-footer { font-size: 1.125rem; }
   .timer .jam {
-    font-size: clamp(2.5rem, 8vw, 5.5rem);
-    font-weight: 300;
+    display: inline-block;
+    padding: .05em .45em .1em;
+    font-size: clamp(2.8rem, 8.5vw, 6.25rem);
+    font-weight: 500;
     font-variant-numeric: tabular-nums;
+    letter-spacing: .02em;
+    background: linear-gradient(90deg, #0f766e, #155e75);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    filter: drop-shadow(0 6px 18px rgba(15, 118, 110, .25));
   }
   .grid {
     flex: 1;
@@ -215,15 +223,15 @@
     gap: 2.5vh;
   }
   .keuangan header { text-align: center; }
-  .keuangan h1 { font-size: clamp(1.4rem, 3vw, 2.2rem); font-weight: 600; }
-  .keuangan .sub { opacity: .75; font-size: clamp(1.1rem, 2vw, 1.5rem); }
-  .keuangan footer { font-size: clamp(1rem, 1.6vw, 1.3rem); }
+  .keuangan h1 { font-size: clamp(1.89rem, 4.05vw, 2.97rem); font-weight: 600; }
+  .keuangan .sub { opacity: .75; font-size: clamp(1.485rem, 2.7vw, 2.025rem); }
+  .keuangan footer { font-size: clamp(1.35rem, 2.16vw, 1.755rem); }
   .ringkasan {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 2vw;
     width: 100%;
-    max-width: 1100px;
+    max-width: 1650px;
   }
   .stat {
     text-align: center;
@@ -233,8 +241,8 @@
     border-radius: 20px;
     box-shadow: 0 10px 26px rgba(120, 100, 170, .12);
   }
-  .stat .label { font-size: clamp(.95rem, 1.5vw, 1.2rem); letter-spacing: .12em; text-transform: uppercase; opacity: .75; }
-  .stat .nilai { font-size: clamp(1.6rem, 3.2vw, 2.6rem); font-weight: 600; font-variant-numeric: tabular-nums; margin-top: .5vh; }
+  .stat .label { font-size: clamp(1.28rem, 2.025vw, 1.62rem); letter-spacing: .12em; text-transform: uppercase; opacity: .75; }
+  .stat .nilai { font-size: clamp(2.16rem, 4.32vw, 3.51rem); font-weight: 600; font-variant-numeric: tabular-nums; margin-top: .5vh; }
   .rincian {
     flex: 1;
     min-height: 0;
@@ -242,7 +250,7 @@
     grid-template-columns: 1fr 1fr;
     gap: 2vw;
     width: 100%;
-    max-width: 1100px;
+    max-width: 1650px;
   }
   .kolom {
     min-height: 0;
@@ -252,9 +260,9 @@
     border: 1px solid rgba(255, 255, 255, .8);
     border-radius: 20px;
   }
-  .kolom h2 { font-size: 1.05rem; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 1.5vh; }
+  .kolom h2 { font-size: 1.42rem; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 1.5vh; }
   .baris { margin-bottom: 1vh; }
-  .baris .atas { display: flex; justify-content: space-between; gap: 1rem; font-size: clamp(1rem, 1.5vw, 1.25rem); }
+  .baris .atas { display: flex; justify-content: space-between; gap: 1rem; font-size: clamp(1.35rem, 2.025vw, 1.6875rem); }
   .baris .atas span:last-child { font-variant-numeric: tabular-nums; white-space: nowrap; }
   .bar { height: .55rem; margin-top: .4rem; border-radius: 999px; background: rgba(61, 59, 92, .12); overflow: hidden; }
   .bar span { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #8fb8f0, #b9a4e6); }
@@ -270,20 +278,20 @@
     padding: 4vh 4vw 9vh;
     gap: 3vh;
   }
-  .pengurus h1 { font-size: clamp(1.8rem, 3.6vw, 2.8rem); font-weight: 600; text-align: center; }
+  .pengurus h1 { font-size: clamp(2.43rem, 4.86vw, 3.78rem); font-weight: 600; text-align: center; }
   .tabel-wrap {
     width: 100%;
-    max-width: 1100px;
+    max-width: 1650px;
     overflow: auto;
     background: rgba(255, 255, 255, .6);
     border: 1px solid rgba(255, 255, 255, .8);
     border-radius: 20px;
     box-shadow: 0 10px 26px rgba(120, 100, 170, .12);
   }
-  .tabel { width: 100%; border-collapse: collapse; font-size: clamp(1.5rem, 2.8vw, 2.3rem); }
-  .tabel th, .tabel td { padding: 2vh 2.5vw; text-align: left; }
+  .tabel { width: 100%; border-collapse: collapse; font-size: clamp(2.025rem, 3.78vw, 3.105rem); }
+  .tabel th, .tabel td { padding: 1.1vh 2.5vw; text-align: left; }
   .tabel thead th {
-    font-size: clamp(1.1rem, 1.9vw, 1.6rem);
+    font-size: clamp(1.485rem, 2.565vw, 2.16rem);
     font-weight: 600;
     letter-spacing: .12em;
     text-transform: uppercase;
